@@ -643,5 +643,14 @@
       "3321"
     ],
     "title": "\u26bd Cincinnati vs Nashville SC"
+  },
+  "202611290000": {
+    "at": "2026-11-28T23:59:00+00:00",
+    "batches": 1,
+    "count": 1,
+    "ids": [
+      "3277"
+    ],
+    "title": "\u26bd Botafogo vs Bahia"
   }
 }
