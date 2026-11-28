@@ -612,5 +612,16 @@
       "3297"
     ],
     "title": "\u23f0 5 matches starting soon"
+  },
+  "202611282000": {
+    "at": "2026-11-28T19:59:00+00:00",
+    "batches": 1,
+    "count": 3,
+    "ids": [
+      "3301",
+      "3308",
+      "3312"
+    ],
+    "title": "\u23f0 3 matches starting soon"
   }
 }
