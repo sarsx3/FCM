@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T17:34:22+00:00",
+  "generated_at": "2026-11-28T17:35:25+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "28 Nov 2026, 11:34:14 PM BST",
+    "source_last_updated": "28 Nov 2026, 11:35:18 PM BST",
     "source_events_loaded": 101,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,79 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 56,
-    "upcoming_matches": 97,
+    "upcoming_notifications": 55,
+    "upcoming_matches": 91,
     "next_notification_at_local": "2026-11-28 11:44 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-28 11:29 PM",
-      "match_start_local": "2026-11-28 11:30 PM",
-      "send_at_utc": "2026-11-28T17:29:00+00:00",
-      "match_start_utc": "2026-11-28T17:30:00+00:00",
-      "match_count": 6,
-      "notification": {
-        "title": "⏰ 6 matches starting soon",
-        "body": "⚽ Stuttgart vs Eintracht Frankfurt · Bundesliga\n⚽ Elche vs Atl. Madrid · LaLiga\n⚽ Eibar vs Burgos · LaLiga 2\n⚽ Charlotte FC vs Chicago Fire · MLS\n⚽ Ipswich vs Aston Villa · Premier League\n⚽ Al Ahli vs Al Taawoun · Saudi League"
-      },
-      "matches": [
-        {
-          "id": "3240",
-          "sport": "Football",
-          "league": "Bundesliga",
-          "team1": "Stuttgart",
-          "team2": "Eintracht Frankfurt",
-          "hot": false,
-          "display": "⚽ Stuttgart vs Eintracht Frankfurt · Bundesliga"
-        },
-        {
-          "id": "3259",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Elche",
-          "team2": "Atl. Madrid",
-          "hot": false,
-          "display": "⚽ Elche vs Atl. Madrid · LaLiga"
-        },
-        {
-          "id": "3264",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Eibar",
-          "team2": "Burgos",
-          "hot": false,
-          "display": "⚽ Eibar vs Burgos · LaLiga 2"
-        },
-        {
-          "id": "3269",
-          "sport": "Football",
-          "league": "MLS",
-          "team1": "Charlotte FC",
-          "team2": "Chicago Fire",
-          "hot": false,
-          "display": "⚽ Charlotte FC vs Chicago Fire · MLS"
-        },
-        {
-          "id": "3210",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Ipswich",
-          "team2": "Aston Villa",
-          "hot": false,
-          "display": "⚽ Ipswich vs Aston Villa · Premier League"
-        },
-        {
-          "id": "3255",
-          "sport": "Football",
-          "league": "Saudi League",
-          "team1": "Al Ahli",
-          "team2": "Al Taawoun",
-          "hot": false,
-          "display": "⚽ Al Ahli vs Al Taawoun · Saudi League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-28 11:44 PM",
