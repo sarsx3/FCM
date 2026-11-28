@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:49:17+00:00",
+  "generated_at": "2026-11-28T19:50:28+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,70 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 52,
-    "upcoming_matches": 87,
+    "upcoming_notifications": 51,
+    "upcoming_matches": 82,
     "next_notification_at_local": "2026-11-29 01:59 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-29 01:44 AM",
-      "match_start_local": "2026-11-29 01:45 AM",
-      "send_at_utc": "2026-11-28T19:44:00+00:00",
-      "match_start_utc": "2026-11-28T19:45:00+00:00",
-      "match_count": 5,
-      "notification": {
-        "title": "⏰ 5 matches starting soon",
-        "body": "⚽ Le Havre vs Strasbourg · Ligue 1\n⚽ Le Mans vs Lille · Ligue 1\n⚽ OGC Nice vs Troyes · Ligue 1\n⚽ PSG vs Lorient · Ligue 1\n⚽ Inter vs Genoa · Serie A"
-      },
-      "matches": [
-        {
-          "id": "3288",
-          "sport": "Football",
-          "league": "Ligue 1",
-          "team1": "Le Havre",
-          "team2": "Strasbourg",
-          "hot": false,
-          "display": "⚽ Le Havre vs Strasbourg · Ligue 1"
-        },
-        {
-          "id": "3287",
-          "sport": "Football",
-          "league": "Ligue 1",
-          "team1": "Le Mans",
-          "team2": "Lille",
-          "hot": false,
-          "display": "⚽ Le Mans vs Lille · Ligue 1"
-        },
-        {
-          "id": "3286",
-          "sport": "Football",
-          "league": "Ligue 1",
-          "team1": "OGC Nice",
-          "team2": "Troyes",
-          "hot": false,
-          "display": "⚽ OGC Nice vs Troyes · Ligue 1"
-        },
-        {
-          "id": "3285",
-          "sport": "Football",
-          "league": "Ligue 1",
-          "team1": "PSG",
-          "team2": "Lorient",
-          "hot": false,
-          "display": "⚽ PSG vs Lorient · Ligue 1"
-        },
-        {
-          "id": "3297",
-          "sport": "Football",
-          "league": "Serie A",
-          "team1": "Inter",
-          "team2": "Genoa",
-          "hot": false,
-          "display": "⚽ Inter vs Genoa · Serie A"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-29 01:59 AM",
