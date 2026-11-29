@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:04:21+00:00",
+  "generated_at": "2026-11-29T12:05:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 35,
-    "upcoming_matches": 61,
+    "upcoming_notifications": 34,
+    "upcoming_matches": 59,
     "next_notification_at_local": "2026-11-29 06:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-29 05:59 PM",
-      "match_start_local": "2026-11-29 06:00 PM",
-      "send_at_utc": "2026-11-29T11:59:00+00:00",
-      "match_start_utc": "2026-11-29T12:00:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Swansea vs Cardiff · Championship\n⚽ Everton vs Liverpool · Premier League"
-      },
-      "matches": [
-        {
-          "id": "3284",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Swansea",
-          "team2": "Cardiff",
-          "hot": false,
-          "display": "⚽ Swansea vs Cardiff · Championship"
-        },
-        {
-          "id": "3278",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Everton",
-          "team2": "Liverpool",
-          "hot": false,
-          "display": "⚽ Everton vs Liverpool · Premier League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-29 06:29 PM",
