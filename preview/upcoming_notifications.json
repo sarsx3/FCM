@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:04:23+00:00",
+  "generated_at": "2026-11-29T17:05:24+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 23,
-    "upcoming_matches": 35,
+    "upcoming_notifications": 22,
+    "upcoming_matches": 34,
     "next_notification_at_local": "2026-11-29 11:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-29 10:59 PM",
-      "match_start_local": "2026-11-29 11:00 PM",
-      "send_at_utc": "2026-11-29T16:59:00+00:00",
-      "match_start_utc": "2026-11-29T17:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ AS Roma vs Monza",
-        "body": "Serie A · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3300",
-          "sport": "Football",
-          "league": "Serie A",
-          "team1": "AS Roma",
-          "team2": "Monza",
-          "hot": false,
-          "display": "⚽ AS Roma vs Monza · Serie A"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-29 11:29 PM",
