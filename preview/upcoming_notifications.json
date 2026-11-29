@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:08:21+00:00",
+  "generated_at": "2026-11-29T14:10:27+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 30,
-    "upcoming_matches": 48,
+    "upcoming_notifications": 29,
+    "upcoming_matches": 44,
     "next_notification_at_local": "2026-11-29 08:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-29 08:04 PM",
-      "match_start_local": "2026-11-29 08:05 PM",
-      "send_at_utc": "2026-11-29T14:04:00+00:00",
-      "match_start_utc": "2026-11-29T14:05:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Brighton vs Newcastle Utd · Premier League\n⚽ Fulham vs Bournemouth · Premier League\n⚽ Palace vs Hull City · Premier League\n⚽ Sunderland vs Tottenham · Premier League"
-      },
-      "matches": [
-        {
-          "id": "3282",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Brighton",
-          "team2": "Newcastle Utd",
-          "hot": false,
-          "display": "⚽ Brighton vs Newcastle Utd · Premier League"
-        },
-        {
-          "id": "3280",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Fulham",
-          "team2": "Bournemouth",
-          "hot": false,
-          "display": "⚽ Fulham vs Bournemouth · Premier League"
-        },
-        {
-          "id": "3281",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Palace",
-          "team2": "Hull City",
-          "hot": false,
-          "display": "⚽ Palace vs Hull City · Premier League"
-        },
-        {
-          "id": "3279",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Sunderland",
-          "team2": "Tottenham",
-          "hot": false,
-          "display": "⚽ Sunderland vs Tottenham · Premier League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-29 08:29 PM",
