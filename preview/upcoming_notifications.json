@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:19:19+00:00",
+  "generated_at": "2026-11-29T16:20:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 25,
-    "upcoming_matches": 38,
+    "upcoming_notifications": 24,
+    "upcoming_matches": 37,
     "next_notification_at_local": "2026-11-29 10:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-29 10:14 PM",
-      "match_start_local": "2026-11-29 10:15 PM",
-      "send_at_utc": "2026-11-29T16:14:00+00:00",
-      "match_start_utc": "2026-11-29T16:15:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Toulouse vs Rennes",
-        "body": "Ligue 1 · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3290",
-          "sport": "Football",
-          "league": "Ligue 1",
-          "team1": "Toulouse",
-          "team2": "Rennes",
-          "hot": false,
-          "display": "⚽ Toulouse vs Rennes · Ligue 1"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-29 10:29 PM",
