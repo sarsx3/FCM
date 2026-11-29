@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T13:02:20+00:00",
+  "generated_at": "2026-11-29T13:05:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "29 Nov 2026, 07:02:13 PM BST",
+    "source_last_updated": "29 Nov 2026, 07:05:17 PM BST",
     "source_events_loaded": 253,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 33,
-    "upcoming_matches": 56,
+    "upcoming_notifications": 32,
+    "upcoming_matches": 53,
     "next_notification_at_local": "2026-11-29 07:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-29 06:59 PM",
-      "match_start_local": "2026-11-29 07:00 PM",
-      "send_at_utc": "2026-11-29T12:59:00+00:00",
-      "match_start_utc": "2026-11-29T13:00:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Valencia vs Osasuna · LaLiga\n⚽ Granada vs AD Ceuta · LaLiga 2\n⚽ Eyupspor vs Başakşehir · Super Lig"
-      },
-      "matches": [
-        {
-          "id": "3309",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Valencia",
-          "team2": "Osasuna",
-          "hot": false,
-          "display": "⚽ Valencia vs Osasuna · LaLiga"
-        },
-        {
-          "id": "3313",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Granada",
-          "team2": "AD Ceuta",
-          "hot": false,
-          "display": "⚽ Granada vs AD Ceuta · LaLiga 2"
-        },
-        {
-          "id": "3317",
-          "sport": "Football",
-          "league": "Super Lig",
-          "team1": "Eyupspor",
-          "team2": "Başakşehir",
-          "hot": false,
-          "display": "⚽ Eyupspor vs Başakşehir · Super Lig"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-29 07:29 PM",
