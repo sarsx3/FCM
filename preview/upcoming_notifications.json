@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:04:00+00:00",
+  "generated_at": "2026-11-29T14:05:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 31,
-    "upcoming_matches": 51,
+    "upcoming_notifications": 30,
+    "upcoming_matches": 48,
     "next_notification_at_local": "2026-11-29 08:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-29 07:59 PM",
-      "match_start_local": "2026-11-29 08:00 PM",
-      "send_at_utc": "2026-11-29T13:59:00+00:00",
-      "match_start_utc": "2026-11-29T14:00:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ East Bengal vs Mohun Bagan · Indian Super League\n⚽ Auxerre vs Marseille · Ligue 1\n⚽ Sassuolo vs Napoli · Serie A"
-      },
-      "matches": [
-        {
-          "id": "3371",
-          "sport": "Football",
-          "league": "Indian Super League",
-          "team1": "East Bengal",
-          "team2": "Mohun Bagan",
-          "hot": false,
-          "display": "⚽ East Bengal vs Mohun Bagan · Indian Super League"
-        },
-        {
-          "id": "3289",
-          "sport": "Football",
-          "league": "Ligue 1",
-          "team1": "Auxerre",
-          "team2": "Marseille",
-          "hot": false,
-          "display": "⚽ Auxerre vs Marseille · Ligue 1"
-        },
-        {
-          "id": "3299",
-          "sport": "Football",
-          "league": "Serie A",
-          "team1": "Sassuolo",
-          "team2": "Napoli",
-          "hot": false,
-          "display": "⚽ Sassuolo vs Napoli · Serie A"
-        }
-      ]
-    },
     {
       "status": "sent",
       "send_at_local": "2026-11-29 08:04 PM",
