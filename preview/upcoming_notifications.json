@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T19:01:21+00:00",
+  "generated_at": "2026-11-29T19:05:32+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "30 Nov 2026, 01:01:13 AM BST",
+    "source_last_updated": "30 Nov 2026, 01:05:17 AM BST",
     "source_events_loaded": 222,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 19,
-    "upcoming_matches": 30,
+    "upcoming_notifications": 18,
+    "upcoming_matches": 27,
     "next_notification_at_local": "2026-11-30 01:44 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-30 12:59 AM",
-      "match_start_local": "2026-11-30 01:00 AM",
-      "send_at_utc": "2026-11-29T18:59:00+00:00",
-      "match_start_utc": "2026-11-29T19:00:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Coritiba vs Flamengo · Brasileirão Série A\n⚽ Vitoria vs Santos · Brasileirão Série A\n⚽ N.E.C. vs FC Twente Enschede · Eredivisie"
-      },
-      "matches": [
-        {
-          "id": "3341",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Coritiba",
-          "team2": "Flamengo",
-          "hot": false,
-          "display": "⚽ Coritiba vs Flamengo · Brasileirão Série A"
-        },
-        {
-          "id": "3340",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Vitoria",
-          "team2": "Santos",
-          "hot": false,
-          "display": "⚽ Vitoria vs Santos · Brasileirão Série A"
-        },
-        {
-          "id": "3358",
-          "sport": "Football",
-          "league": "Eredivisie",
-          "team1": "N.E.C.",
-          "team2": "FC Twente Enschede",
-          "hot": false,
-          "display": "⚽ N.E.C. vs FC Twente Enschede · Eredivisie"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-30 01:44 AM",
