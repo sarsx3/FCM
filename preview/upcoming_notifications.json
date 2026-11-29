@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:34:21+00:00",
+  "generated_at": "2026-11-29T11:35:27+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 36,
-    "upcoming_matches": 63,
+    "upcoming_notifications": 35,
+    "upcoming_matches": 61,
     "next_notification_at_local": "2026-11-29 05:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-29 05:29 PM",
-      "match_start_local": "2026-11-29 05:30 PM",
-      "send_at_utc": "2026-11-29T11:29:00+00:00",
-      "match_start_utc": "2026-11-29T11:30:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Goa vs Kerala Blasters · Indian Super League\n⚽ Udinese vs Fiorentina · Serie A"
-      },
-      "matches": [
-        {
-          "id": "3370",
-          "sport": "Football",
-          "league": "Indian Super League",
-          "team1": "Goa",
-          "team2": "Kerala Blasters",
-          "hot": false,
-          "display": "⚽ Goa vs Kerala Blasters · Indian Super League"
-        },
-        {
-          "id": "3298",
-          "sport": "Football",
-          "league": "Serie A",
-          "team1": "Udinese",
-          "team2": "Fiorentina",
-          "hot": false,
-          "display": "⚽ Udinese vs Fiorentina · Serie A"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-29 05:59 PM",
