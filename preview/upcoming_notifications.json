@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:11:18+00:00",
+  "generated_at": "2026-11-30T12:15:32+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 53,
-    "upcoming_matches": 124,
+    "upcoming_notifications": 54,
+    "upcoming_matches": 126,
     "next_notification_at_local": "2026-11-30 06:29 PM"
   },
   "upcoming_notifications": [
@@ -1875,6 +1875,38 @@
           "team2": "Svay Rieng",
           "hot": false,
           "display": "⚽ Shanghai Shenhua vs Svay Rieng · AFC Champions League Two"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 06:14 PM",
+      "match_start_local": "2026-12-03 06:15 PM",
+      "send_at_utc": "2026-12-03T12:14:00+00:00",
+      "match_start_utc": "2026-12-03T12:15:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Kitchee vs Kuching City FC · AFC Champions League Two\n⚽ Phnom Penh Crown vs Gangwon FC · AFC Champions League Two"
+      },
+      "matches": [
+        {
+          "id": "3443",
+          "sport": "Football",
+          "league": "AFC Champions League Two",
+          "team1": "Kitchee",
+          "team2": "Kuching City FC",
+          "hot": false,
+          "display": "⚽ Kitchee vs Kuching City FC · AFC Champions League Two"
+        },
+        {
+          "id": "3442",
+          "sport": "Football",
+          "league": "AFC Champions League Two",
+          "team1": "Phnom Penh Crown",
+          "team2": "Gangwon FC",
+          "hot": false,
+          "display": "⚽ Phnom Penh Crown vs Gangwon FC · AFC Champions League Two"
         }
       ]
     }
