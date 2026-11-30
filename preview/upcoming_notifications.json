@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T12:07:18+00:00",
+  "generated_at": "2026-11-30T12:09:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "30 Nov 2026, 06:07:15 PM BST",
+    "source_last_updated": "30 Nov 2026, 06:09:21 PM BST",
     "source_events_loaded": 203,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 12,
-    "upcoming_matches": 16,
+    "upcoming_notifications": 53,
+    "upcoming_matches": 124,
     "next_notification_at_local": "2026-11-30 06:29 PM"
   },
   "upcoming_notifications": [
@@ -311,14 +311,138 @@
     },
     {
       "status": "scheduled",
+      "send_at_local": "2026-11-30 11:59 PM",
+      "match_start_local": "2026-12-01 12:00 AM",
+      "send_at_utc": "2026-11-30T17:59:00+00:00",
+      "match_start_utc": "2026-11-30T18:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Besiktas vs Galatasaray",
+        "body": "Super Lig · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3397",
+          "sport": "Football",
+          "league": "Super Lig",
+          "team1": "Besiktas",
+          "team2": "Galatasaray",
+          "hot": false,
+          "display": "⚽ Besiktas vs Galatasaray · Super Lig"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 01:29 AM",
+      "match_start_local": "2026-12-01 01:30 AM",
+      "send_at_utc": "2026-11-30T19:29:00+00:00",
+      "match_start_utc": "2026-11-30T19:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Real Oviedo vs Real Club Celta Fortuna",
+        "body": "LaLiga 2 · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3396",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Real Oviedo",
+          "team2": "Real Club Celta Fortuna",
+          "hot": false,
+          "display": "⚽ Real Oviedo vs Real Club Celta Fortuna · LaLiga 2"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 01:44 AM",
+      "match_start_local": "2026-12-01 01:45 AM",
+      "send_at_utc": "2026-11-30T19:44:00+00:00",
+      "match_start_utc": "2026-11-30T19:45:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Cagliari vs AC Milan",
+        "body": "Serie A · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3389",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Cagliari",
+          "team2": "AC Milan",
+          "hot": false,
+          "display": "⚽ Cagliari vs AC Milan · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 01:59 AM",
+      "match_start_local": "2026-12-01 02:00 AM",
+      "send_at_utc": "2026-11-30T19:59:00+00:00",
+      "match_start_utc": "2026-11-30T20:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Espanyol vs Getafe CF",
+        "body": "LaLiga · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3395",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Espanyol",
+          "team2": "Getafe CF",
+          "hot": false,
+          "display": "⚽ Espanyol vs Getafe CF · LaLiga"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 02:14 AM",
+      "match_start_local": "2026-12-01 02:15 AM",
+      "send_at_utc": "2026-11-30T20:14:00+00:00",
+      "match_start_utc": "2026-11-30T20:15:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Benfica vs Famalicão · Liga Portugal\n⚽ Casa Pia vs SC Braga · Liga Portugal"
+      },
+      "matches": [
+        {
+          "id": "3391",
+          "sport": "Football",
+          "league": "Liga Portugal",
+          "team1": "Benfica",
+          "team2": "Famalicão",
+          "hot": false,
+          "display": "⚽ Benfica vs Famalicão · Liga Portugal"
+        },
+        {
+          "id": "3390",
+          "sport": "Football",
+          "league": "Liga Portugal",
+          "team1": "Casa Pia",
+          "team2": "SC Braga",
+          "hot": false,
+          "display": "⚽ Casa Pia vs SC Braga · Liga Portugal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
       "send_at_local": "2026-12-01 03:59 AM",
       "match_start_local": "2026-12-01 04:00 AM",
       "send_at_utc": "2026-11-30T21:59:00+00:00",
       "match_start_utc": "2026-11-30T22:00:00+00:00",
-      "match_count": 1,
+      "match_count": 2,
       "notification": {
-        "title": "🏏 New Zealand vs India",
-        "body": "ICC Test Championship · Starting soon"
+        "title": "⏰ 2 matches starting soon",
+        "body": "🏏 New Zealand vs India · ICC Test Championship\n🏏 New Zealand vs India · ICC Test Championship"
       },
       "matches": [
         {
@@ -329,6 +453,1428 @@
           "team2": "India",
           "hot": false,
           "display": "🏏 New Zealand vs India · ICC Test Championship"
+        },
+        {
+          "id": "3398",
+          "sport": "Cricket",
+          "league": "ICC Test Championship",
+          "team1": "New Zealand",
+          "team2": "India",
+          "hot": false,
+          "display": "🏏 New Zealand vs India · ICC Test Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 02:09 PM",
+      "match_start_local": "2026-12-01 02:10 PM",
+      "send_at_utc": "2026-12-01T08:09:00+00:00",
+      "match_start_utc": "2026-12-01T08:10:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Melbourne Renegades Women vs Brisbane Heat Women",
+        "body": "Women's Big Bash League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3399",
+          "sport": "Cricket",
+          "league": "Women's Big Bash League",
+          "team1": "Melbourne Renegades Women",
+          "team2": "Brisbane Heat Women",
+          "hot": false,
+          "display": "🏏 Melbourne Renegades Women vs Brisbane Heat Women · Women's Big Bash League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 03:59 PM",
+      "match_start_local": "2026-12-01 04:00 PM",
+      "send_at_utc": "2026-12-01T09:59:00+00:00",
+      "match_start_utc": "2026-12-01T10:00:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Kashiwa Reysol vs Công An Hà Nội · AFC Champions League Elite\n⚽ Pohang Steelers vs Shanghai Port · AFC Champions League Elite\n⚽ Vissel Kobe vs Newcastle Jets · AFC Champions League Elite"
+      },
+      "matches": [
+        {
+          "id": "3375",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Kashiwa Reysol",
+          "team2": "Công An Hà Nội",
+          "hot": false,
+          "display": "⚽ Kashiwa Reysol vs Công An Hà Nội · AFC Champions League Elite"
+        },
+        {
+          "id": "3373",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Pohang Steelers",
+          "team2": "Shanghai Port",
+          "hot": false,
+          "display": "⚽ Pohang Steelers vs Shanghai Port · AFC Champions League Elite"
+        },
+        {
+          "id": "3374",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Vissel Kobe",
+          "team2": "Newcastle Jets",
+          "hot": false,
+          "display": "⚽ Vissel Kobe vs Newcastle Jets · AFC Champions League Elite"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 05:29 PM",
+      "match_start_local": "2026-12-01 05:30 PM",
+      "send_at_utc": "2026-12-01T11:29:00+00:00",
+      "match_start_utc": "2026-12-01T11:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 South Africa vs Bangladesh",
+        "body": "ODI International · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3400",
+          "sport": "Cricket",
+          "league": "ODI International",
+          "team1": "South Africa",
+          "team2": "Bangladesh",
+          "hot": false,
+          "display": "🏏 South Africa vs Bangladesh · ODI International"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 06:14 PM",
+      "match_start_local": "2026-12-01 06:15 PM",
+      "send_at_utc": "2026-12-01T12:14:00+00:00",
+      "match_start_utc": "2026-12-01T12:15:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Beijing Guoan vs Ratchaburi FC · AFC Champions League Elite\n⚽ Buriram United vs Kyoto · AFC Champions League Elite\n⚽ Johor Darul Ta’zim vs Daejeon Hana Citizen · AFC Champions League Elite"
+      },
+      "matches": [
+        {
+          "id": "3376",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Beijing Guoan",
+          "team2": "Ratchaburi FC",
+          "hot": false,
+          "display": "⚽ Beijing Guoan vs Ratchaburi FC · AFC Champions League Elite"
+        },
+        {
+          "id": "3377",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Buriram United",
+          "team2": "Kyoto",
+          "hot": false,
+          "display": "⚽ Buriram United vs Kyoto · AFC Champions League Elite"
+        },
+        {
+          "id": "3378",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Johor Darul Ta’zim",
+          "team2": "Daejeon Hana Citizen",
+          "hot": false,
+          "display": "⚽ Johor Darul Ta’zim vs Daejeon Hana Citizen · AFC Champions League Elite"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 06:29 PM",
+      "match_start_local": "2026-12-01 06:30 PM",
+      "send_at_utc": "2026-12-01T12:29:00+00:00",
+      "match_start_utc": "2026-12-01T12:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Australia U17 vs Senegal U17 · U17 World Championship\n⚽ Mali U17 vs Dominican Republic U17 · U17 World Championship"
+      },
+      "matches": [
+        {
+          "id": "3381",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "Australia U17",
+          "team2": "Senegal U17",
+          "hot": false,
+          "display": "⚽ Australia U17 vs Senegal U17 · U17 World Championship"
+        },
+        {
+          "id": "3382",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "Mali U17",
+          "team2": "Dominican Republic U17",
+          "hot": false,
+          "display": "⚽ Mali U17 vs Dominican Republic U17 · U17 World Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 06:59 PM",
+      "match_start_local": "2026-12-01 07:00 PM",
+      "send_at_utc": "2026-12-01T12:59:00+00:00",
+      "match_start_utc": "2026-12-01T13:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ South Korea U17 vs Japan U17",
+        "body": "U17 World Championship · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3383",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "South Korea U17",
+          "team2": "Japan U17",
+          "hot": false,
+          "display": "⚽ South Korea U17 vs Japan U17 · U17 World Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 07:19 PM",
+      "match_start_local": "2026-12-01 07:20 PM",
+      "send_at_utc": "2026-12-01T13:19:00+00:00",
+      "match_start_utc": "2026-12-01T13:20:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Al-Taawon vs Al Wehda Mecca",
+        "body": "King's Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3392",
+          "sport": "Football",
+          "league": "King's Cup",
+          "team1": "Al-Taawon",
+          "team2": "Al Wehda Mecca",
+          "hot": false,
+          "display": "⚽ Al-Taawon vs Al Wehda Mecca · King's Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 07:29 PM",
+      "match_start_local": "2026-12-01 07:30 PM",
+      "send_at_utc": "2026-12-01T13:29:00+00:00",
+      "match_start_utc": "2026-12-01T13:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Serbia U17 vs China U17",
+        "body": "U17 World Championship · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3384",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "Serbia U17",
+          "team2": "China U17",
+          "hot": false,
+          "display": "⚽ Serbia U17 vs China U17 · U17 World Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 08:29 PM",
+      "match_start_local": "2026-12-01 08:30 PM",
+      "send_at_utc": "2026-12-01T14:29:00+00:00",
+      "match_start_utc": "2026-12-01T14:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "🏏 Sharjah Warriorz vs Gulf Giants · ILT20 2026\n⚽ Greece U17 vs Ecuador U17 · U17 World Championship"
+      },
+      "matches": [
+        {
+          "id": "3401",
+          "sport": "Cricket",
+          "league": "ILT20 2026",
+          "team1": "Sharjah Warriorz",
+          "team2": "Gulf Giants",
+          "hot": false,
+          "display": "🏏 Sharjah Warriorz vs Gulf Giants · ILT20 2026"
+        },
+        {
+          "id": "3385",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "Greece U17",
+          "team2": "Ecuador U17",
+          "hot": false,
+          "display": "⚽ Greece U17 vs Ecuador U17 · U17 World Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 08:59 PM",
+      "match_start_local": "2026-12-01 09:00 PM",
+      "send_at_utc": "2026-12-01T14:59:00+00:00",
+      "match_start_utc": "2026-12-01T15:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Egypt U17 vs Colombia U17",
+        "body": "U17 World Championship · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3386",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "Egypt U17",
+          "team2": "Colombia U17",
+          "hot": false,
+          "display": "⚽ Egypt U17 vs Colombia U17 · U17 World Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 09:29 PM",
+      "match_start_local": "2026-12-01 09:30 PM",
+      "send_at_utc": "2026-12-01T15:29:00+00:00",
+      "match_start_utc": "2026-12-01T15:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ France U17 vs Uganda U17 · U17 World Championship\n⚽ Venezuela U17 vs Algeria U17 · U17 World Championship"
+      },
+      "matches": [
+        {
+          "id": "3388",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "France U17",
+          "team2": "Uganda U17",
+          "hot": false,
+          "display": "⚽ France U17 vs Uganda U17 · U17 World Championship"
+        },
+        {
+          "id": "3387",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "Venezuela U17",
+          "team2": "Algeria U17",
+          "hot": false,
+          "display": "⚽ Venezuela U17 vs Algeria U17 · U17 World Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 10:59 PM",
+      "match_start_local": "2026-12-01 11:00 PM",
+      "send_at_utc": "2026-12-01T16:59:00+00:00",
+      "match_start_utc": "2026-12-01T17:00:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Holstein Kiel vs 1. FC Köln · DFB-Pokal\n⚽ Stuttgart vs Dynamo Dresden · DFB-Pokal\n⚽ Al-Nassr vs Al-Kholood · King's Cup\n⚽ Qadisiya vs NEOM SC · King's Cup"
+      },
+      "matches": [
+        {
+          "id": "3380",
+          "sport": "Football",
+          "league": "DFB-Pokal",
+          "team1": "Holstein Kiel",
+          "team2": "1. FC Köln",
+          "hot": false,
+          "display": "⚽ Holstein Kiel vs 1. FC Köln · DFB-Pokal"
+        },
+        {
+          "id": "3379",
+          "sport": "Football",
+          "league": "DFB-Pokal",
+          "team1": "Stuttgart",
+          "team2": "Dynamo Dresden",
+          "hot": false,
+          "display": "⚽ Stuttgart vs Dynamo Dresden · DFB-Pokal"
+        },
+        {
+          "id": "3393",
+          "sport": "Football",
+          "league": "King's Cup",
+          "team1": "Al-Nassr",
+          "team2": "Al-Kholood",
+          "hot": false,
+          "display": "⚽ Al-Nassr vs Al-Kholood · King's Cup"
+        },
+        {
+          "id": "3394",
+          "sport": "Football",
+          "league": "King's Cup",
+          "team1": "Qadisiya",
+          "team2": "NEOM SC",
+          "hot": false,
+          "display": "⚽ Qadisiya vs NEOM SC · King's Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-01 11:59 PM",
+      "match_start_local": "2026-12-02 12:00 AM",
+      "send_at_utc": "2026-12-01T17:59:00+00:00",
+      "match_start_utc": "2026-12-01T18:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Antequera CF vs Levante · Copa del Rey\n⚽ Reus FC Reddis vs Racing Santander · Copa del Rey"
+      },
+      "matches": [
+        {
+          "id": "3425",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Antequera CF",
+          "team2": "Levante",
+          "hot": false,
+          "display": "⚽ Antequera CF vs Levante · Copa del Rey"
+        },
+        {
+          "id": "3424",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Reus FC Reddis",
+          "team2": "Racing Santander",
+          "hot": false,
+          "display": "⚽ Reus FC Reddis vs Racing Santander · Copa del Rey"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 12:29 AM",
+      "match_start_local": "2026-12-02 12:30 AM",
+      "send_at_utc": "2026-12-01T18:29:00+00:00",
+      "match_start_utc": "2026-12-01T18:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Huesca vs Girona",
+        "body": "Copa del Rey · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3426",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Huesca",
+          "team2": "Girona",
+          "hot": false,
+          "display": "⚽ Huesca vs Girona · Copa del Rey"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 12:59 AM",
+      "match_start_local": "2026-12-02 01:00 AM",
+      "send_at_utc": "2026-12-01T18:59:00+00:00",
+      "match_start_utc": "2026-12-01T19:00:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Albacete vs Las Palmas · Copa del Rey\n⚽ Ponferradina vs Andorra · Copa del Rey\n⚽ Leyton Orient vs Peterborough · League One"
+      },
+      "matches": [
+        {
+          "id": "3428",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Albacete",
+          "team2": "Las Palmas",
+          "hot": false,
+          "display": "⚽ Albacete vs Las Palmas · Copa del Rey"
+        },
+        {
+          "id": "3427",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Ponferradina",
+          "team2": "Andorra",
+          "hot": false,
+          "display": "⚽ Ponferradina vs Andorra · Copa del Rey"
+        },
+        {
+          "id": "3407",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Leyton Orient",
+          "team2": "Peterborough",
+          "hot": false,
+          "display": "⚽ Leyton Orient vs Peterborough · League One"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 01:44 AM",
+      "match_start_local": "2026-12-02 01:45 AM",
+      "send_at_utc": "2026-12-01T19:44:00+00:00",
+      "match_start_utc": "2026-12-01T19:45:00+00:00",
+      "match_count": 12,
+      "notification": {
+        "title": "⏰ 12 matches starting soon",
+        "body": "⚽ Bayern vs Hertha BSC · DFB-Pokal\n⚽ Gladbach vs Darmstadt 98 · DFB-Pokal\n⚽ Barnsley vs Wycombe · League One\n⚽ Blackpool vs Luton · League One\n⚽ Bradford vs MK Dons · League One\n⚽ Burton vs Wigan · League One\n+ 6 more matches in the app"
+      },
+      "matches": [
+        {
+          "id": "3420",
+          "sport": "Football",
+          "league": "DFB-Pokal",
+          "team1": "Bayern",
+          "team2": "Hertha BSC",
+          "hot": false,
+          "display": "⚽ Bayern vs Hertha BSC · DFB-Pokal"
+        },
+        {
+          "id": "3419",
+          "sport": "Football",
+          "league": "DFB-Pokal",
+          "team1": "Gladbach",
+          "team2": "Darmstadt 98",
+          "hot": false,
+          "display": "⚽ Gladbach vs Darmstadt 98 · DFB-Pokal"
+        },
+        {
+          "id": "3417",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Barnsley",
+          "team2": "Wycombe",
+          "hot": false,
+          "display": "⚽ Barnsley vs Wycombe · League One"
+        },
+        {
+          "id": "3416",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Blackpool",
+          "team2": "Luton",
+          "hot": false,
+          "display": "⚽ Blackpool vs Luton · League One"
+        },
+        {
+          "id": "3415",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Bradford",
+          "team2": "MK Dons",
+          "hot": false,
+          "display": "⚽ Bradford vs MK Dons · League One"
+        },
+        {
+          "id": "3414",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Burton",
+          "team2": "Wigan",
+          "hot": false,
+          "display": "⚽ Burton vs Wigan · League One"
+        },
+        {
+          "id": "3413",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Cambridge",
+          "team2": "Leicester City",
+          "hot": false,
+          "display": "⚽ Cambridge vs Leicester City · League One"
+        },
+        {
+          "id": "3412",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Huddersfield",
+          "team2": "Stevenage",
+          "hot": false,
+          "display": "⚽ Huddersfield vs Stevenage · League One"
+        },
+        {
+          "id": "3411",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Mansfield",
+          "team2": "Stockport",
+          "hot": false,
+          "display": "⚽ Mansfield vs Stockport · League One"
+        },
+        {
+          "id": "3410",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Notts County",
+          "team2": "AFC Wimbledon",
+          "hot": false,
+          "display": "⚽ Notts County vs AFC Wimbledon · League One"
+        },
+        {
+          "id": "3409",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Oxford Utd",
+          "team2": "Sheffield Wed",
+          "hot": false,
+          "display": "⚽ Oxford Utd vs Sheffield Wed · League One"
+        },
+        {
+          "id": "3408",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Plymouth",
+          "team2": "Bromley",
+          "hot": false,
+          "display": "⚽ Plymouth vs Bromley · League One"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 01:59 AM",
+      "match_start_local": "2026-12-02 02:00 AM",
+      "send_at_utc": "2026-12-01T19:59:00+00:00",
+      "match_start_utc": "2026-12-01T20:00:00+00:00",
+      "match_count": 8,
+      "notification": {
+        "title": "⏰ 8 matches starting soon",
+        "body": "⚽ CE Europa vs Rayo · Copa del Rey\n⚽ Cartagena vs Elche · Copa del Rey\n⚽ Extremadura UD vs Betis · Copa del Rey\n⚽ Gimnastica Torrelavega vs Alaves · Copa del Rey\n⚽ Numancia vs Athletic Bilbao · Copa del Rey\n⚽ Inter vs Genoa · Coppa Italia\n+ 2 more matches in the app"
+      },
+      "matches": [
+        {
+          "id": "3431",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "CE Europa",
+          "team2": "Rayo",
+          "hot": false,
+          "display": "⚽ CE Europa vs Rayo · Copa del Rey"
+        },
+        {
+          "id": "3432",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Cartagena",
+          "team2": "Elche",
+          "hot": false,
+          "display": "⚽ Cartagena vs Elche · Copa del Rey"
+        },
+        {
+          "id": "3433",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Extremadura UD",
+          "team2": "Betis",
+          "hot": false,
+          "display": "⚽ Extremadura UD vs Betis · Copa del Rey"
+        },
+        {
+          "id": "3429",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Gimnastica Torrelavega",
+          "team2": "Alaves",
+          "hot": false,
+          "display": "⚽ Gimnastica Torrelavega vs Alaves · Copa del Rey"
+        },
+        {
+          "id": "3430",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Numancia",
+          "team2": "Athletic Bilbao",
+          "hot": false,
+          "display": "⚽ Numancia vs Athletic Bilbao · Copa del Rey"
+        },
+        {
+          "id": "3423",
+          "sport": "Football",
+          "league": "Coppa Italia",
+          "team1": "Inter",
+          "team2": "Genoa",
+          "hot": false,
+          "display": "⚽ Inter vs Genoa · Coppa Italia"
+        },
+        {
+          "id": "3418",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Reading",
+          "team2": "Doncaster",
+          "hot": false,
+          "display": "⚽ Reading vs Doncaster · League One"
+        },
+        {
+          "id": "3406",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Coventry",
+          "team2": "Ipswich",
+          "hot": false,
+          "display": "⚽ Coventry vs Ipswich · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 02:14 PM",
+      "match_start_local": "2026-12-02 02:15 PM",
+      "send_at_utc": "2026-12-02T08:14:00+00:00",
+      "match_start_utc": "2026-12-02T08:15:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Australia vs England",
+        "body": "T20I · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3435",
+          "sport": "Cricket",
+          "league": "T20I",
+          "team1": "Australia",
+          "team2": "England",
+          "hot": false,
+          "display": "🏏 Australia vs England · T20I"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 03:59 PM",
+      "match_start_local": "2026-12-02 04:00 PM",
+      "send_at_utc": "2026-12-02T09:59:00+00:00",
+      "match_start_utc": "2026-12-02T10:00:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Jeonbuk Hyundai Motors vs Gamba Osaka · AFC Champions League Elite\n⚽ FC Seoul vs Melbourne Victory · AFC Champions League Two\n⚽ Viettel vs Persib Bandung · AFC Champions League Two\n🏏 Abu Dhabi Knight Riders vs Desert Vipers · ILT20 2026"
+      },
+      "matches": [
+        {
+          "id": "3402",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Jeonbuk Hyundai Motors",
+          "team2": "Gamba Osaka",
+          "hot": false,
+          "display": "⚽ Jeonbuk Hyundai Motors vs Gamba Osaka · AFC Champions League Elite"
+        },
+        {
+          "id": "3404",
+          "sport": "Football",
+          "league": "AFC Champions League Two",
+          "team1": "FC Seoul",
+          "team2": "Melbourne Victory",
+          "hot": false,
+          "display": "⚽ FC Seoul vs Melbourne Victory · AFC Champions League Two"
+        },
+        {
+          "id": "3405",
+          "sport": "Football",
+          "league": "AFC Champions League Two",
+          "team1": "Viettel",
+          "team2": "Persib Bandung",
+          "hot": false,
+          "display": "⚽ Viettel vs Persib Bandung · AFC Champions League Two"
+        },
+        {
+          "id": "3436",
+          "sport": "Cricket",
+          "league": "ILT20 2026",
+          "team1": "Abu Dhabi Knight Riders",
+          "team2": "Desert Vipers",
+          "hot": false,
+          "display": "🏏 Abu Dhabi Knight Riders vs Desert Vipers · ILT20 2026"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 06:14 PM",
+      "match_start_local": "2026-12-02 06:15 PM",
+      "send_at_utc": "2026-12-02T12:14:00+00:00",
+      "match_start_utc": "2026-12-02T12:15:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Port FC vs Kashima Antlers",
+        "body": "AFC Champions League Elite · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3403",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Port FC",
+          "team2": "Kashima Antlers",
+          "hot": false,
+          "display": "⚽ Port FC vs Kashima Antlers · AFC Champions League Elite"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 08:29 PM",
+      "match_start_local": "2026-12-02 08:30 PM",
+      "send_at_utc": "2026-12-02T14:29:00+00:00",
+      "match_start_utc": "2026-12-02T14:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Dubai Capitals vs MI Emirates",
+        "body": "ILT20 2026 · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3437",
+          "sport": "Cricket",
+          "league": "ILT20 2026",
+          "team1": "Dubai Capitals",
+          "team2": "MI Emirates",
+          "hot": false,
+          "display": "🏏 Dubai Capitals vs MI Emirates · ILT20 2026"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 10:59 PM",
+      "match_start_local": "2026-12-02 11:00 PM",
+      "send_at_utc": "2026-12-02T16:59:00+00:00",
+      "match_start_utc": "2026-12-02T17:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ FC Kaiserslautern vs Freiburg · DFB-Pokal\n⚽ Leverkusen vs RB Leipzig · DFB-Pokal"
+      },
+      "matches": [
+        {
+          "id": "3422",
+          "sport": "Football",
+          "league": "DFB-Pokal",
+          "team1": "FC Kaiserslautern",
+          "team2": "Freiburg",
+          "hot": false,
+          "display": "⚽ FC Kaiserslautern vs Freiburg · DFB-Pokal"
+        },
+        {
+          "id": "3421",
+          "sport": "Football",
+          "league": "DFB-Pokal",
+          "team1": "Leverkusen",
+          "team2": "RB Leipzig",
+          "hot": false,
+          "display": "⚽ Leverkusen vs RB Leipzig · DFB-Pokal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 11:29 PM",
+      "match_start_local": "2026-12-02 11:30 PM",
+      "send_at_utc": "2026-12-02T17:29:00+00:00",
+      "match_start_utc": "2026-12-02T17:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ AD Ceuta vs Cadiz",
+        "body": "Copa del Rey · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3434",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "AD Ceuta",
+          "team2": "Cadiz",
+          "hot": false,
+          "display": "⚽ AD Ceuta vs Cadiz · Copa del Rey"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-02 11:59 PM",
+      "match_start_local": "2026-12-03 12:00 AM",
+      "send_at_utc": "2026-12-02T17:59:00+00:00",
+      "match_start_utc": "2026-12-02T18:00:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Portugalete vs Deportivo · Copa del Rey\n⚽ Sant Andreu vs Eibar · Copa del Rey\n⚽ Real Sociedad vs Real Madrid · LaLiga"
+      },
+      "matches": [
+        {
+          "id": "3470",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Portugalete",
+          "team2": "Deportivo",
+          "hot": false,
+          "display": "⚽ Portugalete vs Deportivo · Copa del Rey"
+        },
+        {
+          "id": "3471",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Sant Andreu",
+          "team2": "Eibar",
+          "hot": false,
+          "display": "⚽ Sant Andreu vs Eibar · Copa del Rey"
+        },
+        {
+          "id": "3468",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Real Sociedad",
+          "team2": "Real Madrid",
+          "hot": false,
+          "display": "⚽ Real Sociedad vs Real Madrid · LaLiga"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 12:59 AM",
+      "match_start_local": "2026-12-03 01:00 AM",
+      "send_at_utc": "2026-12-02T18:59:00+00:00",
+      "match_start_utc": "2026-12-02T19:00:00+00:00",
+      "match_count": 6,
+      "notification": {
+        "title": "⏰ 6 matches starting soon",
+        "body": "⚽ Almeria vs Granada · Copa del Rey\n⚽ CD Eldense vs Tenerife · Copa del Rey\n⚽ Cultural Leonesa vs Castellon · Copa del Rey\n⚽ Mirandes vs Leganés · Copa del Rey\n⚽ Sabadell vs Sporting Gijon · Copa del Rey\n⚽ Zamora vs Valladolid · Copa del Rey"
+      },
+      "matches": [
+        {
+          "id": "3477",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Almeria",
+          "team2": "Granada",
+          "hot": false,
+          "display": "⚽ Almeria vs Granada · Copa del Rey"
+        },
+        {
+          "id": "3476",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "CD Eldense",
+          "team2": "Tenerife",
+          "hot": false,
+          "display": "⚽ CD Eldense vs Tenerife · Copa del Rey"
+        },
+        {
+          "id": "3473",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Cultural Leonesa",
+          "team2": "Castellon",
+          "hot": false,
+          "display": "⚽ Cultural Leonesa vs Castellon · Copa del Rey"
+        },
+        {
+          "id": "3474",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Mirandes",
+          "team2": "Leganés",
+          "hot": false,
+          "display": "⚽ Mirandes vs Leganés · Copa del Rey"
+        },
+        {
+          "id": "3475",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Sabadell",
+          "team2": "Sporting Gijon",
+          "hot": false,
+          "display": "⚽ Sabadell vs Sporting Gijon · Copa del Rey"
+        },
+        {
+          "id": "3472",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Zamora",
+          "team2": "Valladolid",
+          "hot": false,
+          "display": "⚽ Zamora vs Valladolid · Copa del Rey"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 01:29 AM",
+      "match_start_local": "2026-12-03 01:30 AM",
+      "send_at_utc": "2026-12-02T19:29:00+00:00",
+      "match_start_utc": "2026-12-02T19:30:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Chelsea vs Palace · Premier League\n⚽ Hull City vs Forest · Premier League\n⚽ Liverpool vs Sunderland · Premier League\n⚽ Man City vs Leeds · Premier League"
+      },
+      "matches": [
+        {
+          "id": "3457",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Chelsea",
+          "team2": "Palace",
+          "hot": false,
+          "display": "⚽ Chelsea vs Palace · Premier League"
+        },
+        {
+          "id": "3456",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Hull City",
+          "team2": "Forest",
+          "hot": false,
+          "display": "⚽ Hull City vs Forest · Premier League"
+        },
+        {
+          "id": "3455",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Liverpool",
+          "team2": "Sunderland",
+          "hot": false,
+          "display": "⚽ Liverpool vs Sunderland · Premier League"
+        },
+        {
+          "id": "3454",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Man City",
+          "team2": "Leeds",
+          "hot": false,
+          "display": "⚽ Man City vs Leeds · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 01:44 AM",
+      "match_start_local": "2026-12-03 01:45 AM",
+      "send_at_utc": "2026-12-02T19:44:00+00:00",
+      "match_start_utc": "2026-12-02T19:45:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Bochum vs Augsburg · DFB-Pokal\n⚽ Eintracht vs Dortmund · DFB-Pokal"
+      },
+      "matches": [
+        {
+          "id": "3463",
+          "sport": "Football",
+          "league": "DFB-Pokal",
+          "team1": "Bochum",
+          "team2": "Augsburg",
+          "hot": false,
+          "display": "⚽ Bochum vs Augsburg · DFB-Pokal"
+        },
+        {
+          "id": "3462",
+          "sport": "Football",
+          "league": "DFB-Pokal",
+          "team1": "Eintracht",
+          "team2": "Dortmund",
+          "hot": false,
+          "display": "⚽ Eintracht vs Dortmund · DFB-Pokal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 01:59 AM",
+      "match_start_local": "2026-12-03 02:00 AM",
+      "send_at_utc": "2026-12-02T19:59:00+00:00",
+      "match_start_utc": "2026-12-02T20:00:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Arosa SC vs RC Celta · Copa del Rey\n⚽ Rayo Majadahonda vs Mallorca · Copa del Rey\n⚽ Sestao River vs Villarreal · Copa del Rey\n⚽ Como vs Cremonese · Coppa Italia"
+      },
+      "matches": [
+        {
+          "id": "3479",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Arosa SC",
+          "team2": "RC Celta",
+          "hot": false,
+          "display": "⚽ Arosa SC vs RC Celta · Copa del Rey"
+        },
+        {
+          "id": "3480",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Rayo Majadahonda",
+          "team2": "Mallorca",
+          "hot": false,
+          "display": "⚽ Rayo Majadahonda vs Mallorca · Copa del Rey"
+        },
+        {
+          "id": "3478",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Sestao River",
+          "team2": "Villarreal",
+          "hot": false,
+          "display": "⚽ Sestao River vs Villarreal · Copa del Rey"
+        },
+        {
+          "id": "3464",
+          "sport": "Football",
+          "league": "Coppa Italia",
+          "team1": "Como",
+          "team2": "Cremonese",
+          "hot": false,
+          "display": "⚽ Como vs Cremonese · Coppa Italia"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 02:14 AM",
+      "match_start_local": "2026-12-03 02:15 AM",
+      "send_at_utc": "2026-12-02T20:14:00+00:00",
+      "match_start_utc": "2026-12-02T20:15:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Aston Villa vs Everton · Premier League\n⚽ Bournemouth vs Brighton · Premier League\n⚽ Brentford vs Arsenal · Premier League\n⚽ Newcastle Utd vs Man Utd · Premier League"
+      },
+      "matches": [
+        {
+          "id": "3460",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Aston Villa",
+          "team2": "Everton",
+          "hot": false,
+          "display": "⚽ Aston Villa vs Everton · Premier League"
+        },
+        {
+          "id": "3461",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Bournemouth",
+          "team2": "Brighton",
+          "hot": false,
+          "display": "⚽ Bournemouth vs Brighton · Premier League"
+        },
+        {
+          "id": "3459",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Brentford",
+          "team2": "Arsenal",
+          "hot": false,
+          "display": "⚽ Brentford vs Arsenal · Premier League"
+        },
+        {
+          "id": "3458",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Newcastle Utd",
+          "team2": "Man Utd",
+          "hot": false,
+          "display": "⚽ Newcastle Utd vs Man Utd · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 02:29 AM",
+      "match_start_local": "2026-12-03 02:30 AM",
+      "send_at_utc": "2026-12-02T20:29:00+00:00",
+      "match_start_utc": "2026-12-02T20:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ FC Barcelona vs Atl. Madrid",
+        "body": "LaLiga · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3469",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "FC Barcelona",
+          "team2": "Atl. Madrid",
+          "hot": false,
+          "display": "⚽ FC Barcelona vs Atl. Madrid · LaLiga"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 05:59 AM",
+      "match_start_local": "2026-12-03 06:00 AM",
+      "send_at_utc": "2026-12-02T23:59:00+00:00",
+      "match_start_utc": "2026-12-03T00:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Revolution vs Philadelphia Union",
+        "body": "MLS · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3481",
+          "sport": "Football",
+          "league": "MLS",
+          "team1": "Revolution",
+          "team2": "Philadelphia Union",
+          "hot": false,
+          "display": "⚽ Revolution vs Philadelphia Union · MLS"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 06:29 AM",
+      "match_start_local": "2026-12-03 06:30 AM",
+      "send_at_utc": "2026-12-03T00:29:00+00:00",
+      "match_start_utc": "2026-12-03T00:30:00+00:00",
+      "match_count": 10,
+      "notification": {
+        "title": "⏰ 10 matches starting soon",
+        "body": "⚽ Athletico-PR vs São Paulo · Brasileirão Série A\n⚽ Bahia vs Atlético Mineiro · Brasileirão Série A\n⚽ Bragantino vs Fluminense · Brasileirão Série A\n⚽ Cruzeiro vs Internacional · Brasileirão Série A\n⚽ Flamengo vs Chapecoense · Brasileirão Série A\n⚽ Gremio vs Mirassol · Brasileirão Série A\n+ 4 more matches in the app"
+      },
+      "matches": [
+        {
+          "id": "3447",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Athletico-PR",
+          "team2": "São Paulo",
+          "hot": false,
+          "display": "⚽ Athletico-PR vs São Paulo · Brasileirão Série A"
+        },
+        {
+          "id": "3448",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Bahia",
+          "team2": "Atlético Mineiro",
+          "hot": false,
+          "display": "⚽ Bahia vs Atlético Mineiro · Brasileirão Série A"
+        },
+        {
+          "id": "3449",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Bragantino",
+          "team2": "Fluminense",
+          "hot": false,
+          "display": "⚽ Bragantino vs Fluminense · Brasileirão Série A"
+        },
+        {
+          "id": "3446",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Cruzeiro",
+          "team2": "Internacional",
+          "hot": false,
+          "display": "⚽ Cruzeiro vs Internacional · Brasileirão Série A"
+        },
+        {
+          "id": "3453",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Flamengo",
+          "team2": "Chapecoense",
+          "hot": false,
+          "display": "⚽ Flamengo vs Chapecoense · Brasileirão Série A"
+        },
+        {
+          "id": "3445",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Gremio",
+          "team2": "Mirassol",
+          "hot": false,
+          "display": "⚽ Gremio vs Mirassol · Brasileirão Série A"
+        },
+        {
+          "id": "3450",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Palmeiras",
+          "team2": "Coritiba",
+          "hot": false,
+          "display": "⚽ Palmeiras vs Coritiba · Brasileirão Série A"
+        },
+        {
+          "id": "3444",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Remo",
+          "team2": "Corinthians",
+          "hot": false,
+          "display": "⚽ Remo vs Corinthians · Brasileirão Série A"
+        },
+        {
+          "id": "3451",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Santos",
+          "team2": "Botafogo",
+          "hot": false,
+          "display": "⚽ Santos vs Botafogo · Brasileirão Série A"
+        },
+        {
+          "id": "3452",
+          "sport": "Football",
+          "league": "Brasileirão Série A",
+          "team1": "Vasco",
+          "team2": "Vitoria",
+          "hot": false,
+          "display": "⚽ Vasco vs Vitoria · Brasileirão Série A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 06:59 AM",
+      "match_start_local": "2026-12-03 07:00 AM",
+      "send_at_utc": "2026-12-03T00:59:00+00:00",
+      "match_start_utc": "2026-12-03T01:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Dallas vs Portland Timbers · MLS\n⚽ St. Louis City vs Los Angeles FC · MLS"
+      },
+      "matches": [
+        {
+          "id": "3482",
+          "sport": "Football",
+          "league": "MLS",
+          "team1": "Dallas",
+          "team2": "Portland Timbers",
+          "hot": false,
+          "display": "⚽ Dallas vs Portland Timbers · MLS"
+        },
+        {
+          "id": "3483",
+          "sport": "Football",
+          "league": "MLS",
+          "team1": "St. Louis City",
+          "team2": "Los Angeles FC",
+          "hot": false,
+          "display": "⚽ St. Louis City vs Los Angeles FC · MLS"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 08:59 AM",
+      "match_start_local": "2026-12-03 09:00 AM",
+      "send_at_utc": "2026-12-03T02:59:00+00:00",
+      "match_start_utc": "2026-12-03T03:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ San Jose vs Houston Dynamo",
+        "body": "MLS · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3484",
+          "sport": "Football",
+          "league": "MLS",
+          "team1": "San Jose",
+          "team2": "Houston Dynamo",
+          "hot": false,
+          "display": "⚽ San Jose vs Houston Dynamo · MLS"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 02:09 PM",
+      "match_start_local": "2026-12-03 02:10 PM",
+      "send_at_utc": "2026-12-03T08:09:00+00:00",
+      "match_start_utc": "2026-12-03T08:10:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Women's Big Bash League",
+        "body": "Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3485",
+          "sport": "Cricket",
+          "league": "Women's Big Bash League",
+          "team1": null,
+          "team2": null,
+          "hot": false,
+          "display": "🏏 Women's Big Bash League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-03 03:59 PM",
+      "match_start_local": "2026-12-03 04:00 PM",
+      "send_at_utc": "2026-12-03T09:59:00+00:00",
+      "match_start_utc": "2026-12-03T10:00:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Adelaide United vs BG Pathum United · AFC Champions League Two\n⚽ Lion City vs Tai Po FC · AFC Champions League Two\n⚽ Machida Zelvia vs Tampines Rovers · AFC Champions League Two\n⚽ Shanghai Shenhua vs Svay Rieng · AFC Champions League Two"
+      },
+      "matches": [
+        {
+          "id": "3440",
+          "sport": "Football",
+          "league": "AFC Champions League Two",
+          "team1": "Adelaide United",
+          "team2": "BG Pathum United",
+          "hot": false,
+          "display": "⚽ Adelaide United vs BG Pathum United · AFC Champions League Two"
+        },
+        {
+          "id": "3441",
+          "sport": "Football",
+          "league": "AFC Champions League Two",
+          "team1": "Lion City",
+          "team2": "Tai Po FC",
+          "hot": false,
+          "display": "⚽ Lion City vs Tai Po FC · AFC Champions League Two"
+        },
+        {
+          "id": "3439",
+          "sport": "Football",
+          "league": "AFC Champions League Two",
+          "team1": "Machida Zelvia",
+          "team2": "Tampines Rovers",
+          "hot": false,
+          "display": "⚽ Machida Zelvia vs Tampines Rovers · AFC Champions League Two"
+        },
+        {
+          "id": "3438",
+          "sport": "Football",
+          "league": "AFC Champions League Two",
+          "team1": "Shanghai Shenhua",
+          "team2": "Svay Rieng",
+          "hot": false,
+          "display": "⚽ Shanghai Shenhua vs Svay Rieng · AFC Champions League Two"
         }
       ]
     }
