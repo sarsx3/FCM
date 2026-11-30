@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T14:26:20+00:00",
+  "generated_at": "2026-11-30T14:29:00+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "30 Nov 2026, 08:22:16 PM BST",
-    "source_events_loaded": 201,
+    "source_last_updated": "30 Nov 2026, 08:28:16 PM BST",
+    "source_events_loaded": 199,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,13 +15,13 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 49,
-    "upcoming_matches": 119,
-    "next_notification_at_local": "2026-11-30 08:29 PM"
+    "upcoming_notifications": 48,
+    "upcoming_matches": 117,
+    "next_notification_at_local": "2026-11-30 08:59 PM"
   },
   "upcoming_notifications": [
     {
-      "status": "scheduled",
+      "status": "sent",
       "send_at_local": "2026-11-30 08:29 PM",
       "match_start_local": "2026-11-30 08:30 PM",
       "send_at_utc": "2026-11-30T14:29:00+00:00",
@@ -127,38 +127,6 @@
           "team2": "Trabzonspor",
           "hot": false,
           "display": "⚽ Goztepe vs Trabzonspor · Super Lig"
-        }
-      ]
-    },
-    {
-      "status": "scheduled",
-      "send_at_local": "2026-11-30 10:59 PM",
-      "match_start_local": "2026-11-30 11:00 PM",
-      "send_at_utc": "2026-11-30T16:59:00+00:00",
-      "match_start_utc": "2026-11-30T17:00:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Al Riyadh vs Al-Fayha FC · King's Cup\n⚽ Al-Hilal vs Al Hazm · King's Cup"
-      },
-      "matches": [
-        {
-          "id": "3362",
-          "sport": "Football",
-          "league": "King's Cup",
-          "team1": "Al Riyadh",
-          "team2": "Al-Fayha FC",
-          "hot": false,
-          "display": "⚽ Al Riyadh vs Al-Fayha FC · King's Cup"
-        },
-        {
-          "id": "3363",
-          "sport": "Football",
-          "league": "King's Cup",
-          "team1": "Al-Hilal",
-          "team2": "Al Hazm",
-          "hot": false,
-          "display": "⚽ Al-Hilal vs Al Hazm · King's Cup"
         }
       ]
     },
