@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T13:34:19+00:00",
+  "generated_at": "2026-11-30T13:35:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "30 Nov 2026, 07:30:28 PM BST",
+    "source_last_updated": "30 Nov 2026, 07:33:20 PM BST",
     "source_events_loaded": 201,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 51,
-    "upcoming_matches": 121,
+    "upcoming_notifications": 50,
+    "upcoming_matches": 120,
     "next_notification_at_local": "2026-11-30 07:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-30 07:29 PM",
-      "match_start_local": "2026-11-30 07:30 PM",
-      "send_at_utc": "2026-11-30T13:29:00+00:00",
-      "match_start_utc": "2026-11-30T13:30:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Belgium U17 vs Saudi Arabia U17",
-        "body": "U17 World Championship · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3351",
-          "sport": "Football",
-          "league": "U17 World Championship",
-          "team1": "Belgium U17",
-          "team2": "Saudi Arabia U17",
-          "hot": false,
-          "display": "⚽ Belgium U17 vs Saudi Arabia U17 · U17 World Championship"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-30 07:59 PM",
@@ -380,6 +357,29 @@
     },
     {
       "status": "scheduled",
+      "send_at_local": "2026-12-01 01:59 PM",
+      "match_start_local": "2026-12-01 02:00 PM",
+      "send_at_utc": "2026-12-01T07:59:00+00:00",
+      "match_start_utc": "2026-12-01T08:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 South Africa vs Bangladesh",
+        "body": "ODI International · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3400",
+          "sport": "Cricket",
+          "league": "ODI International",
+          "team1": "South Africa",
+          "team2": "Bangladesh",
+          "hot": false,
+          "display": "🏏 South Africa vs Bangladesh · ODI International"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
       "send_at_local": "2026-12-01 02:09 PM",
       "match_start_local": "2026-12-01 02:10 PM",
       "send_at_utc": "2026-12-01T08:09:00+00:00",
@@ -439,29 +439,6 @@
           "team2": "Newcastle Jets",
           "hot": false,
           "display": "⚽ Vissel Kobe vs Newcastle Jets · AFC Champions League Elite"
-        }
-      ]
-    },
-    {
-      "status": "scheduled",
-      "send_at_local": "2026-12-01 05:29 PM",
-      "match_start_local": "2026-12-01 05:30 PM",
-      "send_at_utc": "2026-12-01T11:29:00+00:00",
-      "match_start_utc": "2026-12-01T11:30:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 South Africa vs Bangladesh",
-        "body": "ODI International · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3400",
-          "sport": "Cricket",
-          "league": "ODI International",
-          "team1": "South Africa",
-          "team2": "Bangladesh",
-          "hot": false,
-          "display": "🏏 South Africa vs Bangladesh · ODI International"
         }
       ]
     },
