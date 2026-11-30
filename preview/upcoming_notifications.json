@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:34:25+00:00",
+  "generated_at": "2026-11-30T14:35:31+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 49,
-    "upcoming_matches": 118,
+    "upcoming_notifications": 48,
+    "upcoming_matches": 116,
     "next_notification_at_local": "2026-11-30 08:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-11-30 08:29 PM",
-      "match_start_local": "2026-11-30 08:30 PM",
-      "send_at_utc": "2026-11-30T14:29:00+00:00",
-      "match_start_utc": "2026-11-30T14:30:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "🏏 Abu Dhabi Knight Riders vs MI Emirates · ILT20 2026\n⚽ Ireland U17 vs Ivory Coast U17 · U17 World Championship"
-      },
-      "matches": [
-        {
-          "id": "3368",
-          "sport": "Cricket",
-          "league": "ILT20 2026",
-          "team1": "Abu Dhabi Knight Riders",
-          "team2": "MI Emirates",
-          "hot": false,
-          "display": "🏏 Abu Dhabi Knight Riders vs MI Emirates · ILT20 2026"
-        },
-        {
-          "id": "3352",
-          "sport": "Football",
-          "league": "U17 World Championship",
-          "team1": "Ireland U17",
-          "team2": "Ivory Coast U17",
-          "hot": false,
-          "display": "⚽ Ireland U17 vs Ivory Coast U17 · U17 World Championship"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-11-30 08:59 PM",
