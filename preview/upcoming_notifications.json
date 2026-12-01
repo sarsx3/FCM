@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T15:37:19+00:00",
+  "generated_at": "2026-12-01T15:38:21+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "01 Dec 2026, 09:37:13 PM BST",
-    "source_events_loaded": 219,
+    "source_last_updated": "01 Dec 2026, 09:38:18 PM BST",
+    "source_events_loaded": 218,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -383,17 +383,17 @@
       "match_count": 1,
       "notification": {
         "title": "🏏 Australia vs England",
-        "body": "T20I · Starting soon"
+        "body": "T20 International · Starting soon"
       },
       "matches": [
         {
           "id": "3435",
           "sport": "Cricket",
-          "league": "T20I",
+          "league": "T20 International",
           "team1": "Australia",
           "team2": "England",
           "hot": false,
-          "display": "🏏 Australia vs England · T20I"
+          "display": "🏏 Australia vs England · T20 International"
         }
       ]
     },
