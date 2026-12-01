@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T16:08:39+00:00",
+  "generated_at": "2026-12-01T16:11:22+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "01 Dec 2026, 10:08:14 PM BST",
-    "source_events_loaded": 218,
+    "source_last_updated": "01 Dec 2026, 10:11:15 PM BST",
+    "source_events_loaded": 216,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -16,7 +16,7 @@
   },
   "summary": {
     "upcoming_notifications": 38,
-    "upcoming_matches": 104,
+    "upcoming_matches": 102,
     "next_notification_at_local": "2026-12-01 10:59 PM"
   },
   "upcoming_notifications": [
@@ -26,10 +26,10 @@
       "match_start_local": "2026-12-01 11:00 PM",
       "send_at_utc": "2026-12-01T16:59:00+00:00",
       "match_start_utc": "2026-12-01T17:00:00+00:00",
-      "match_count": 4,
+      "match_count": 2,
       "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Holstein Kiel vs 1. FC Köln · DFB-Pokal\n⚽ Stuttgart vs Dynamo Dresden · DFB-Pokal\n⚽ Al-Nassr vs Al-Kholood · King's Cup\n⚽ Qadisiya vs NEOM SC · King's Cup"
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Holstein Kiel vs 1. FC Köln · DFB-Pokal\n⚽ Stuttgart vs Dynamo Dresden · DFB-Pokal"
       },
       "matches": [
         {
@@ -49,24 +49,6 @@
           "team2": "Dynamo Dresden",
           "hot": false,
           "display": "⚽ Stuttgart vs Dynamo Dresden · DFB-Pokal"
-        },
-        {
-          "id": "3393",
-          "sport": "Football",
-          "league": "King's Cup",
-          "team1": "Al-Nassr",
-          "team2": "Al-Kholood",
-          "hot": false,
-          "display": "⚽ Al-Nassr vs Al-Kholood · King's Cup"
-        },
-        {
-          "id": "3394",
-          "sport": "Football",
-          "league": "King's Cup",
-          "team1": "Qadisiya",
-          "team2": "NEOM SC",
-          "hot": false,
-          "display": "⚽ Qadisiya vs NEOM SC · King's Cup"
         }
       ]
     },
