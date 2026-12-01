@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T19:03:21+00:00",
+  "generated_at": "2026-12-01T19:05:28+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "02 Dec 2026, 01:01:14 AM BST",
+    "source_last_updated": "02 Dec 2026, 01:05:18 AM BST",
     "source_events_loaded": 211,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 38,
-    "upcoming_matches": 102,
+    "upcoming_notifications": 37,
+    "upcoming_matches": 99,
     "next_notification_at_local": "2026-12-02 01:44 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-02 12:59 AM",
-      "match_start_local": "2026-12-02 01:00 AM",
-      "send_at_utc": "2026-12-01T18:59:00+00:00",
-      "match_start_utc": "2026-12-01T19:00:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Albacete vs Las Palmas · Copa del Rey\n⚽ Ponferradina vs Andorra · Copa del Rey\n⚽ Leyton Orient vs Peterborough · League One"
-      },
-      "matches": [
-        {
-          "id": "3428",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Albacete",
-          "team2": "Las Palmas",
-          "hot": false,
-          "display": "⚽ Albacete vs Las Palmas · Copa del Rey"
-        },
-        {
-          "id": "3427",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Ponferradina",
-          "team2": "Andorra",
-          "hot": false,
-          "display": "⚽ Ponferradina vs Andorra · Copa del Rey"
-        },
-        {
-          "id": "3407",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Leyton Orient",
-          "team2": "Peterborough",
-          "hot": false,
-          "display": "⚽ Leyton Orient vs Peterborough · League One"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-02 01:44 AM",
