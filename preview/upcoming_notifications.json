@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T18:04:21+00:00",
+  "generated_at": "2026-12-01T18:05:40+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "02 Dec 2026, 12:02:15 AM BST",
+    "source_last_updated": "01 Dec 2026, 11:59:13 PM BST",
     "source_events_loaded": 212,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 39,
-    "upcoming_matches": 104,
+    "upcoming_notifications": 38,
+    "upcoming_matches": 102,
     "next_notification_at_local": "2026-12-02 12:29 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-01 11:59 PM",
-      "match_start_local": "2026-12-02 12:00 AM",
-      "send_at_utc": "2026-12-01T17:59:00+00:00",
-      "match_start_utc": "2026-12-01T18:00:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Antequera CF vs Levante · Copa del Rey\n⚽ Reus FC Reddis vs Racing Santander · Copa del Rey"
-      },
-      "matches": [
-        {
-          "id": "3425",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Antequera CF",
-          "team2": "Levante",
-          "hot": false,
-          "display": "⚽ Antequera CF vs Levante · Copa del Rey"
-        },
-        {
-          "id": "3424",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Reus FC Reddis",
-          "team2": "Racing Santander",
-          "hot": false,
-          "display": "⚽ Reus FC Reddis vs Racing Santander · Copa del Rey"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-02 12:29 AM",
