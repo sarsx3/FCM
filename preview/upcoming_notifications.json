@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T12:19:20+00:00",
+  "generated_at": "2026-12-01T12:20:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "01 Dec 2026, 06:15:21 PM BST",
+    "source_last_updated": "01 Dec 2026, 06:18:15 PM BST",
     "source_events_loaded": 227,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 41,
-    "upcoming_matches": 112,
+    "upcoming_notifications": 40,
+    "upcoming_matches": 109,
     "next_notification_at_local": "2026-12-01 06:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-01 06:14 PM",
-      "match_start_local": "2026-12-01 06:15 PM",
-      "send_at_utc": "2026-12-01T12:14:00+00:00",
-      "match_start_utc": "2026-12-01T12:15:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Beijing Guoan vs Ratchaburi FC · AFC Champions League Elite\n⚽ Buriram United vs Kyoto · AFC Champions League Elite\n⚽ Johor Darul Ta’zim vs Daejeon Hana Citizen · AFC Champions League Elite"
-      },
-      "matches": [
-        {
-          "id": "3376",
-          "sport": "Football",
-          "league": "AFC Champions League Elite",
-          "team1": "Beijing Guoan",
-          "team2": "Ratchaburi FC",
-          "hot": false,
-          "display": "⚽ Beijing Guoan vs Ratchaburi FC · AFC Champions League Elite"
-        },
-        {
-          "id": "3377",
-          "sport": "Football",
-          "league": "AFC Champions League Elite",
-          "team1": "Buriram United",
-          "team2": "Kyoto",
-          "hot": false,
-          "display": "⚽ Buriram United vs Kyoto · AFC Champions League Elite"
-        },
-        {
-          "id": "3378",
-          "sport": "Football",
-          "league": "AFC Champions League Elite",
-          "team1": "Johor Darul Ta’zim",
-          "team2": "Daejeon Hana Citizen",
-          "hot": false,
-          "display": "⚽ Johor Darul Ta’zim vs Daejeon Hana Citizen · AFC Champions League Elite"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-01 06:29 PM",
