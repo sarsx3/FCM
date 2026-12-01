@@ -748,5 +748,14 @@
       "3123"
     ],
     "title": "\ud83c\udfcf New Zealand vs India"
+  },
+  "202612010800": {
+    "at": "2026-12-01T07:59:00+00:00",
+    "batches": 1,
+    "count": 1,
+    "ids": [
+      "3400"
+    ],
+    "title": "\ud83c\udfcf South Africa vs Bangladesh"
   }
 }
