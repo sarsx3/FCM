@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T20:04:21+00:00",
+  "generated_at": "2026-12-02T20:05:28+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "03 Dec 2026, 02:04:15 AM BST",
+    "source_last_updated": "03 Dec 2026, 02:05:21 AM BST",
     "source_events_loaded": 275,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 52,
-    "upcoming_matches": 119,
+    "upcoming_notifications": 51,
+    "upcoming_matches": 115,
     "next_notification_at_local": "2026-12-03 02:14 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-03 01:59 AM",
-      "match_start_local": "2026-12-03 02:00 AM",
-      "send_at_utc": "2026-12-02T19:59:00+00:00",
-      "match_start_utc": "2026-12-02T20:00:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Arosa SC vs RC Celta · Copa del Rey\n⚽ Rayo Majadahonda vs Mallorca · Copa del Rey\n⚽ Sestao River vs Villarreal · Copa del Rey\n⚽ Como vs Cremonese · Coppa Italia"
-      },
-      "matches": [
-        {
-          "id": "3479",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Arosa SC",
-          "team2": "RC Celta",
-          "hot": false,
-          "display": "⚽ Arosa SC vs RC Celta · Copa del Rey"
-        },
-        {
-          "id": "3480",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Rayo Majadahonda",
-          "team2": "Mallorca",
-          "hot": false,
-          "display": "⚽ Rayo Majadahonda vs Mallorca · Copa del Rey"
-        },
-        {
-          "id": "3478",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Sestao River",
-          "team2": "Villarreal",
-          "hot": false,
-          "display": "⚽ Sestao River vs Villarreal · Copa del Rey"
-        },
-        {
-          "id": "3464",
-          "sport": "Football",
-          "league": "Coppa Italia",
-          "team1": "Como",
-          "team2": "Cremonese",
-          "hot": false,
-          "display": "⚽ Como vs Cremonese · Coppa Italia"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-03 02:14 AM",
