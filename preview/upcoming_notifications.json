@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:59:21+00:00",
+  "generated_at": "2026-12-02T13:00:45+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 42,
-    "upcoming_matches": 91,
+    "upcoming_notifications": 43,
+    "upcoming_matches": 94,
     "next_notification_at_local": "2026-12-02 08:29 PM"
   },
   "upcoming_notifications": [
@@ -1424,6 +1424,47 @@
           "team2": "Liverpool",
           "hot": false,
           "display": "⚽ Chelsea vs Liverpool · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-05 06:59 PM",
+      "match_start_local": "2026-12-05 07:00 PM",
+      "send_at_utc": "2026-12-05T12:59:00+00:00",
+      "match_start_utc": "2026-12-05T13:00:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Racing Santander vs Deportivo · LaLiga\n⚽ Real Sociedad B vs Leganés · LaLiga 2\n⚽ Amed SK vs Alanyaspor · Super Lig"
+      },
+      "matches": [
+        {
+          "id": "3549",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Racing Santander",
+          "team2": "Deportivo",
+          "hot": false,
+          "display": "⚽ Racing Santander vs Deportivo · LaLiga"
+        },
+        {
+          "id": "3552",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Real Sociedad B",
+          "team2": "Leganés",
+          "hot": false,
+          "display": "⚽ Real Sociedad B vs Leganés · LaLiga 2"
+        },
+        {
+          "id": "3556",
+          "sport": "Football",
+          "league": "Super Lig",
+          "team1": "Amed SK",
+          "team2": "Alanyaspor",
+          "hot": false,
+          "display": "⚽ Amed SK vs Alanyaspor · Super Lig"
         }
       ]
     }
