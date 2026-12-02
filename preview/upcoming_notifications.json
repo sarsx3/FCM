@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:59:28+00:00",
+  "generated_at": "2026-12-02T18:00:41+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 51,
-    "upcoming_matches": 122,
+    "upcoming_notifications": 52,
+    "upcoming_matches": 123,
     "next_notification_at_local": "2026-12-03 12:59 AM"
   },
   "upcoming_notifications": [
@@ -1829,6 +1829,29 @@
           "team2": "N.E.C.",
           "hot": false,
           "display": "⚽ Sparta Rotterdam vs N.E.C. · Eredivisie"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-05 11:59 PM",
+      "match_start_local": "2026-12-06 12:00 AM",
+      "send_at_utc": "2026-12-05T17:59:00+00:00",
+      "match_start_utc": "2026-12-05T18:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Santa Clara vs Porto",
+        "body": "Liga Portugal · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3591",
+          "sport": "Football",
+          "league": "Liga Portugal",
+          "team1": "Santa Clara",
+          "team2": "Porto",
+          "hot": false,
+          "display": "⚽ Santa Clara vs Porto · Liga Portugal"
         }
       ]
     }
