@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:29:20+00:00",
+  "generated_at": "2026-12-02T12:30:37+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 41,
-    "upcoming_matches": 86,
+    "upcoming_notifications": 42,
+    "upcoming_matches": 91,
     "next_notification_at_local": "2026-12-02 08:29 PM"
   },
   "upcoming_notifications": [
@@ -1365,6 +1365,65 @@
           "team2": "Al Fateh",
           "hot": false,
           "display": "⚽ Al Feiha vs Al Fateh · Saudi League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-05 06:29 PM",
+      "match_start_local": "2026-12-05 06:30 PM",
+      "send_at_utc": "2026-12-05T12:29:00+00:00",
+      "match_start_utc": "2026-12-05T12:30:00+00:00",
+      "match_count": 5,
+      "notification": {
+        "title": "⏰ 5 matches starting soon",
+        "body": "⚽ Bolton vs Blackburn · Championship\n⚽ Bristol City vs Swansea · Championship\n⚽ Middlesbrough vs Derby · Championship\n⚽ Watford FC vs Millwall · Championship\n⚽ Chelsea vs Liverpool · Premier League"
+      },
+      "matches": [
+        {
+          "id": "3516",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Bolton",
+          "team2": "Blackburn",
+          "hot": false,
+          "display": "⚽ Bolton vs Blackburn · Championship"
+        },
+        {
+          "id": "3515",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Bristol City",
+          "team2": "Swansea",
+          "hot": false,
+          "display": "⚽ Bristol City vs Swansea · Championship"
+        },
+        {
+          "id": "3514",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Middlesbrough",
+          "team2": "Derby",
+          "hot": false,
+          "display": "⚽ Middlesbrough vs Derby · Championship"
+        },
+        {
+          "id": "3513",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Watford FC",
+          "team2": "Millwall",
+          "hot": false,
+          "display": "⚽ Watford FC vs Millwall · Championship"
+        },
+        {
+          "id": "3506",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Chelsea",
+          "team2": "Liverpool",
+          "hot": false,
+          "display": "⚽ Chelsea vs Liverpool · Premier League"
         }
       ]
     }
