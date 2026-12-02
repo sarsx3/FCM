@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T19:34:26+00:00",
+  "generated_at": "2026-12-02T19:35:34+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "03 Dec 2026, 01:34:18 AM BST",
-    "source_events_loaded": 275,
+    "source_last_updated": "03 Dec 2026, 01:30:28 AM BST",
+    "source_events_loaded": 279,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 52,
-    "upcoming_matches": 116,
+    "upcoming_notifications": 51,
+    "upcoming_matches": 112,
     "next_notification_at_local": "2026-12-03 01:44 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-03 01:29 AM",
-      "match_start_local": "2026-12-03 01:30 AM",
-      "send_at_utc": "2026-12-02T19:29:00+00:00",
-      "match_start_utc": "2026-12-02T19:30:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Chelsea vs Palace · Premier League\n⚽ Hull City vs Forest · Premier League\n⚽ Liverpool vs Sunderland · Premier League\n⚽ Man City vs Leeds · Premier League"
-      },
-      "matches": [
-        {
-          "id": "3457",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Chelsea",
-          "team2": "Palace",
-          "hot": false,
-          "display": "⚽ Chelsea vs Palace · Premier League"
-        },
-        {
-          "id": "3456",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Hull City",
-          "team2": "Forest",
-          "hot": false,
-          "display": "⚽ Hull City vs Forest · Premier League"
-        },
-        {
-          "id": "3455",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Liverpool",
-          "team2": "Sunderland",
-          "hot": false,
-          "display": "⚽ Liverpool vs Sunderland · Premier League"
-        },
-        {
-          "id": "3454",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Man City",
-          "team2": "Leeds",
-          "hot": false,
-          "display": "⚽ Man City vs Leeds · Premier League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-03 01:44 AM",
