@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:18:22+00:00",
+  "generated_at": "2026-12-02T12:20:32+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 42,
-    "upcoming_matches": 87,
+    "upcoming_notifications": 41,
+    "upcoming_matches": 86,
     "next_notification_at_local": "2026-12-02 08:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-02 06:14 PM",
-      "match_start_local": "2026-12-02 06:15 PM",
-      "send_at_utc": "2026-12-02T12:14:00+00:00",
-      "match_start_utc": "2026-12-02T12:15:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Port FC vs Kashima Antlers",
-        "body": "AFC Champions League Elite · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3403",
-          "sport": "Football",
-          "league": "AFC Champions League Elite",
-          "team1": "Port FC",
-          "team2": "Kashima Antlers",
-          "hot": false,
-          "display": "⚽ Port FC vs Kashima Antlers · AFC Champions League Elite"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-02 08:29 PM",
