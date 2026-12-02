@@ -448,5 +448,14 @@
       "3469"
     ],
     "title": "\u26bd FC Barcelona vs Atl. Madrid"
+  },
+  "202612030000": {
+    "at": "2026-12-02T23:59:00+00:00",
+    "batches": 1,
+    "count": 1,
+    "ids": [
+      "3481"
+    ],
+    "title": "\u26bd Revolution vs Philadelphia Union"
   }
 }
