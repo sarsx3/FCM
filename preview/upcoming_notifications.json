@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:19:30+00:00",
+  "generated_at": "2026-12-02T08:20:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -20,29 +20,6 @@
     "next_notification_at_local": "2026-12-02 03:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-02 02:14 PM",
-      "match_start_local": "2026-12-02 02:15 PM",
-      "send_at_utc": "2026-12-02T08:14:00+00:00",
-      "match_start_utc": "2026-12-02T08:15:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 Australia vs England",
-        "body": "T20 International · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3435",
-          "sport": "Cricket",
-          "league": "T20 International",
-          "team1": "Australia",
-          "team2": "England",
-          "hot": false,
-          "display": "🏏 Australia vs England · T20 International"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-02 03:59 PM",
@@ -1328,6 +1305,29 @@
           "team2": "Maritimo",
           "hot": false,
           "display": "⚽ Sporting vs Maritimo · Liga Portugal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-05 02:19 PM",
+      "match_start_local": "2026-12-05 02:20 PM",
+      "send_at_utc": "2026-12-05T08:19:00+00:00",
+      "match_start_utc": "2026-12-05T08:20:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Women's Big Bash League",
+        "body": "Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3558",
+          "sport": "Cricket",
+          "league": "Women's Big Bash League",
+          "team1": null,
+          "team2": null,
+          "hot": false,
+          "display": "🏏 Women's Big Bash League"
         }
       ]
     }
