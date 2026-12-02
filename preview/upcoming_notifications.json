@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:29:23+00:00",
+  "generated_at": "2026-12-02T15:30:38+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 47,
-    "upcoming_matches": 115,
+    "upcoming_notifications": 48,
+    "upcoming_matches": 117,
     "next_notification_at_local": "2026-12-02 10:59 PM"
   },
   "upcoming_notifications": [
@@ -1710,6 +1710,38 @@
           "team2": "Eibar",
           "hot": false,
           "display": "⚽ Sabadell vs Eibar · LaLiga 2"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-05 09:29 PM",
+      "match_start_local": "2026-12-05 09:30 PM",
+      "send_at_utc": "2026-12-05T15:29:00+00:00",
+      "match_start_utc": "2026-12-05T15:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Willem II vs Feyenoord · Eredivisie\n⚽ Nacional vs Benfica · Liga Portugal"
+      },
+      "matches": [
+        {
+          "id": "3542",
+          "sport": "Football",
+          "league": "Eredivisie",
+          "team1": "Willem II",
+          "team2": "Feyenoord",
+          "hot": false,
+          "display": "⚽ Willem II vs Feyenoord · Eredivisie"
+        },
+        {
+          "id": "3545",
+          "sport": "Football",
+          "league": "Liga Portugal",
+          "team1": "Nacional",
+          "team2": "Benfica",
+          "hot": false,
+          "display": "⚽ Nacional vs Benfica · Liga Portugal"
         }
       ]
     }
