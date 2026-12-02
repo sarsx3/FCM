@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T18:04:24+00:00",
+  "generated_at": "2026-12-02T18:05:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "03 Dec 2026, 12:04:15 AM BST",
+    "source_last_updated": "03 Dec 2026, 12:05:18 AM BST",
     "source_events_loaded": 279,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 52,
-    "upcoming_matches": 123,
+    "upcoming_notifications": 51,
+    "upcoming_matches": 120,
     "next_notification_at_local": "2026-12-03 12:59 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-02 11:59 PM",
-      "match_start_local": "2026-12-03 12:00 AM",
-      "send_at_utc": "2026-12-02T17:59:00+00:00",
-      "match_start_utc": "2026-12-02T18:00:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Portugalete vs Deportivo · Copa del Rey\n⚽ Sant Andreu vs Eibar · Copa del Rey\n⚽ Real Sociedad vs Real Madrid · LaLiga"
-      },
-      "matches": [
-        {
-          "id": "3470",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Portugalete",
-          "team2": "Deportivo",
-          "hot": false,
-          "display": "⚽ Portugalete vs Deportivo · Copa del Rey"
-        },
-        {
-          "id": "3471",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Sant Andreu",
-          "team2": "Eibar",
-          "hot": false,
-          "display": "⚽ Sant Andreu vs Eibar · Copa del Rey"
-        },
-        {
-          "id": "3468",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Real Sociedad",
-          "team2": "Real Madrid",
-          "hot": false,
-          "display": "⚽ Real Sociedad vs Real Madrid · LaLiga"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-03 12:59 AM",
