@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:29:00+00:00",
+  "generated_at": "2026-12-02T14:30:36+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 44,
-    "upcoming_matches": 96,
+    "upcoming_notifications": 45,
+    "upcoming_matches": 102,
     "next_notification_at_local": "2026-12-02 10:59 PM"
   },
   "upcoming_notifications": [
@@ -1497,6 +1497,74 @@
           "team2": "Como",
           "hot": false,
           "display": "⚽ Monza vs Como · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-05 08:29 PM",
+      "match_start_local": "2026-12-05 08:30 PM",
+      "send_at_utc": "2026-12-05T14:29:00+00:00",
+      "match_start_utc": "2026-12-05T14:30:00+00:00",
+      "match_count": 6,
+      "notification": {
+        "title": "⏰ 6 matches starting soon",
+        "body": "⚽ Augsburg vs Köln · Bundesliga\n⚽ Freiburg vs Hoffenheim · Bundesliga\n⚽ Leverkusen vs Gladbach · Bundesliga\n⚽ RB Leipzig vs Mainz · Bundesliga\n⚽ Union Berlin vs Hamburger SV · Bundesliga\n🏏 Abu Dhabi Knight Riders vs Gulf Giants · ILT20 2026"
+      },
+      "matches": [
+        {
+          "id": "3528",
+          "sport": "Football",
+          "league": "Bundesliga",
+          "team1": "Augsburg",
+          "team2": "Köln",
+          "hot": false,
+          "display": "⚽ Augsburg vs Köln · Bundesliga"
+        },
+        {
+          "id": "3529",
+          "sport": "Football",
+          "league": "Bundesliga",
+          "team1": "Freiburg",
+          "team2": "Hoffenheim",
+          "hot": false,
+          "display": "⚽ Freiburg vs Hoffenheim · Bundesliga"
+        },
+        {
+          "id": "3530",
+          "sport": "Football",
+          "league": "Bundesliga",
+          "team1": "Leverkusen",
+          "team2": "Gladbach",
+          "hot": false,
+          "display": "⚽ Leverkusen vs Gladbach · Bundesliga"
+        },
+        {
+          "id": "3531",
+          "sport": "Football",
+          "league": "Bundesliga",
+          "team1": "RB Leipzig",
+          "team2": "Mainz",
+          "hot": false,
+          "display": "⚽ RB Leipzig vs Mainz · Bundesliga"
+        },
+        {
+          "id": "3527",
+          "sport": "Football",
+          "league": "Bundesliga",
+          "team1": "Union Berlin",
+          "team2": "Hamburger SV",
+          "hot": false,
+          "display": "⚽ Union Berlin vs Hamburger SV · Bundesliga"
+        },
+        {
+          "id": "3559",
+          "sport": "Cricket",
+          "league": "ILT20 2026",
+          "team1": "Abu Dhabi Knight Riders",
+          "team2": "Gulf Giants",
+          "hot": false,
+          "display": "🏏 Abu Dhabi Knight Riders vs Gulf Giants · ILT20 2026"
         }
       ]
     }
