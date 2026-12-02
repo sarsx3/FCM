@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T13:59:20+00:00",
+  "generated_at": "2026-12-02T14:00:41+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "02 Dec 2026, 07:57:14 PM BST",
+    "source_last_updated": "02 Dec 2026, 08:00:35 PM BST",
     "source_events_loaded": 178,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 43,
-    "upcoming_matches": 94,
+    "upcoming_notifications": 44,
+    "upcoming_matches": 96,
     "next_notification_at_local": "2026-12-02 08:29 PM"
   },
   "upcoming_notifications": [
@@ -1465,6 +1465,38 @@
           "team2": "Alanyaspor",
           "hot": false,
           "display": "⚽ Amed SK vs Alanyaspor · Super Lig"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-05 07:59 PM",
+      "match_start_local": "2026-12-05 08:00 PM",
+      "send_at_utc": "2026-12-05T13:59:00+00:00",
+      "match_start_utc": "2026-12-05T14:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Inter Kashi vs Mohun Bagan · Indian Super League\n⚽ Monza vs Como · Serie A"
+      },
+      "matches": [
+        {
+          "id": "3537",
+          "sport": "Football",
+          "league": "Indian Super League",
+          "team1": "Inter Kashi",
+          "team2": "Mohun Bagan",
+          "hot": false,
+          "display": "⚽ Inter Kashi vs Mohun Bagan · Indian Super League"
+        },
+        {
+          "id": "3539",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Monza",
+          "team2": "Como",
+          "hot": false,
+          "display": "⚽ Monza vs Como · Serie A"
         }
       ]
     }
