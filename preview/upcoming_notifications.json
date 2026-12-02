@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:04:23+00:00",
+  "generated_at": "2026-12-02T19:05:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,79 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 52,
-    "upcoming_matches": 121,
+    "upcoming_notifications": 51,
+    "upcoming_matches": 115,
     "next_notification_at_local": "2026-12-03 01:29 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-03 12:59 AM",
-      "match_start_local": "2026-12-03 01:00 AM",
-      "send_at_utc": "2026-12-02T18:59:00+00:00",
-      "match_start_utc": "2026-12-02T19:00:00+00:00",
-      "match_count": 6,
-      "notification": {
-        "title": "⏰ 6 matches starting soon",
-        "body": "⚽ Almeria vs Granada · Copa del Rey\n⚽ CD Eldense vs Tenerife · Copa del Rey\n⚽ Cultural Leonesa vs Castellon · Copa del Rey\n⚽ Mirandes vs Leganés · Copa del Rey\n⚽ Sabadell vs Sporting Gijon · Copa del Rey\n⚽ Zamora vs Valladolid · Copa del Rey"
-      },
-      "matches": [
-        {
-          "id": "3477",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Almeria",
-          "team2": "Granada",
-          "hot": false,
-          "display": "⚽ Almeria vs Granada · Copa del Rey"
-        },
-        {
-          "id": "3476",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "CD Eldense",
-          "team2": "Tenerife",
-          "hot": false,
-          "display": "⚽ CD Eldense vs Tenerife · Copa del Rey"
-        },
-        {
-          "id": "3473",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Cultural Leonesa",
-          "team2": "Castellon",
-          "hot": false,
-          "display": "⚽ Cultural Leonesa vs Castellon · Copa del Rey"
-        },
-        {
-          "id": "3474",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Mirandes",
-          "team2": "Leganés",
-          "hot": false,
-          "display": "⚽ Mirandes vs Leganés · Copa del Rey"
-        },
-        {
-          "id": "3475",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Sabadell",
-          "team2": "Sporting Gijon",
-          "hot": false,
-          "display": "⚽ Sabadell vs Sporting Gijon · Copa del Rey"
-        },
-        {
-          "id": "3472",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Zamora",
-          "team2": "Valladolid",
-          "hot": false,
-          "display": "⚽ Zamora vs Valladolid · Copa del Rey"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-03 01:29 AM",
