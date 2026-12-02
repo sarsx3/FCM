@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:59:00+00:00",
+  "generated_at": "2026-12-02T20:00:44+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 51,
-    "upcoming_matches": 115,
+    "upcoming_notifications": 52,
+    "upcoming_matches": 119,
     "next_notification_at_local": "2026-12-03 02:14 AM"
   },
   "upcoming_notifications": [
@@ -1766,6 +1766,56 @@
           "team2": "Lecce",
           "hot": false,
           "display": "⚽ Napoli vs Lecce · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-06 01:59 AM",
+      "match_start_local": "2026-12-06 02:00 AM",
+      "send_at_utc": "2026-12-05T19:59:00+00:00",
+      "match_start_utc": "2026-12-05T20:00:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Sittard vs PEC Zwolle · Eredivisie\n⚽ Barcelona vs RC Celta · LaLiga\n⚽ Tenerife vs CD Eldense · LaLiga 2\n⚽ Brentford vs Man City · Premier League"
+      },
+      "matches": [
+        {
+          "id": "3586",
+          "sport": "Football",
+          "league": "Eredivisie",
+          "team1": "Sittard",
+          "team2": "PEC Zwolle",
+          "hot": false,
+          "display": "⚽ Sittard vs PEC Zwolle · Eredivisie"
+        },
+        {
+          "id": "3595",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Barcelona",
+          "team2": "RC Celta",
+          "hot": false,
+          "display": "⚽ Barcelona vs RC Celta · LaLiga"
+        },
+        {
+          "id": "3599",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Tenerife",
+          "team2": "CD Eldense",
+          "hot": false,
+          "display": "⚽ Tenerife vs CD Eldense · LaLiga 2"
+        },
+        {
+          "id": "3562",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Brentford",
+          "team2": "Man City",
+          "hot": false,
+          "display": "⚽ Brentford vs Man City · Premier League"
         }
       ]
     }
