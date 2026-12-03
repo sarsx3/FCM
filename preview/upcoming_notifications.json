@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:58:21+00:00",
+  "generated_at": "2026-12-03T22:00:49+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 60,
-    "upcoming_matches": 123,
+    "upcoming_notifications": 61,
+    "upcoming_matches": 124,
     "next_notification_at_local": "2026-12-04 05:29 PM"
   },
   "upcoming_notifications": [
@@ -1964,6 +1964,29 @@
           "team2": "Viseu",
           "hot": false,
           "display": "⚽ Famalicão vs Viseu · Liga Portugal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-07 03:59 AM",
+      "match_start_local": "2026-12-07 04:00 AM",
+      "send_at_utc": "2026-12-06T21:59:00+00:00",
+      "match_start_utc": "2026-12-06T22:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ River vs Independiente",
+        "body": "Liga Profesional (Argentina) · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3611",
+          "sport": "Football",
+          "league": "Liga Profesional (Argentina)",
+          "team1": "River",
+          "team2": "Independiente",
+          "hot": false,
+          "display": "⚽ River vs Independiente · Liga Profesional (Argentina)"
         }
       ]
     }
