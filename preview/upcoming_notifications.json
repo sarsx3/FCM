@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T20:04:38+00:00",
+  "generated_at": "2026-12-03T20:05:31+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "04 Dec 2026, 02:02:15 AM BST",
+    "source_last_updated": "04 Dec 2026, 02:05:19 AM BST",
     "source_events_loaded": 226,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,79 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 60,
-    "upcoming_matches": 128,
+    "upcoming_notifications": 59,
+    "upcoming_matches": 122,
     "next_notification_at_local": "2026-12-04 05:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-04 01:59 AM",
-      "match_start_local": "2026-12-04 02:00 AM",
-      "send_at_utc": "2026-12-03T19:59:00+00:00",
-      "match_start_utc": "2026-12-03T20:00:00+00:00",
-      "match_count": 6,
-      "notification": {
-        "title": "⏰ 6 matches starting soon",
-        "body": "⚽ CD Coria vs Malaga · Copa del Rey\n⚽ Real Jaen vs Valencia · Copa del Rey\n⚽ Real Zaragoza vs Burgos · Copa del Rey\n⚽ SD Amorebieta vs Osasuna · Copa del Rey\n⚽ Juventus vs Sassuolo · Coppa Italia\n⚽ Tottenham vs Fulham · Premier League"
-      },
-      "matches": [
-        {
-          "id": "3501",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "CD Coria",
-          "team2": "Malaga",
-          "hot": false,
-          "display": "⚽ CD Coria vs Malaga · Copa del Rey"
-        },
-        {
-          "id": "3502",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Real Jaen",
-          "team2": "Valencia",
-          "hot": false,
-          "display": "⚽ Real Jaen vs Valencia · Copa del Rey"
-        },
-        {
-          "id": "3500",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Real Zaragoza",
-          "team2": "Burgos",
-          "hot": false,
-          "display": "⚽ Real Zaragoza vs Burgos · Copa del Rey"
-        },
-        {
-          "id": "3499",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "SD Amorebieta",
-          "team2": "Osasuna",
-          "hot": false,
-          "display": "⚽ SD Amorebieta vs Osasuna · Copa del Rey"
-        },
-        {
-          "id": "3492",
-          "sport": "Football",
-          "league": "Coppa Italia",
-          "team1": "Juventus",
-          "team2": "Sassuolo",
-          "hot": false,
-          "display": "⚽ Juventus vs Sassuolo · Coppa Italia"
-        },
-        {
-          "id": "3487",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Tottenham",
-          "team2": "Fulham",
-          "hot": false,
-          "display": "⚽ Tottenham vs Fulham · Premier League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-04 05:29 PM",
