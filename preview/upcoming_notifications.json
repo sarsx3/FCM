@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T12:59:28+00:00",
+  "generated_at": "2026-12-03T13:00:50+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "03 Dec 2026, 06:59:13 PM BST",
+    "source_last_updated": "03 Dec 2026, 06:56:15 PM BST",
     "source_events_loaded": 236,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 49,
-    "upcoming_matches": 99,
+    "upcoming_notifications": 50,
+    "upcoming_matches": 103,
     "next_notification_at_local": "2026-12-03 08:29 PM"
   },
   "upcoming_notifications": [
@@ -1594,6 +1594,56 @@
           "team2": "Magdeburg",
           "hot": false,
           "display": "⚽ Wolfsburg vs Magdeburg · Bundesliga 2"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-06 06:59 PM",
+      "match_start_local": "2026-12-06 07:00 PM",
+      "send_at_utc": "2026-12-06T12:59:00+00:00",
+      "match_start_utc": "2026-12-06T13:00:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Osasuna vs Elche · LaLiga\n⚽ Celta Vigo B vs Mallorca · LaLiga 2\n⚽ Besiktas vs Samsunspor · Super Lig\n⚽ Genclerbirligi vs Eyupspor · Super Lig"
+      },
+      "matches": [
+        {
+          "id": "3596",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Osasuna",
+          "team2": "Elche",
+          "hot": false,
+          "display": "⚽ Osasuna vs Elche · LaLiga"
+        },
+        {
+          "id": "3600",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Celta Vigo B",
+          "team2": "Mallorca",
+          "hot": false,
+          "display": "⚽ Celta Vigo B vs Mallorca · LaLiga 2"
+        },
+        {
+          "id": "3606",
+          "sport": "Football",
+          "league": "Super Lig",
+          "team1": "Besiktas",
+          "team2": "Samsunspor",
+          "hot": false,
+          "display": "⚽ Besiktas vs Samsunspor · Super Lig"
+        },
+        {
+          "id": "3605",
+          "sport": "Football",
+          "league": "Super Lig",
+          "team1": "Genclerbirligi",
+          "team2": "Eyupspor",
+          "hot": false,
+          "display": "⚽ Genclerbirligi vs Eyupspor · Super Lig"
         }
       ]
     }
