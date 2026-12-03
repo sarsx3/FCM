@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T18:06:24+00:00",
+  "generated_at": "2026-12-03T18:09:28+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "04 Dec 2026, 12:06:17 AM BST",
-    "source_events_loaded": 229,
+    "source_last_updated": "04 Dec 2026, 12:09:15 AM BST",
+    "source_events_loaded": 228,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -97,9 +97,18 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Odisha vs Bengaluru FC · Indian Super League\n🏏 South Africa vs Bangladesh · ODI International"
+        "body": "🏏 South Africa vs Bangladesh · ICC ODI Championship\n⚽ Odisha vs Bengaluru FC · Indian Super League"
       },
       "matches": [
+        {
+          "id": "3504",
+          "sport": "Cricket",
+          "league": "ICC ODI Championship",
+          "team1": "South Africa",
+          "team2": "Bangladesh",
+          "hot": false,
+          "display": "🏏 South Africa vs Bangladesh · ICC ODI Championship"
+        },
         {
           "id": "3490",
           "sport": "Football",
@@ -108,15 +117,6 @@
           "team2": "Bengaluru FC",
           "hot": false,
           "display": "⚽ Odisha vs Bengaluru FC · Indian Super League"
-        },
-        {
-          "id": "3504",
-          "sport": "Cricket",
-          "league": "ODI International",
-          "team1": "South Africa",
-          "team2": "Bangladesh",
-          "hot": false,
-          "display": "🏏 South Africa vs Bangladesh · ODI International"
         }
       ]
     },
