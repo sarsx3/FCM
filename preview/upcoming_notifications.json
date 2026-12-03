@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T16:59:22+00:00",
+  "generated_at": "2026-12-03T17:00:45+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "03 Dec 2026, 10:54:15 PM BST",
-    "source_events_loaded": 232,
+    "source_last_updated": "03 Dec 2026, 11:00:41 PM BST",
+    "source_events_loaded": 230,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 56,
-    "upcoming_matches": 118,
+    "upcoming_notifications": 57,
+    "upcoming_matches": 122,
     "next_notification_at_local": "2026-12-03 11:29 PM"
   },
   "upcoming_notifications": [
@@ -1863,6 +1863,56 @@
           "team2": "Arsenal",
           "hot": false,
           "display": "⚽ Tottenham vs Arsenal · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-06 10:59 PM",
+      "match_start_local": "2026-12-06 11:00 PM",
+      "send_at_utc": "2026-12-06T16:59:00+00:00",
+      "match_start_utc": "2026-12-06T17:00:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ River vs Independiente · Liga Profesional (Argentina)\n⚽ Rosario Central vs Boca Juniors · Liga Profesional (Argentina)\n⚽ Charlotte FC vs FC Cincinnati · MLS\n⚽ Juventus vs Udinese · Serie A"
+      },
+      "matches": [
+        {
+          "id": "3560",
+          "sport": "Football",
+          "league": "Liga Profesional (Argentina)",
+          "team1": "River",
+          "team2": "Independiente",
+          "hot": false,
+          "display": "⚽ River vs Independiente · Liga Profesional (Argentina)"
+        },
+        {
+          "id": "3561",
+          "sport": "Football",
+          "league": "Liga Profesional (Argentina)",
+          "team1": "Rosario Central",
+          "team2": "Boca Juniors",
+          "hot": false,
+          "display": "⚽ Rosario Central vs Boca Juniors · Liga Profesional (Argentina)"
+        },
+        {
+          "id": "3608",
+          "sport": "Football",
+          "league": "MLS",
+          "team1": "Charlotte FC",
+          "team2": "FC Cincinnati",
+          "hot": false,
+          "display": "⚽ Charlotte FC vs FC Cincinnati · MLS"
+        },
+        {
+          "id": "3584",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Juventus",
+          "team2": "Udinese",
+          "hot": false,
+          "display": "⚽ Juventus vs Udinese · Serie A"
         }
       ]
     }
