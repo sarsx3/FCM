@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T00:34:36+00:00",
+  "generated_at": "2026-12-03T00:35:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "03 Dec 2026, 06:32:12 AM BST",
+    "source_last_updated": "03 Dec 2026, 06:29:13 AM BST",
     "source_events_loaded": 256,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,115 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 49,
-    "upcoming_matches": 110,
+    "upcoming_notifications": 48,
+    "upcoming_matches": 100,
     "next_notification_at_local": "2026-12-03 06:59 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-03 06:29 AM",
-      "match_start_local": "2026-12-03 06:30 AM",
-      "send_at_utc": "2026-12-03T00:29:00+00:00",
-      "match_start_utc": "2026-12-03T00:30:00+00:00",
-      "match_count": 10,
-      "notification": {
-        "title": "⏰ 10 matches starting soon",
-        "body": "⚽ Athletico-PR vs São Paulo · Brasileirão Série A\n⚽ Bahia vs Atlético Mineiro · Brasileirão Série A\n⚽ Bragantino vs Fluminense · Brasileirão Série A\n⚽ Cruzeiro vs Internacional · Brasileirão Série A\n⚽ Flamengo vs Chapecoense · Brasileirão Série A\n⚽ Gremio vs Mirassol · Brasileirão Série A\n+ 4 more matches in the app"
-      },
-      "matches": [
-        {
-          "id": "3447",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Athletico-PR",
-          "team2": "São Paulo",
-          "hot": false,
-          "display": "⚽ Athletico-PR vs São Paulo · Brasileirão Série A"
-        },
-        {
-          "id": "3448",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Bahia",
-          "team2": "Atlético Mineiro",
-          "hot": false,
-          "display": "⚽ Bahia vs Atlético Mineiro · Brasileirão Série A"
-        },
-        {
-          "id": "3449",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Bragantino",
-          "team2": "Fluminense",
-          "hot": false,
-          "display": "⚽ Bragantino vs Fluminense · Brasileirão Série A"
-        },
-        {
-          "id": "3446",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Cruzeiro",
-          "team2": "Internacional",
-          "hot": false,
-          "display": "⚽ Cruzeiro vs Internacional · Brasileirão Série A"
-        },
-        {
-          "id": "3453",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Flamengo",
-          "team2": "Chapecoense",
-          "hot": false,
-          "display": "⚽ Flamengo vs Chapecoense · Brasileirão Série A"
-        },
-        {
-          "id": "3445",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Gremio",
-          "team2": "Mirassol",
-          "hot": false,
-          "display": "⚽ Gremio vs Mirassol · Brasileirão Série A"
-        },
-        {
-          "id": "3450",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Palmeiras",
-          "team2": "Coritiba",
-          "hot": false,
-          "display": "⚽ Palmeiras vs Coritiba · Brasileirão Série A"
-        },
-        {
-          "id": "3444",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Remo",
-          "team2": "Corinthians",
-          "hot": false,
-          "display": "⚽ Remo vs Corinthians · Brasileirão Série A"
-        },
-        {
-          "id": "3451",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Santos",
-          "team2": "Botafogo",
-          "hot": false,
-          "display": "⚽ Santos vs Botafogo · Brasileirão Série A"
-        },
-        {
-          "id": "3452",
-          "sport": "Football",
-          "league": "Brasileirão Série A",
-          "team1": "Vasco",
-          "team2": "Vitoria",
-          "hot": false,
-          "display": "⚽ Vasco vs Vitoria · Brasileirão Série A"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-03 06:59 AM",
