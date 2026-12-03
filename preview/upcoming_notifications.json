@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T11:59:20+00:00",
+  "generated_at": "2026-12-03T12:00:44+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "03 Dec 2026, 05:55:20 PM BST",
+    "source_last_updated": "03 Dec 2026, 05:59:13 PM BST",
     "source_events_loaded": 241,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 48,
-    "upcoming_matches": 97,
+    "upcoming_notifications": 49,
+    "upcoming_matches": 98,
     "next_notification_at_local": "2026-12-03 06:14 PM"
   },
   "upcoming_notifications": [
@@ -1562,6 +1562,29 @@
           "team2": "Torino",
           "hot": false,
           "display": "⚽ Genoa vs Torino · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-06 05:59 PM",
+      "match_start_local": "2026-12-06 06:00 PM",
+      "send_at_utc": "2026-12-06T11:59:00+00:00",
+      "match_start_utc": "2026-12-06T12:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Burnley vs Preston",
+        "body": "Championship · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3566",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Burnley",
+          "team2": "Preston",
+          "hot": false,
+          "display": "⚽ Burnley vs Preston · Championship"
         }
       ]
     }
