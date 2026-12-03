@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T14:12:35+00:00",
+  "generated_at": "2026-12-03T14:13:19+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "03 Dec 2026, 08:12:18 PM BST",
+    "source_last_updated": "03 Dec 2026, 08:08:15 PM BST",
     "source_events_loaded": 236,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -221,7 +221,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Odisha vs Bengaluru FC · Indian Super League\n🏏 South Africa vs Bangladesh · ODI International"
+        "body": "⚽ Odisha vs Bengaluru FC · Indian Super League\n🏏 South Africa vs Bangladesh · ODI"
       },
       "matches": [
         {
@@ -236,11 +236,11 @@
         {
           "id": "3504",
           "sport": "Cricket",
-          "league": "ODI International",
+          "league": "ODI",
           "team1": "South Africa",
           "team2": "Bangladesh",
           "hot": false,
-          "display": "🏏 South Africa vs Bangladesh · ODI International"
+          "display": "🏏 South Africa vs Bangladesh · ODI"
         }
       ]
     },
