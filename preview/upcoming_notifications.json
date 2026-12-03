@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:00+00:00",
+  "generated_at": "2026-12-03T17:30:41+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 57,
-    "upcoming_matches": 122,
+    "upcoming_notifications": 58,
+    "upcoming_matches": 125,
     "next_notification_at_local": "2026-12-03 11:59 PM"
   },
   "upcoming_notifications": [
@@ -1913,6 +1913,47 @@
           "team2": "Udinese",
           "hot": false,
           "display": "⚽ Juventus vs Udinese · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-06 11:29 PM",
+      "match_start_local": "2026-12-06 11:30 PM",
+      "send_at_utc": "2026-12-06T17:29:00+00:00",
+      "match_start_utc": "2026-12-06T17:30:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Getafe vs Valencia · LaLiga\n⚽ AD Ceuta vs Albacete · LaLiga 2\n⚽ Sporting Gijon vs Granada · LaLiga 2"
+      },
+      "matches": [
+        {
+          "id": "3598",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Getafe",
+          "team2": "Valencia",
+          "hot": false,
+          "display": "⚽ Getafe vs Valencia · LaLiga"
+        },
+        {
+          "id": "3602",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "AD Ceuta",
+          "team2": "Albacete",
+          "hot": false,
+          "display": "⚽ AD Ceuta vs Albacete · LaLiga 2"
+        },
+        {
+          "id": "3603",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Sporting Gijon",
+          "team2": "Granada",
+          "hot": false,
+          "display": "⚽ Sporting Gijon vs Granada · LaLiga 2"
         }
       ]
     }
