@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T14:19:21+00:00",
+  "generated_at": "2026-12-04T14:20:28+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "04 Dec 2026, 08:15:24 PM BST",
+    "source_last_updated": "04 Dec 2026, 08:20:21 PM BST",
     "source_events_loaded": 221,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -271,18 +271,18 @@
       "match_start_utc": "2026-12-05T08:20:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏏 Women's Big Bash League",
-        "body": "Starting soon"
+        "title": "🏏 Sydney Sixers Women vs Perth Scorchers Women",
+        "body": "Women's Big Bash League (Final) · Starting soon"
       },
       "matches": [
         {
           "id": "3558",
           "sport": "Cricket",
-          "league": "Women's Big Bash League",
-          "team1": null,
-          "team2": null,
+          "league": "Women's Big Bash League (Final)",
+          "team1": "Sydney Sixers Women",
+          "team2": "Perth Scorchers Women",
           "hot": false,
-          "display": "🏏 Women's Big Bash League"
+          "display": "🏏 Sydney Sixers Women vs Perth Scorchers Women · Women's Big Bash League (Final)"
         }
       ]
     },
