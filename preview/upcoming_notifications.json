@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:29:19+00:00",
+  "generated_at": "2026-12-04T14:30:37+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 61,
-    "upcoming_matches": 123,
+    "upcoming_notifications": 62,
+    "upcoming_matches": 124,
     "next_notification_at_local": "2026-12-04 09:14 PM"
   },
   "upcoming_notifications": [
@@ -1978,6 +1978,29 @@
           "team2": "Tractor FC",
           "hot": false,
           "display": "⚽ Pakhtakor vs Tractor FC · AFC Champions League Elite"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-07 08:29 PM",
+      "match_start_local": "2026-12-07 08:30 PM",
+      "send_at_utc": "2026-12-07T14:29:00+00:00",
+      "match_start_utc": "2026-12-07T14:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Gulf Giants vs MI Emirates",
+        "body": "ILT20 2026 · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3629",
+          "sport": "Cricket",
+          "league": "ILT20 2026",
+          "team1": "Gulf Giants",
+          "team2": "MI Emirates",
+          "hot": false,
+          "display": "🏏 Gulf Giants vs MI Emirates · ILT20 2026"
         }
       ]
     }
