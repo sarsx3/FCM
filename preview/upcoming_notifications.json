@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T17:34:21+00:00",
+  "generated_at": "2026-12-05T17:35:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "05 Dec 2026, 11:31:12 PM BST",
-    "source_events_loaded": 264,
+    "source_last_updated": "05 Dec 2026, 11:35:18 PM BST",
+    "source_events_loaded": 260,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 50,
-    "upcoming_matches": 89,
+    "upcoming_notifications": 49,
+    "upcoming_matches": 85,
     "next_notification_at_local": "2026-12-05 11:44 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-05 11:29 PM",
-      "match_start_local": "2026-12-05 11:30 PM",
-      "send_at_utc": "2026-12-05T17:29:00+00:00",
-      "match_start_utc": "2026-12-05T17:30:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Eintracht vs Werder Bremen · Bundesliga\n⚽ Villarreal vs Real Sociedad · LaLiga\n⚽ Andorra vs Real Oviedo · LaLiga 2\n⚽ Forest vs Brighton · Premier League"
-      },
-      "matches": [
-        {
-          "id": "3532",
-          "sport": "Football",
-          "league": "Bundesliga",
-          "team1": "Eintracht",
-          "team2": "Werder Bremen",
-          "hot": false,
-          "display": "⚽ Eintracht vs Werder Bremen · Bundesliga"
-        },
-        {
-          "id": "3551",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Villarreal",
-          "team2": "Real Sociedad",
-          "hot": false,
-          "display": "⚽ Villarreal vs Real Sociedad · LaLiga"
-        },
-        {
-          "id": "3554",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Andorra",
-          "team2": "Real Oviedo",
-          "hot": false,
-          "display": "⚽ Andorra vs Real Oviedo · LaLiga 2"
-        },
-        {
-          "id": "3511",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Forest",
-          "team2": "Brighton",
-          "hot": false,
-          "display": "⚽ Forest vs Brighton · Premier League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-05 11:44 PM",
