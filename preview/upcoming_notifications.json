@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:24:29+00:00",
+  "generated_at": "2026-12-05T08:25:36+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 61,
-    "upcoming_matches": 123,
+    "upcoming_notifications": 60,
+    "upcoming_matches": 122,
     "next_notification_at_local": "2026-12-05 04:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-05 02:19 PM",
-      "match_start_local": "2026-12-05 02:20 PM",
-      "send_at_utc": "2026-12-05T08:19:00+00:00",
-      "match_start_utc": "2026-12-05T08:20:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 Sydney Sixers Women vs Perth Scorchers Women",
-        "body": "Women's Big Bash League (Final) · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3558",
-          "sport": "Cricket",
-          "league": "Women's Big Bash League (Final)",
-          "team1": "Sydney Sixers Women",
-          "team2": "Perth Scorchers Women",
-          "hot": false,
-          "display": "🏏 Sydney Sixers Women vs Perth Scorchers Women · Women's Big Bash League (Final)"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-05 04:29 PM",
