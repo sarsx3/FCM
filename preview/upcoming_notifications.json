@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T19:59:20+00:00",
+  "generated_at": "2026-12-05T20:00:41+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "06 Dec 2026, 01:59:12 AM BST",
-    "source_events_loaded": 251,
+    "source_last_updated": "06 Dec 2026, 02:00:33 AM BST",
+    "source_events_loaded": 250,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 47,
-    "upcoming_matches": 85,
+    "upcoming_notifications": 48,
+    "upcoming_matches": 94,
     "next_notification_at_local": "2026-12-06 02:29 AM"
   },
   "upcoming_notifications": [
@@ -1440,6 +1440,101 @@
           "team2": "Charlton",
           "hot": false,
           "display": "⚽ Wrexham vs Charlton · Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-09 01:59 AM",
+      "match_start_local": "2026-12-09 02:00 AM",
+      "send_at_utc": "2026-12-08T19:59:00+00:00",
+      "match_start_utc": "2026-12-08T20:00:00+00:00",
+      "match_count": 9,
+      "notification": {
+        "title": "⏰ 9 matches starting soon",
+        "body": "⚽ Birmingham vs Watford · Championship\n⚽ West Ham vs Middlesbrough · Championship\n⚽ AEK vs Galatasaray · UEFA Champions League\n⚽ AS Roma vs Sporting Lisbon · UEFA Champions League\n⚽ Aston Villa vs Paris Saint-Germain · UEFA Champions League\n⚽ Bayern vs SK Slavia Praha · UEFA Champions League\n+ 3 more matches in the app"
+      },
+      "matches": [
+        {
+          "id": "3667",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Birmingham",
+          "team2": "Watford",
+          "hot": false,
+          "display": "⚽ Birmingham vs Watford · Championship"
+        },
+        {
+          "id": "3666",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "West Ham",
+          "team2": "Middlesbrough",
+          "hot": false,
+          "display": "⚽ West Ham vs Middlesbrough · Championship"
+        },
+        {
+          "id": "3650",
+          "sport": "Football",
+          "league": "UEFA Champions League",
+          "team1": "AEK",
+          "team2": "Galatasaray",
+          "hot": false,
+          "display": "⚽ AEK vs Galatasaray · UEFA Champions League"
+        },
+        {
+          "id": "3649",
+          "sport": "Football",
+          "league": "UEFA Champions League",
+          "team1": "AS Roma",
+          "team2": "Sporting Lisbon",
+          "hot": false,
+          "display": "⚽ AS Roma vs Sporting Lisbon · UEFA Champions League"
+        },
+        {
+          "id": "3646",
+          "sport": "Football",
+          "league": "UEFA Champions League",
+          "team1": "Aston Villa",
+          "team2": "Paris Saint-Germain",
+          "hot": false,
+          "display": "⚽ Aston Villa vs Paris Saint-Germain · UEFA Champions League"
+        },
+        {
+          "id": "3644",
+          "sport": "Football",
+          "league": "UEFA Champions League",
+          "team1": "Bayern",
+          "team2": "SK Slavia Praha",
+          "hot": false,
+          "display": "⚽ Bayern vs SK Slavia Praha · UEFA Champions League"
+        },
+        {
+          "id": "3645",
+          "sport": "Football",
+          "league": "UEFA Champions League",
+          "team1": "FC Barcelona",
+          "team2": "Manchester City",
+          "hot": false,
+          "display": "⚽ FC Barcelona vs Manchester City · UEFA Champions League"
+        },
+        {
+          "id": "3648",
+          "sport": "Football",
+          "league": "UEFA Champions League",
+          "team1": "Man Utd",
+          "team2": "RB Leipzig",
+          "hot": false,
+          "display": "⚽ Man Utd vs RB Leipzig · UEFA Champions League"
+        },
+        {
+          "id": "3647",
+          "sport": "Football",
+          "league": "UEFA Champions League",
+          "team1": "Napoli",
+          "team2": "Club Brugge",
+          "hot": false,
+          "display": "⚽ Napoli vs Club Brugge · UEFA Champions League"
         }
       ]
     }
