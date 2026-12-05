@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:04:20+00:00",
+  "generated_at": "2026-12-05T16:05:22+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 53,
-    "upcoming_matches": 92,
+    "upcoming_notifications": 52,
+    "upcoming_matches": 91,
     "next_notification_at_local": "2026-12-05 10:14 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-05 09:59 PM",
-      "match_start_local": "2026-12-05 10:00 PM",
-      "send_at_utc": "2026-12-05T15:59:00+00:00",
-      "match_start_utc": "2026-12-05T16:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Başakşehir vs Fenerbahçe",
-        "body": "Super Lig · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3557",
-          "sport": "Football",
-          "league": "Super Lig",
-          "team1": "Başakşehir",
-          "team2": "Fenerbahçe",
-          "hot": false,
-          "display": "⚽ Başakşehir vs Fenerbahçe · Super Lig"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-05 10:14 PM",
