@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T15:03:21+00:00",
+  "generated_at": "2026-12-05T15:05:22+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "05 Dec 2026, 09:03:14 PM BST",
+    "source_last_updated": "05 Dec 2026, 09:05:17 PM BST",
     "source_events_loaded": 285,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,124 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 55,
-    "upcoming_matches": 104,
+    "upcoming_notifications": 54,
+    "upcoming_matches": 93,
     "next_notification_at_local": "2026-12-05 09:14 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-05 08:59 PM",
-      "match_start_local": "2026-12-05 09:00 PM",
-      "send_at_utc": "2026-12-05T14:59:00+00:00",
-      "match_start_utc": "2026-12-05T15:00:00+00:00",
-      "match_count": 11,
-      "notification": {
-        "title": "⏰ 11 matches starting soon",
-        "body": "⚽ Cardiff vs Lincoln · Championship\n⚽ Charlton vs Birmingham · Championship\n⚽ Norwich vs Wrexham · Championship\n⚽ Portsmouth vs West Brom · Championship\n⚽ Stoke City vs QPR · Championship\n⚽ Wolves vs Southampton · Championship\n+ 5 more matches in the app"
-      },
-      "matches": [
-        {
-          "id": "3522",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Cardiff",
-          "team2": "Lincoln",
-          "hot": false,
-          "display": "⚽ Cardiff vs Lincoln · Championship"
-        },
-        {
-          "id": "3521",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Charlton",
-          "team2": "Birmingham",
-          "hot": false,
-          "display": "⚽ Charlton vs Birmingham · Championship"
-        },
-        {
-          "id": "3520",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Norwich",
-          "team2": "Wrexham",
-          "hot": false,
-          "display": "⚽ Norwich vs Wrexham · Championship"
-        },
-        {
-          "id": "3519",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Portsmouth",
-          "team2": "West Brom",
-          "hot": false,
-          "display": "⚽ Portsmouth vs West Brom · Championship"
-        },
-        {
-          "id": "3518",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Stoke City",
-          "team2": "QPR",
-          "hot": false,
-          "display": "⚽ Stoke City vs QPR · Championship"
-        },
-        {
-          "id": "3517",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Wolves",
-          "team2": "Southampton",
-          "hot": false,
-          "display": "⚽ Wolves vs Southampton · Championship"
-        },
-        {
-          "id": "3523",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Peterborough",
-          "team2": "Oxford Utd",
-          "hot": false,
-          "display": "⚽ Peterborough vs Oxford Utd · League One"
-        },
-        {
-          "id": "3509",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Aston Villa",
-          "team2": "Palace",
-          "hot": false,
-          "display": "⚽ Aston Villa vs Palace · Premier League"
-        },
-        {
-          "id": "3510",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Bournemouth",
-          "team2": "Hull City",
-          "hot": false,
-          "display": "⚽ Bournemouth vs Hull City · Premier League"
-        },
-        {
-          "id": "3508",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Leeds",
-          "team2": "Ipswich",
-          "hot": false,
-          "display": "⚽ Leeds vs Ipswich · Premier League"
-        },
-        {
-          "id": "3507",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Man Utd",
-          "team2": "Coventry",
-          "hot": false,
-          "display": "⚽ Man Utd vs Coventry · Premier League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-05 09:14 PM",
