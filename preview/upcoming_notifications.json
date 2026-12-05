@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T14:46:21+00:00",
+  "generated_at": "2026-12-05T14:47:19+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "05 Dec 2026, 08:41:11 PM BST",
+    "source_last_updated": "05 Dec 2026, 08:46:20 PM BST",
     "source_events_loaded": 285,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 52,
-    "upcoming_matches": 100,
+    "upcoming_notifications": 55,
+    "upcoming_matches": 104,
     "next_notification_at_local": "2026-12-05 08:59 PM"
   },
   "upcoming_notifications": [
@@ -1338,6 +1338,29 @@
     },
     {
       "status": "scheduled",
+      "send_at_local": "2026-12-07 06:59 PM",
+      "match_start_local": "2026-12-07 07:00 PM",
+      "send_at_utc": "2026-12-07T12:59:00+00:00",
+      "match_start_utc": "2026-12-07T13:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Japan U17 vs France U17",
+        "body": "U17 World Championship - Quarterfinals · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3816",
+          "sport": "Football",
+          "league": "U17 World Championship - Quarterfinals",
+          "team1": "Japan U17",
+          "team2": "France U17",
+          "hot": false,
+          "display": "⚽ Japan U17 vs France U17 · U17 World Championship - Quarterfinals"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
       "send_at_local": "2026-12-07 07:39 PM",
       "match_start_local": "2026-12-07 07:40 PM",
       "send_at_utc": "2026-12-07T13:39:00+00:00",
@@ -1384,6 +1407,29 @@
     },
     {
       "status": "scheduled",
+      "send_at_local": "2026-12-07 07:59 PM",
+      "match_start_local": "2026-12-07 08:00 PM",
+      "send_at_utc": "2026-12-07T13:59:00+00:00",
+      "match_start_utc": "2026-12-07T14:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Italy U17 vs Brazil U17",
+        "body": "U17 World Championship - Quarterfinals · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3817",
+          "sport": "Football",
+          "league": "U17 World Championship - Quarterfinals",
+          "team1": "Italy U17",
+          "team2": "Brazil U17",
+          "hot": false,
+          "display": "⚽ Italy U17 vs Brazil U17 · U17 World Championship - Quarterfinals"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
       "send_at_local": "2026-12-07 08:29 PM",
       "match_start_local": "2026-12-07 08:30 PM",
       "send_at_utc": "2026-12-07T14:29:00+00:00",
@@ -1402,6 +1448,29 @@
           "team2": "MI Emirates",
           "hot": false,
           "display": "🏏 Gulf Giants vs MI Emirates · ILT20 2026"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-07 08:59 PM",
+      "match_start_local": "2026-12-07 09:00 PM",
+      "send_at_utc": "2026-12-07T14:59:00+00:00",
+      "match_start_utc": "2026-12-07T15:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Mali U17 vs Senegal U17",
+        "body": "U17 World Championship - Quarterfinals · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3818",
+          "sport": "Football",
+          "league": "U17 World Championship - Quarterfinals",
+          "team1": "Mali U17",
+          "team2": "Senegal U17",
+          "hot": false,
+          "display": "⚽ Mali U17 vs Senegal U17 · U17 World Championship - Quarterfinals"
         }
       ]
     },
@@ -1434,10 +1503,10 @@
       "match_start_local": "2026-12-07 10:00 PM",
       "send_at_utc": "2026-12-07T15:59:00+00:00",
       "match_start_utc": "2026-12-07T16:00:00+00:00",
-      "match_count": 2,
+      "match_count": 3,
       "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Al Wasl vs Al-Ittihad Club · AFC Champions League Elite\n⚽ Qadisiya vs Al Shamal · AFC Champions League Elite"
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Al Wasl vs Al-Ittihad Club · AFC Champions League Elite\n⚽ Qadisiya vs Al Shamal · AFC Champions League Elite\n⚽ Spain U17 vs Argentina U17 · U17 World Championship - Quarterfinals"
       },
       "matches": [
         {
@@ -1457,6 +1526,15 @@
           "team2": "Al Shamal",
           "hot": false,
           "display": "⚽ Qadisiya vs Al Shamal · AFC Champions League Elite"
+        },
+        {
+          "id": "3819",
+          "sport": "Football",
+          "league": "U17 World Championship - Quarterfinals",
+          "team1": "Spain U17",
+          "team2": "Argentina U17",
+          "hot": false,
+          "display": "⚽ Spain U17 vs Argentina U17 · U17 World Championship - Quarterfinals"
         }
       ]
     },
