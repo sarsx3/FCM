@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T18:14:21+00:00",
+  "generated_at": "2026-12-05T18:15:32+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "06 Dec 2026, 12:14:12 AM BST",
+    "source_last_updated": "06 Dec 2026, 12:15:20 AM BST",
     "source_events_loaded": 260,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 48,
-    "upcoming_matches": 85,
+    "upcoming_notifications": 49,
+    "upcoming_matches": 86,
     "next_notification_at_local": "2026-12-06 12:59 AM"
   },
   "upcoming_notifications": [
@@ -1454,6 +1454,29 @@
           "team2": "Sabah FC",
           "hot": false,
           "display": "⚽ Villarreal vs Sabah FC · UEFA Champions League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-09 12:14 AM",
+      "match_start_local": "2026-12-09 12:15 AM",
+      "send_at_utc": "2026-12-08T18:14:00+00:00",
+      "match_start_utc": "2026-12-08T18:15:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Al Ahli vs Shabab Al Ahly",
+        "body": "AFC Champions League Elite · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3653",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Al Ahli",
+          "team2": "Shabab Al Ahly",
+          "hot": false,
+          "display": "⚽ Al Ahli vs Shabab Al Ahly · AFC Champions League Elite"
         }
       ]
     }
