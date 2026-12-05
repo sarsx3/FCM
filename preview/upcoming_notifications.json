@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:04:28+00:00",
+  "generated_at": "2026-12-05T12:05:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 58,
-    "upcoming_matches": 120,
+    "upcoming_notifications": 57,
+    "upcoming_matches": 117,
     "next_notification_at_local": "2026-12-05 06:14 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-05 05:59 PM",
-      "match_start_local": "2026-12-05 06:00 PM",
-      "send_at_utc": "2026-12-05T11:59:00+00:00",
-      "match_start_utc": "2026-12-05T12:00:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ FC Kaiserslautern vs Furth · Bundesliga 2\n⚽ Karlsruher vs Holstein Kiel · Bundesliga 2\n⚽ Nurnberg vs Bochum · Bundesliga 2"
-      },
-      "matches": [
-        {
-          "id": "3535",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "FC Kaiserslautern",
-          "team2": "Furth",
-          "hot": false,
-          "display": "⚽ FC Kaiserslautern vs Furth · Bundesliga 2"
-        },
-        {
-          "id": "3533",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Karlsruher",
-          "team2": "Holstein Kiel",
-          "hot": false,
-          "display": "⚽ Karlsruher vs Holstein Kiel · Bundesliga 2"
-        },
-        {
-          "id": "3534",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Nurnberg",
-          "team2": "Bochum",
-          "hot": false,
-          "display": "⚽ Nurnberg vs Bochum · Bundesliga 2"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-05 06:14 PM",
