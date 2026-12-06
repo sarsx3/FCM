@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T12:34:20+00:00",
+  "generated_at": "2026-12-06T12:35:28+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "06 Dec 2026, 06:34:15 PM BST",
+    "source_last_updated": "06 Dec 2026, 06:30:27 PM BST",
     "source_events_loaded": 237,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 43,
-    "upcoming_matches": 85,
+    "upcoming_notifications": 42,
+    "upcoming_matches": 82,
     "next_notification_at_local": "2026-12-06 06:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-06 06:29 PM",
-      "match_start_local": "2026-12-06 06:30 PM",
-      "send_at_utc": "2026-12-06T12:29:00+00:00",
-      "match_start_utc": "2026-12-06T12:30:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Darmstadt 98 vs Braunschweig · Bundesliga 2\n⚽ St. Pauli vs FC Heidenheim · Bundesliga 2\n⚽ Wolfsburg vs Magdeburg · Bundesliga 2"
-      },
-      "matches": [
-        {
-          "id": "3576",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Darmstadt 98",
-          "team2": "Braunschweig",
-          "hot": false,
-          "display": "⚽ Darmstadt 98 vs Braunschweig · Bundesliga 2"
-        },
-        {
-          "id": "3577",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "St. Pauli",
-          "team2": "FC Heidenheim",
-          "hot": false,
-          "display": "⚽ St. Pauli vs FC Heidenheim · Bundesliga 2"
-        },
-        {
-          "id": "3578",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Wolfsburg",
-          "team2": "Magdeburg",
-          "hot": false,
-          "display": "⚽ Wolfsburg vs Magdeburg · Bundesliga 2"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-06 06:59 PM",
