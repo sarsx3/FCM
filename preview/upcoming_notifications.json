@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:04:19+00:00",
+  "generated_at": "2026-12-06T13:05:25+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 42,
-    "upcoming_matches": 82,
+    "upcoming_notifications": 41,
+    "upcoming_matches": 78,
     "next_notification_at_local": "2026-12-06 07:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-06 06:59 PM",
-      "match_start_local": "2026-12-06 07:00 PM",
-      "send_at_utc": "2026-12-06T12:59:00+00:00",
-      "match_start_utc": "2026-12-06T13:00:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Osasuna vs Elche · LaLiga\n⚽ Celta Vigo B vs Mallorca · LaLiga 2\n⚽ Besiktas vs Samsunspor · Super Lig\n⚽ Genclerbirligi vs Eyupspor · Super Lig"
-      },
-      "matches": [
-        {
-          "id": "3596",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Osasuna",
-          "team2": "Elche",
-          "hot": false,
-          "display": "⚽ Osasuna vs Elche · LaLiga"
-        },
-        {
-          "id": "3600",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Celta Vigo B",
-          "team2": "Mallorca",
-          "hot": false,
-          "display": "⚽ Celta Vigo B vs Mallorca · LaLiga 2"
-        },
-        {
-          "id": "3606",
-          "sport": "Football",
-          "league": "Super Lig",
-          "team1": "Besiktas",
-          "team2": "Samsunspor",
-          "hot": false,
-          "display": "⚽ Besiktas vs Samsunspor · Super Lig"
-        },
-        {
-          "id": "3605",
-          "sport": "Football",
-          "league": "Super Lig",
-          "team1": "Genclerbirligi",
-          "team2": "Eyupspor",
-          "hot": false,
-          "display": "⚽ Genclerbirligi vs Eyupspor · Super Lig"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-06 07:29 PM",
