@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:34:19+00:00",
+  "generated_at": "2026-12-06T13:35:24+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 41,
-    "upcoming_matches": 78,
+    "upcoming_notifications": 40,
+    "upcoming_matches": 76,
     "next_notification_at_local": "2026-12-06 07:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-06 07:29 PM",
-      "match_start_local": "2026-12-06 07:30 PM",
-      "send_at_utc": "2026-12-06T13:29:00+00:00",
-      "match_start_utc": "2026-12-06T13:30:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Ajax vs Utrecht · Eredivisie\n⚽ Go Ahead vs Twente · Eredivisie"
-      },
-      "matches": [
-        {
-          "id": "3589",
-          "sport": "Football",
-          "league": "Eredivisie",
-          "team1": "Ajax",
-          "team2": "Utrecht",
-          "hot": false,
-          "display": "⚽ Ajax vs Utrecht · Eredivisie"
-        },
-        {
-          "id": "3588",
-          "sport": "Football",
-          "league": "Eredivisie",
-          "team1": "Go Ahead",
-          "team2": "Twente",
-          "hot": false,
-          "display": "⚽ Go Ahead vs Twente · Eredivisie"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-06 07:59 PM",
