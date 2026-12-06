@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T19:44:00+00:00",
+  "generated_at": "2026-12-06T19:45:11+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "07 Dec 2026, 01:42:15 AM BST",
-    "source_events_loaded": 204,
+    "source_last_updated": "07 Dec 2026, 01:44:13 AM BST",
+    "source_events_loaded": 201,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 34,
-    "upcoming_matches": 64,
+    "upcoming_notifications": 35,
+    "upcoming_matches": 67,
     "next_notification_at_local": "2026-12-07 01:59 AM"
   },
   "upcoming_notifications": [
@@ -1069,6 +1069,47 @@
           "team2": "Shakhtar",
           "hot": false,
           "display": "⚽ Slovan Bratislava vs Shakhtar · UEFA Champions League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-10 01:44 AM",
+      "match_start_local": "2026-12-10 01:45 AM",
+      "send_at_utc": "2026-12-09T19:44:00+00:00",
+      "match_start_utc": "2026-12-09T19:45:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Derby vs Bristol City · Championship\n⚽ Lincoln vs Stoke City · Championship\n⚽ Preston vs Portsmouth · Championship"
+      },
+      "matches": [
+        {
+          "id": "3701",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Derby",
+          "team2": "Bristol City",
+          "hot": false,
+          "display": "⚽ Derby vs Bristol City · Championship"
+        },
+        {
+          "id": "3700",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Lincoln",
+          "team2": "Stoke City",
+          "hot": false,
+          "display": "⚽ Lincoln vs Stoke City · Championship"
+        },
+        {
+          "id": "3699",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Preston",
+          "team2": "Portsmouth",
+          "hot": false,
+          "display": "⚽ Preston vs Portsmouth · Championship"
         }
       ]
     }
