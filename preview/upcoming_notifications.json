@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T21:24:23+00:00",
+  "generated_at": "2026-12-06T21:27:18+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "07 Dec 2026, 03:21:12 AM BST",
-    "source_events_loaded": 199,
+    "source_last_updated": "07 Dec 2026, 03:27:11 AM BST",
+    "source_events_loaded": 197,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -16,7 +16,7 @@
   },
   "summary": {
     "upcoming_notifications": 33,
-    "upcoming_matches": 73,
+    "upcoming_matches": 71,
     "next_notification_at_local": "2026-12-07 03:59 AM"
   },
   "upcoming_notifications": [
@@ -26,23 +26,14 @@
       "match_start_local": "2026-12-07 04:00 AM",
       "send_at_utc": "2026-12-06T21:59:00+00:00",
       "match_start_utc": "2026-12-06T22:00:00+00:00",
-      "match_count": 2,
+      "match_count": 1,
       "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ River vs Independiente · Liga Profesional (Argentina)\n⚽ River vs Independiente · Liga Profesional (Argentina)"
+        "title": "⚽ River vs Independiente",
+        "body": "Liga Profesional (Argentina) · Starting soon"
       },
       "matches": [
         {
           "id": "3560",
-          "sport": "Football",
-          "league": "Liga Profesional (Argentina)",
-          "team1": "River",
-          "team2": "Independiente",
-          "hot": false,
-          "display": "⚽ River vs Independiente · Liga Profesional (Argentina)"
-        },
-        {
-          "id": "3611",
           "sport": "Football",
           "league": "Liga Profesional (Argentina)",
           "team1": "River",
@@ -58,21 +49,12 @@
       "match_start_local": "2026-12-07 07:00 AM",
       "send_at_utc": "2026-12-07T00:59:00+00:00",
       "match_start_utc": "2026-12-07T01:00:00+00:00",
-      "match_count": 2,
+      "match_count": 1,
       "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Rosario Central vs Boca Juniors · Liga Profesional (Argentina)\n⚽ Rosario Central vs Boca Juniors · Liga Profesional (Argentina)"
+        "title": "⚽ Rosario Central vs Boca Juniors",
+        "body": "Liga Profesional (Argentina) · Starting soon"
       },
       "matches": [
-        {
-          "id": "3561",
-          "sport": "Football",
-          "league": "Liga Profesional (Argentina)",
-          "team1": "Rosario Central",
-          "team2": "Boca Juniors",
-          "hot": false,
-          "display": "⚽ Rosario Central vs Boca Juniors · Liga Profesional (Argentina)"
-        },
         {
           "id": "3612",
           "sport": "Football",
