@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:03:19+00:00",
+  "generated_at": "2026-12-06T19:05:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 35,
-    "upcoming_matches": 65,
+    "upcoming_notifications": 34,
+    "upcoming_matches": 64,
     "next_notification_at_local": "2026-12-07 01:44 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-07 12:59 AM",
-      "match_start_local": "2026-12-07 01:00 AM",
-      "send_at_utc": "2026-12-06T18:59:00+00:00",
-      "match_start_utc": "2026-12-06T19:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Gremio vs Palmeiras",
-        "body": "Copa do Brasil · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3616",
-          "sport": "Football",
-          "league": "Copa do Brasil",
-          "team1": "Gremio",
-          "team2": "Palmeiras",
-          "hot": false,
-          "display": "⚽ Gremio vs Palmeiras · Copa do Brasil"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-07 01:44 AM",
