@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:29:21+00:00",
+  "generated_at": "2026-12-07T17:32:12+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 30,
-    "upcoming_matches": 66,
+    "upcoming_notifications": 31,
+    "upcoming_matches": 67,
     "next_notification_at_local": "2026-12-08 12:14 AM"
   },
   "upcoming_notifications": [
@@ -1031,6 +1031,29 @@
           "team2": "Bangladesh",
           "hot": false,
           "display": "🏏 South Africa vs Bangladesh · T20 International"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-10 11:29 PM",
+      "match_start_local": "2026-12-10 11:30 PM",
+      "send_at_utc": "2026-12-10T17:29:00+00:00",
+      "match_start_utc": "2026-12-10T17:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Diriyah vs Al Feiha",
+        "body": "Saudi League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3708",
+          "sport": "Football",
+          "league": "Saudi League",
+          "team1": "Diriyah",
+          "team2": "Al Feiha",
+          "hot": false,
+          "display": "⚽ Diriyah vs Al Feiha · Saudi League"
         }
       ]
     }
