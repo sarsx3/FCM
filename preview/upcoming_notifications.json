@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:44:21+00:00",
+  "generated_at": "2026-12-07T13:45:25+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 33,
-    "upcoming_matches": 71,
+    "upcoming_notifications": 32,
+    "upcoming_matches": 70,
     "next_notification_at_local": "2026-12-07 07:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-07 07:39 PM",
-      "match_start_local": "2026-12-07 07:40 PM",
-      "send_at_utc": "2026-12-07T13:39:00+00:00",
-      "match_start_utc": "2026-12-07T13:40:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Abha Club vs Al-Kholood",
-        "body": "Saudi League · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3622",
-          "sport": "Football",
-          "league": "Saudi League",
-          "team1": "Abha Club",
-          "team2": "Al-Kholood",
-          "hot": false,
-          "display": "⚽ Abha Club vs Al-Kholood · Saudi League"
-        }
-      ]
-    },
     {
       "status": "sent",
       "send_at_local": "2026-12-07 07:44 PM",
