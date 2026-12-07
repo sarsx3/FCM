@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T17:34:19+00:00",
+  "generated_at": "2026-12-07T17:35:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "07 Dec 2026, 11:34:16 PM BST",
+    "source_last_updated": "07 Dec 2026, 11:35:21 PM BST",
     "source_events_loaded": 264,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 31,
-    "upcoming_matches": 67,
+    "upcoming_notifications": 30,
+    "upcoming_matches": 65,
     "next_notification_at_local": "2026-12-08 12:14 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-07 11:29 PM",
-      "match_start_local": "2026-12-07 11:30 PM",
-      "send_at_utc": "2026-12-07T17:29:00+00:00",
-      "match_start_utc": "2026-12-07T17:30:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Cordoba vs Las Palmas · LaLiga 2\n⚽ Venezia vs Sassuolo · Serie A"
-      },
-      "matches": [
-        {
-          "id": "3626",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Cordoba",
-          "team2": "Las Palmas",
-          "hot": false,
-          "display": "⚽ Cordoba vs Las Palmas · LaLiga 2"
-        },
-        {
-          "id": "3619",
-          "sport": "Football",
-          "league": "Serie A",
-          "team1": "Venezia",
-          "team2": "Sassuolo",
-          "hot": false,
-          "display": "⚽ Venezia vs Sassuolo · Serie A"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-08 12:14 AM",
