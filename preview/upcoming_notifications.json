@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:19:19+00:00",
+  "generated_at": "2026-12-07T15:20:30+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 31,
-    "upcoming_matches": 69,
+    "upcoming_notifications": 30,
+    "upcoming_matches": 68,
     "next_notification_at_local": "2026-12-07 09:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-07 09:14 PM",
-      "match_start_local": "2026-12-07 09:15 PM",
-      "send_at_utc": "2026-12-07T15:14:00+00:00",
-      "match_start_utc": "2026-12-07T15:15:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Burgos vs Cadiz",
-        "body": "LaLiga 2 · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3625",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Burgos",
-          "team2": "Cadiz",
-          "hot": false,
-          "display": "⚽ Burgos vs Cadiz · LaLiga 2"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-07 09:59 PM",
