@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T04:55:29+00:00",
+  "generated_at": "2026-12-08T04:56:22+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "08 Dec 2026, 10:53:12 AM BST",
+    "source_last_updated": "08 Dec 2026, 10:56:15 AM BST",
     "source_events_loaded": 298,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 30,
-    "upcoming_matches": 97,
+    "upcoming_notifications": 31,
+    "upcoming_matches": 99,
     "next_notification_at_local": "2026-12-08 08:29 PM"
   },
   "upcoming_notifications": [
@@ -783,10 +783,10 @@
       "match_start_local": "2026-12-10 08:00 PM",
       "send_at_utc": "2026-12-10T13:59:00+00:00",
       "match_start_utc": "2026-12-10T14:00:00+00:00",
-      "match_count": 1,
+      "match_count": 2,
       "notification": {
-        "title": "⚽ Chennaiyin vs Churchill Brothers",
-        "body": "Indian Super League · Starting soon"
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Chennaiyin vs Churchill Brothers · Indian Super League\n⚽ Spain U17 vs Senegal U17 · U17 World Championship"
       },
       "matches": [
         {
@@ -797,6 +797,15 @@
           "team2": "Churchill Brothers",
           "hot": false,
           "display": "⚽ Chennaiyin vs Churchill Brothers · Indian Super League"
+        },
+        {
+          "id": "3946",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "Spain U17",
+          "team2": "Senegal U17",
+          "hot": false,
+          "display": "⚽ Spain U17 vs Senegal U17 · U17 World Championship"
         }
       ]
     },
@@ -889,6 +898,29 @@
           "team2": "Bangladesh",
           "hot": false,
           "display": "🏏 South Africa vs Bangladesh · T20 International"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-10 10:59 PM",
+      "match_start_local": "2026-12-10 11:00 PM",
+      "send_at_utc": "2026-12-10T16:59:00+00:00",
+      "match_start_utc": "2026-12-10T17:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ France U17 vs Italy U17",
+        "body": "U17 World Championship · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3947",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "France U17",
+          "team2": "Italy U17",
+          "hot": false,
+          "display": "⚽ France U17 vs Italy U17 · U17 World Championship"
         }
       ]
     },
