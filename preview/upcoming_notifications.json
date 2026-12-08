@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:29:17+00:00",
+  "generated_at": "2026-12-08T19:30:47+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 33,
-    "upcoming_matches": 100,
+    "upcoming_notifications": 34,
+    "upcoming_matches": 102,
     "next_notification_at_local": "2026-12-09 01:44 AM"
   },
   "upcoming_notifications": [
@@ -1379,6 +1379,38 @@
           "team2": "Al Ahli",
           "hot": false,
           "display": "⚽ Al Ittihad vs Al Ahli · Saudi League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-12 01:29 AM",
+      "match_start_local": "2026-12-12 01:30 AM",
+      "send_at_utc": "2026-12-11T19:29:00+00:00",
+      "match_start_utc": "2026-12-11T19:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Hamburger SV vs Schalke 04 · Bundesliga\n⚽ Almeria vs Albacete · LaLiga 2"
+      },
+      "matches": [
+        {
+          "id": "3779",
+          "sport": "Football",
+          "league": "Bundesliga",
+          "team1": "Hamburger SV",
+          "team2": "Schalke 04",
+          "hot": false,
+          "display": "⚽ Hamburger SV vs Schalke 04 · Bundesliga"
+        },
+        {
+          "id": "3803",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Almeria",
+          "team2": "Albacete",
+          "hot": false,
+          "display": "⚽ Almeria vs Albacete · LaLiga 2"
         }
       ]
     }
