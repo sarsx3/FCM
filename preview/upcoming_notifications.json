@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:19:32+00:00",
+  "generated_at": "2026-12-08T02:20:30+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 28,
-    "upcoming_matches": 95,
+    "upcoming_notifications": 29,
+    "upcoming_matches": 96,
     "next_notification_at_local": "2026-12-08 08:29 PM"
   },
   "upcoming_notifications": [
@@ -1264,6 +1264,29 @@
           "team2": "Sparta Praha",
           "hot": false,
           "display": "⚽ Salzburg vs Sparta Praha · UEFA Europa League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-11 08:19 AM",
+      "match_start_local": "2026-12-11 08:20 AM",
+      "send_at_utc": "2026-12-11T02:19:00+00:00",
+      "match_start_utc": "2026-12-11T02:20:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Australia vs New Zealand",
+        "body": "ICC Test Championship · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3747",
+          "sport": "Cricket",
+          "league": "ICC Test Championship",
+          "team1": "Australia",
+          "team2": "New Zealand",
+          "hot": false,
+          "display": "🏏 Australia vs New Zealand · ICC Test Championship"
         }
       ]
     }
