@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:04:18+00:00",
+  "generated_at": "2026-12-09T14:05:25+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 43,
-    "upcoming_matches": 111,
+    "upcoming_notifications": 42,
+    "upcoming_matches": 109,
     "next_notification_at_local": "2026-12-09 08:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-09 07:59 PM",
-      "match_start_local": "2026-12-09 08:00 PM",
-      "send_at_utc": "2026-12-09T13:59:00+00:00",
-      "match_start_utc": "2026-12-09T14:00:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Mohun Bagan vs Bengaluru · Indian Super League\n⚽ Stuttgart U19 vs Lille U19 · UEFA Youth League"
-      },
-      "matches": [
-        {
-          "id": "3669",
-          "sport": "Football",
-          "league": "Indian Super League",
-          "team1": "Mohun Bagan",
-          "team2": "Bengaluru",
-          "hot": false,
-          "display": "⚽ Mohun Bagan vs Bengaluru · Indian Super League"
-        },
-        {
-          "id": "3963",
-          "sport": "Football",
-          "league": "UEFA Youth League",
-          "team1": "Stuttgart U19",
-          "team2": "Lille U19",
-          "hot": false,
-          "display": "⚽ Stuttgart U19 vs Lille U19 · UEFA Youth League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-09 08:29 PM",
