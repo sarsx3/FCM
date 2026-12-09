@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T13:29:17+00:00",
+  "generated_at": "2026-12-09T13:30:37+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "09 Dec 2026, 07:24:17 PM BST",
+    "source_last_updated": "09 Dec 2026, 07:30:30 PM BST",
     "source_events_loaded": 379,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 42,
-    "upcoming_matches": 108,
+    "upcoming_notifications": 43,
+    "upcoming_matches": 111,
     "next_notification_at_local": "2026-12-09 07:44 PM"
   },
   "upcoming_notifications": [
@@ -58,10 +58,10 @@
       "match_start_local": "2026-12-09 08:00 PM",
       "send_at_utc": "2026-12-09T13:59:00+00:00",
       "match_start_utc": "2026-12-09T14:00:00+00:00",
-      "match_count": 1,
+      "match_count": 2,
       "notification": {
-        "title": "⚽ Mohun Bagan vs Bengaluru",
-        "body": "Indian Super League · Starting soon"
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Mohun Bagan vs Bengaluru · Indian Super League\n⚽ Stuttgart U19 vs Lille U19 · UEFA Youth League"
       },
       "matches": [
         {
@@ -72,6 +72,15 @@
           "team2": "Bengaluru",
           "hot": false,
           "display": "⚽ Mohun Bagan vs Bengaluru · Indian Super League"
+        },
+        {
+          "id": "3963",
+          "sport": "Football",
+          "league": "UEFA Youth League",
+          "team1": "Stuttgart U19",
+          "team2": "Lille U19",
+          "hot": false,
+          "display": "⚽ Stuttgart U19 vs Lille U19 · UEFA Youth League"
         }
       ]
     },
@@ -95,6 +104,38 @@
           "team2": "Abu Dhabi Knight Riders",
           "hot": false,
           "display": "🏏 Sharjah Warriorz vs Abu Dhabi Knight Riders · ILT20 2026"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-09 08:59 PM",
+      "match_start_local": "2026-12-09 09:00 PM",
+      "send_at_utc": "2026-12-09T14:59:00+00:00",
+      "match_start_utc": "2026-12-09T15:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Liverpool U19 vs Porto U19 · UEFA Youth League\n⚽ PSV U19 vs Atl. Madrid U19 · UEFA Youth League"
+      },
+      "matches": [
+        {
+          "id": "3964",
+          "sport": "Football",
+          "league": "UEFA Youth League",
+          "team1": "Liverpool U19",
+          "team2": "Porto U19",
+          "hot": false,
+          "display": "⚽ Liverpool U19 vs Porto U19 · UEFA Youth League"
+        },
+        {
+          "id": "3965",
+          "sport": "Football",
+          "league": "UEFA Youth League",
+          "team1": "PSV U19",
+          "team2": "Atl. Madrid U19",
+          "hot": false,
+          "display": "⚽ PSV U19 vs Atl. Madrid U19 · UEFA Youth League"
         }
       ]
     },
