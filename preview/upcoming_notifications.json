@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T16:04:22+00:00",
+  "generated_at": "2026-12-09T16:05:38+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "09 Dec 2026, 10:01:23 PM BST",
+    "source_last_updated": "09 Dec 2026, 10:05:24 PM BST",
     "source_events_loaded": 370,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 46,
-    "upcoming_matches": 136,
+    "upcoming_notifications": 45,
+    "upcoming_matches": 132,
     "next_notification_at_local": "2026-12-09 10:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-09 09:59 PM",
-      "match_start_local": "2026-12-09 10:00 PM",
-      "send_at_utc": "2026-12-09T15:59:00+00:00",
-      "match_start_utc": "2026-12-09T16:00:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Al Khalidiyah vs Kuwait SC · AFC Champions League Two\n⚽ Al Nahda vs Al Faisaly · AFC Champions League Two\n⚽ Al Rayyan vs Al Taawoun · AFC Champions League Two\n⚽ Al-Wahda vs Nasaf Qarshi · AFC Champions League Two"
-      },
-      "matches": [
-        {
-          "id": "3657",
-          "sport": "Football",
-          "league": "AFC Champions League Two",
-          "team1": "Al Khalidiyah",
-          "team2": "Kuwait SC",
-          "hot": false,
-          "display": "⚽ Al Khalidiyah vs Kuwait SC · AFC Champions League Two"
-        },
-        {
-          "id": "3659",
-          "sport": "Football",
-          "league": "AFC Champions League Two",
-          "team1": "Al Nahda",
-          "team2": "Al Faisaly",
-          "hot": false,
-          "display": "⚽ Al Nahda vs Al Faisaly · AFC Champions League Two"
-        },
-        {
-          "id": "3658",
-          "sport": "Football",
-          "league": "AFC Champions League Two",
-          "team1": "Al Rayyan",
-          "team2": "Al Taawoun",
-          "hot": false,
-          "display": "⚽ Al Rayyan vs Al Taawoun · AFC Champions League Two"
-        },
-        {
-          "id": "3656",
-          "sport": "Football",
-          "league": "AFC Champions League Two",
-          "team1": "Al-Wahda",
-          "team2": "Nasaf Qarshi",
-          "hot": false,
-          "display": "⚽ Al-Wahda vs Nasaf Qarshi · AFC Champions League Two"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-09 10:59 PM",
