@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T16:17:29+00:00",
+  "generated_at": "2026-12-09T16:18:20+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "09 Dec 2026, 10:13:27 PM BST",
-    "source_events_loaded": 370,
+    "source_last_updated": "09 Dec 2026, 10:18:17 PM BST",
+    "source_events_loaded": 368,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 46,
-    "upcoming_matches": 133,
+    "upcoming_notifications": 47,
+    "upcoming_matches": 134,
     "next_notification_at_local": "2026-12-09 10:59 PM"
   },
   "upcoming_notifications": [
@@ -272,6 +272,29 @@
           "team2": "New Zealand",
           "hot": false,
           "display": "🏏 Australia vs New Zealand · Trans-Tasman Trophy"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-10 01:59 PM",
+      "match_start_local": "2026-12-10 02:00 PM",
+      "send_at_utc": "2026-12-10T07:59:00+00:00",
+      "match_start_utc": "2026-12-10T08:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 South Africa Women vs India Women",
+        "body": "Test International, Women · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "1",
+          "sport": "Cricket",
+          "league": "Test International, Women",
+          "team1": "South Africa Women",
+          "team2": "India Women",
+          "hot": false,
+          "display": "🏏 South Africa Women vs India Women · Test International, Women"
         }
       ]
     },
