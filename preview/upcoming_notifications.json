@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T08:59:20+00:00",
+  "generated_at": "2026-12-09T09:00:40+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "09 Dec 2026, 02:58:14 PM BST",
+    "source_last_updated": "09 Dec 2026, 02:59:14 PM BST",
     "source_events_loaded": 380,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 36,
-    "upcoming_matches": 93,
+    "upcoming_notifications": 37,
+    "upcoming_matches": 94,
     "next_notification_at_local": "2026-12-09 05:29 PM"
   },
   "upcoming_notifications": [
@@ -1358,6 +1358,29 @@
           "team2": "Nepal Women U19",
           "hot": false,
           "display": "🏏 United Arab Emirates Women U19 vs Nepal Women U19 · DP World Women's U19 Asia Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-12 02:59 PM",
+      "match_start_local": "2026-12-12 03:00 PM",
+      "send_at_utc": "2026-12-12T08:59:00+00:00",
+      "match_start_utc": "2026-12-12T09:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Bangladesh Women U19 vs Sri Lanka Women U19",
+        "body": "DP World Women's U19 Asia Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3812",
+          "sport": "Cricket",
+          "league": "DP World Women's U19 Asia Cup",
+          "team1": "Bangladesh Women U19",
+          "team2": "Sri Lanka Women U19",
+          "hot": false,
+          "display": "🏏 Bangladesh Women U19 vs Sri Lanka Women U19 · DP World Women's U19 Asia Cup"
         }
       ]
     }
