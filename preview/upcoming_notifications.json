@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T15:13:23+00:00",
+  "generated_at": "2026-12-09T15:15:31+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "09 Dec 2026, 09:10:33 PM BST",
+    "source_last_updated": "09 Dec 2026, 09:14:15 PM BST",
     "source_events_loaded": 372,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 43,
-    "upcoming_matches": 131,
+    "upcoming_notifications": 44,
+    "upcoming_matches": 133,
     "next_notification_at_local": "2026-12-09 09:59 PM"
   },
   "upcoming_notifications": [
@@ -1798,6 +1798,38 @@
           "team2": "Leeds United",
           "hot": false,
           "display": "⚽ Liverpool vs Leeds United · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-12 09:14 PM",
+      "match_start_local": "2026-12-12 09:15 PM",
+      "send_at_utc": "2026-12-12T15:14:00+00:00",
+      "match_start_utc": "2026-12-12T15:15:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Villarreal vs Rayo · LaLiga\n⚽ Cadiz vs Sabadell · LaLiga 2"
+      },
+      "matches": [
+        {
+          "id": "3801",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Villarreal",
+          "team2": "Rayo",
+          "hot": false,
+          "display": "⚽ Villarreal vs Rayo · LaLiga"
+        },
+        {
+          "id": "3805",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Cadiz",
+          "team2": "Sabadell",
+          "hot": false,
+          "display": "⚽ Cadiz vs Sabadell · LaLiga 2"
         }
       ]
     }
