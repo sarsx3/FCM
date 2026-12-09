@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:59:17+00:00",
+  "generated_at": "2026-12-09T12:00:39+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 38,
-    "upcoming_matches": 95,
+    "upcoming_notifications": 39,
+    "upcoming_matches": 98,
     "next_notification_at_local": "2026-12-09 07:44 PM"
   },
   "upcoming_notifications": [
@@ -1404,6 +1404,47 @@
           "team2": "Kasimpasa",
           "hot": false,
           "display": "⚽ Erzurumspor FK vs Kasimpasa · Super Lig"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-12 05:59 PM",
+      "match_start_local": "2026-12-12 06:00 PM",
+      "send_at_utc": "2026-12-12T11:59:00+00:00",
+      "match_start_utc": "2026-12-12T12:00:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Braunschweig vs Karlsruher · Bundesliga 2\n⚽ Hertha BSC vs Darmstadt 98 · Bundesliga 2\n⚽ Holstein Kiel vs Hannover · Bundesliga 2"
+      },
+      "matches": [
+        {
+          "id": "3785",
+          "sport": "Football",
+          "league": "Bundesliga 2",
+          "team1": "Braunschweig",
+          "team2": "Karlsruher",
+          "hot": false,
+          "display": "⚽ Braunschweig vs Karlsruher · Bundesliga 2"
+        },
+        {
+          "id": "3787",
+          "sport": "Football",
+          "league": "Bundesliga 2",
+          "team1": "Hertha BSC",
+          "team2": "Darmstadt 98",
+          "hot": false,
+          "display": "⚽ Hertha BSC vs Darmstadt 98 · Bundesliga 2"
+        },
+        {
+          "id": "3786",
+          "sport": "Football",
+          "league": "Bundesliga 2",
+          "team1": "Holstein Kiel",
+          "team2": "Hannover",
+          "hot": false,
+          "display": "⚽ Holstein Kiel vs Hannover · Bundesliga 2"
         }
       ]
     }
