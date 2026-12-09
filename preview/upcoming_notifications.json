@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T15:59:30+00:00",
+  "generated_at": "2026-12-09T16:00:44+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "09 Dec 2026, 09:57:14 PM BST",
+    "source_last_updated": "09 Dec 2026, 10:00:35 PM BST",
     "source_events_loaded": 370,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 45,
-    "upcoming_matches": 135,
+    "upcoming_notifications": 46,
+    "upcoming_matches": 136,
     "next_notification_at_local": "2026-12-09 10:59 PM"
   },
   "upcoming_notifications": [
@@ -1862,6 +1862,29 @@
           "team2": "Santa Clara",
           "hot": false,
           "display": "⚽ Estoril vs Santa Clara · Liga Portugal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-12 09:59 PM",
+      "match_start_local": "2026-12-12 10:00 PM",
+      "send_at_utc": "2026-12-12T15:59:00+00:00",
+      "match_start_utc": "2026-12-12T16:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Eyupspor vs Galatasaray",
+        "body": "Super Lig · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3809",
+          "sport": "Football",
+          "league": "Super Lig",
+          "team1": "Eyupspor",
+          "team2": "Galatasaray",
+          "hot": false,
+          "display": "⚽ Eyupspor vs Galatasaray · Super Lig"
         }
       ]
     }
