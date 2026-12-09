@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T11:25:26+00:00",
+  "generated_at": "2026-12-09T11:27:18+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "09 Dec 2026, 05:25:21 PM BST",
-    "source_events_loaded": 380,
+    "source_last_updated": "09 Dec 2026, 05:27:12 PM BST",
+    "source_events_loaded": 379,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -416,7 +416,7 @@
       },
       "matches": [
         {
-          "id": "3712",
+          "id": "3671",
           "sport": "Cricket",
           "league": "Trans-Tasman Trophy",
           "team1": "Australia",
