@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:03:18+00:00",
+  "generated_at": "2026-12-09T20:05:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,124 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 51,
-    "upcoming_matches": 145,
+    "upcoming_notifications": 50,
+    "upcoming_matches": 134,
     "next_notification_at_local": "2026-12-10 04:59 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-10 01:59 AM",
-      "match_start_local": "2026-12-10 02:00 AM",
-      "send_at_utc": "2026-12-09T19:59:00+00:00",
-      "match_start_utc": "2026-12-09T20:00:00+00:00",
-      "match_count": 11,
-      "notification": {
-        "title": "⏰ 11 matches starting soon",
-        "body": "⚽ Southampton vs Burnley · Championship\n⚽ Andorra vs Mallorca · LaLiga 2\n⚽ Castellon vs Eibar · LaLiga 2\n⚽ Granada vs Tenerife · LaLiga 2\n⚽ Arsenal vs Real Madrid · UEFA Champions League\n⚽ Dortmund vs Inter · UEFA Champions League\n+ 5 more matches in the app"
-      },
-      "matches": [
-        {
-          "id": "3702",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Southampton",
-          "team2": "Burnley",
-          "hot": false,
-          "display": "⚽ Southampton vs Burnley · Championship"
-        },
-        {
-          "id": "3709",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Andorra",
-          "team2": "Mallorca",
-          "hot": false,
-          "display": "⚽ Andorra vs Mallorca · LaLiga 2"
-        },
-        {
-          "id": "3710",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Castellon",
-          "team2": "Eibar",
-          "hot": false,
-          "display": "⚽ Castellon vs Eibar · LaLiga 2"
-        },
-        {
-          "id": "3711",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Granada",
-          "team2": "Tenerife",
-          "hot": false,
-          "display": "⚽ Granada vs Tenerife · LaLiga 2"
-        },
-        {
-          "id": "3675",
-          "sport": "Football",
-          "league": "UEFA Champions League",
-          "team1": "Arsenal",
-          "team2": "Real Madrid",
-          "hot": false,
-          "display": "⚽ Arsenal vs Real Madrid · UEFA Champions League"
-        },
-        {
-          "id": "3676",
-          "sport": "Football",
-          "league": "UEFA Champions League",
-          "team1": "Dortmund",
-          "team2": "Inter",
-          "hot": false,
-          "display": "⚽ Dortmund vs Inter · UEFA Champions League"
-        },
-        {
-          "id": "3679",
-          "sport": "Football",
-          "league": "UEFA Champions League",
-          "team1": "LASK",
-          "team2": "Fenerbahçe",
-          "hot": false,
-          "display": "⚽ LASK vs Fenerbahçe · UEFA Champions League"
-        },
-        {
-          "id": "3678",
-          "sport": "Football",
-          "league": "UEFA Champions League",
-          "team1": "Lens",
-          "team2": "Bodo Glimt",
-          "hot": false,
-          "display": "⚽ Lens vs Bodo Glimt · UEFA Champions League"
-        },
-        {
-          "id": "3677",
-          "sport": "Football",
-          "league": "UEFA Champions League",
-          "team1": "Liverpool",
-          "team2": "FC Porto",
-          "hot": false,
-          "display": "⚽ Liverpool vs FC Porto · UEFA Champions League"
-        },
-        {
-          "id": "3674",
-          "sport": "Football",
-          "league": "UEFA Champions League",
-          "team1": "PSV",
-          "team2": "Atl. Madrid",
-          "hot": false,
-          "display": "⚽ PSV vs Atl. Madrid · UEFA Champions League"
-        },
-        {
-          "id": "3673",
-          "sport": "Football",
-          "league": "UEFA Champions League",
-          "team1": "Stuttgart",
-          "team2": "Lille",
-          "hot": false,
-          "display": "⚽ Stuttgart vs Lille · UEFA Champions League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-10 04:59 AM",
