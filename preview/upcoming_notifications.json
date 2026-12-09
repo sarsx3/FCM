@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T17:29:20+00:00",
+  "generated_at": "2026-12-09T17:30:35+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "09 Dec 2026, 11:24:14 PM BST",
+    "source_last_updated": "09 Dec 2026, 11:30:27 PM BST",
     "source_events_loaded": 367,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 47,
-    "upcoming_matches": 134,
+    "upcoming_notifications": 48,
+    "upcoming_matches": 139,
     "next_notification_at_local": "2026-12-09 11:44 PM"
   },
   "upcoming_notifications": [
@@ -1881,6 +1881,65 @@
           "team2": "Sassuolo",
           "hot": false,
           "display": "⚽ Lecce vs Sassuolo · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-12 11:29 PM",
+      "match_start_local": "2026-12-12 11:30 PM",
+      "send_at_utc": "2026-12-12T17:29:00+00:00",
+      "match_start_utc": "2026-12-12T17:30:00+00:00",
+      "match_count": 5,
+      "notification": {
+        "title": "⏰ 5 matches starting soon",
+        "body": "⚽ Gladbach vs Eintracht · Bundesliga\n⚽ Malaga vs Barcelona · LaLiga\n⚽ Real Oviedo vs Real Sociedad B · LaLiga 2\n⚽ Man City vs Chelsea · Premier League\n⚽ Al-Nassr vs Al Shabab · Saudi League"
+      },
+      "matches": [
+        {
+          "id": "3784",
+          "sport": "Football",
+          "league": "Bundesliga",
+          "team1": "Gladbach",
+          "team2": "Eintracht",
+          "hot": false,
+          "display": "⚽ Gladbach vs Eintracht · Bundesliga"
+        },
+        {
+          "id": "3802",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Malaga",
+          "team2": "Barcelona",
+          "hot": false,
+          "display": "⚽ Malaga vs Barcelona · LaLiga"
+        },
+        {
+          "id": "3806",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Real Oviedo",
+          "team2": "Real Sociedad B",
+          "hot": false,
+          "display": "⚽ Real Oviedo vs Real Sociedad B · LaLiga 2"
+        },
+        {
+          "id": "3754",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Man City",
+          "team2": "Chelsea",
+          "hot": false,
+          "display": "⚽ Man City vs Chelsea · Premier League"
+        },
+        {
+          "id": "3798",
+          "sport": "Football",
+          "league": "Saudi League",
+          "team1": "Al-Nassr",
+          "team2": "Al Shabab",
+          "hot": false,
+          "display": "⚽ Al-Nassr vs Al Shabab · Saudi League"
         }
       ]
     }
