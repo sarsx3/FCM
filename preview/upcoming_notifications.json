@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T12:29:20+00:00",
+  "generated_at": "2026-12-09T12:30:38+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "09 Dec 2026, 06:29:12 PM BST",
+    "source_last_updated": "09 Dec 2026, 06:30:27 PM BST",
     "source_events_loaded": 379,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 39,
-    "upcoming_matches": 98,
+    "upcoming_notifications": 40,
+    "upcoming_matches": 104,
     "next_notification_at_local": "2026-12-09 07:44 PM"
   },
   "upcoming_notifications": [
@@ -1445,6 +1445,74 @@
           "team2": "Hannover",
           "hot": false,
           "display": "⚽ Holstein Kiel vs Hannover · Bundesliga 2"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-12 06:29 PM",
+      "match_start_local": "2026-12-12 06:30 PM",
+      "send_at_utc": "2026-12-12T12:29:00+00:00",
+      "match_start_utc": "2026-12-12T12:30:00+00:00",
+      "match_count": 6,
+      "notification": {
+        "title": "⏰ 6 matches starting soon",
+        "body": "⚽ Preston vs Middlesbrough · Championship\n⚽ QPR vs Watford · Championship\n⚽ Stoke City vs West Brom · Championship\n⚽ Burton vs Reading · League One\n⚽ Stevenage vs Stockport · League One\n🏏 South Africa vs Bangladesh · T20 International"
+      },
+      "matches": [
+        {
+          "id": "3758",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Preston",
+          "team2": "Middlesbrough",
+          "hot": false,
+          "display": "⚽ Preston vs Middlesbrough · Championship"
+        },
+        {
+          "id": "3757",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "QPR",
+          "team2": "Watford",
+          "hot": false,
+          "display": "⚽ QPR vs Watford · Championship"
+        },
+        {
+          "id": "3756",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Stoke City",
+          "team2": "West Brom",
+          "hot": false,
+          "display": "⚽ Stoke City vs West Brom · Championship"
+        },
+        {
+          "id": "3767",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Burton",
+          "team2": "Reading",
+          "hot": false,
+          "display": "⚽ Burton vs Reading · League One"
+        },
+        {
+          "id": "3766",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Stevenage",
+          "team2": "Stockport",
+          "hot": false,
+          "display": "⚽ Stevenage vs Stockport · League One"
+        },
+        {
+          "id": "3814",
+          "sport": "Cricket",
+          "league": "T20 International",
+          "team1": "South Africa",
+          "team2": "Bangladesh",
+          "hot": false,
+          "display": "🏏 South Africa vs Bangladesh · T20 International"
         }
       ]
     }
