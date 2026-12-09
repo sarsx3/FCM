@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:39:19+00:00",
+  "generated_at": "2026-12-09T12:40:28+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 40,
-    "upcoming_matches": 104,
+    "upcoming_notifications": 41,
+    "upcoming_matches": 105,
     "next_notification_at_local": "2026-12-09 07:44 PM"
   },
   "upcoming_notifications": [
@@ -1513,6 +1513,29 @@
           "team2": "Bangladesh",
           "hot": false,
           "display": "🏏 South Africa vs Bangladesh · T20 International"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-12 06:39 PM",
+      "match_start_local": "2026-12-12 06:40 PM",
+      "send_at_utc": "2026-12-12T12:39:00+00:00",
+      "match_start_utc": "2026-12-12T12:40:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ NEOM SC vs Al Taawoun",
+        "body": "Saudi League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3796",
+          "sport": "Football",
+          "league": "Saudi League",
+          "team1": "NEOM SC",
+          "team2": "Al Taawoun",
+          "hot": false,
+          "display": "⚽ NEOM SC vs Al Taawoun · Saudi League"
         }
       ]
     }
