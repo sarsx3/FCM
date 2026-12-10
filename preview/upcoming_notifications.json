@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T13:42:23+00:00",
+  "generated_at": "2026-12-10T13:45:34+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "10 Dec 2026, 07:41:20 PM BST",
+    "source_last_updated": "10 Dec 2026, 07:45:22 PM BST",
     "source_events_loaded": 402,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -91,6 +91,29 @@
     },
     {
       "status": "scheduled",
+      "send_at_local": "2026-12-10 08:59 PM",
+      "match_start_local": "2026-12-10 09:00 PM",
+      "send_at_utc": "2026-12-10T14:59:00+00:00",
+      "match_start_utc": "2026-12-10T15:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ France U17 vs Italy U17",
+        "body": "U17 World Championship · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3947",
+          "sport": "Football",
+          "league": "U17 World Championship",
+          "team1": "France U17",
+          "team2": "Italy U17",
+          "hot": false,
+          "display": "⚽ France U17 vs Italy U17 · U17 World Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
       "send_at_local": "2026-12-10 09:29 PM",
       "match_start_local": "2026-12-10 09:30 PM",
       "send_at_utc": "2026-12-10T15:29:00+00:00",
@@ -132,29 +155,6 @@
           "team2": "Bangladesh",
           "hot": false,
           "display": "🏏 South Africa vs Bangladesh · T20 International"
-        }
-      ]
-    },
-    {
-      "status": "scheduled",
-      "send_at_local": "2026-12-10 10:59 PM",
-      "match_start_local": "2026-12-10 11:00 PM",
-      "send_at_utc": "2026-12-10T16:59:00+00:00",
-      "match_start_utc": "2026-12-10T17:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ France U17 vs Italy U17",
-        "body": "U17 World Championship · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3947",
-          "sport": "Football",
-          "league": "U17 World Championship",
-          "team1": "France U17",
-          "team2": "Italy U17",
-          "hot": false,
-          "display": "⚽ France U17 vs Italy U17 · U17 World Championship"
         }
       ]
     },
