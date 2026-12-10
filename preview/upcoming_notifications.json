@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T16:59:30+00:00",
+  "generated_at": "2026-12-10T17:00:46+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "10 Dec 2026, 10:59:14 PM BST",
-    "source_events_loaded": 398,
+    "source_last_updated": "10 Dec 2026, 11:00:41 PM BST",
+    "source_events_loaded": 396,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 60,
-    "upcoming_matches": 161,
+    "upcoming_notifications": 61,
+    "upcoming_matches": 162,
     "next_notification_at_local": "2026-12-10 11:29 PM"
   },
   "upcoming_notifications": [
@@ -2306,6 +2306,29 @@
           "team2": "Aston Villa",
           "hot": false,
           "display": "⚽ Coventry vs Aston Villa · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-13 10:59 PM",
+      "match_start_local": "2026-12-13 11:00 PM",
+      "send_at_utc": "2026-12-13T16:59:00+00:00",
+      "match_start_utc": "2026-12-13T17:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Parma vs Fiorentina",
+        "body": "Serie A · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3842",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Parma",
+          "team2": "Fiorentina",
+          "hot": false,
+          "display": "⚽ Parma vs Fiorentina · Serie A"
         }
       ]
     }
