@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T17:29:00+00:00",
+  "generated_at": "2026-12-10T17:30:35+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "10 Dec 2026, 11:27:15 PM BST",
+    "source_last_updated": "10 Dec 2026, 11:29:16 PM BST",
     "source_events_loaded": 396,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 61,
-    "upcoming_matches": 162,
+    "upcoming_notifications": 62,
+    "upcoming_matches": 165,
     "next_notification_at_local": "2026-12-10 11:44 PM"
   },
   "upcoming_notifications": [
@@ -2329,6 +2329,47 @@
           "team2": "Fiorentina",
           "hot": false,
           "display": "⚽ Parma vs Fiorentina · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-13 11:29 PM",
+      "match_start_local": "2026-12-13 11:30 PM",
+      "send_at_utc": "2026-12-13T17:29:00+00:00",
+      "match_start_utc": "2026-12-13T17:30:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Real Sociedad vs Getafe · LaLiga\n⚽ Cordoba vs Castellon · LaLiga 2\n⚽ Mallorca vs Burgos · LaLiga 2"
+      },
+      "matches": [
+        {
+          "id": "3855",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Real Sociedad",
+          "team2": "Getafe",
+          "hot": false,
+          "display": "⚽ Real Sociedad vs Getafe · LaLiga"
+        },
+        {
+          "id": "3859",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Cordoba",
+          "team2": "Castellon",
+          "hot": false,
+          "display": "⚽ Cordoba vs Castellon · LaLiga 2"
+        },
+        {
+          "id": "3860",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Mallorca",
+          "team2": "Burgos",
+          "hot": false,
+          "display": "⚽ Mallorca vs Burgos · LaLiga 2"
         }
       ]
     }
