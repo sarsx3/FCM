@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T12:58:31+00:00",
+  "generated_at": "2026-12-10T13:00:42+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "10 Dec 2026, 06:58:25 PM BST",
+    "source_last_updated": "10 Dec 2026, 07:00:35 PM BST",
     "source_events_loaded": 402,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 55,
-    "upcoming_matches": 143,
+    "upcoming_notifications": 56,
+    "upcoming_matches": 147,
     "next_notification_at_local": "2026-12-10 07:59 PM"
   },
   "upcoming_notifications": [
@@ -2074,6 +2074,56 @@
           "team2": "Bangladesh",
           "hot": false,
           "display": "🏏 South Africa vs Bangladesh · T20 International"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-13 06:59 PM",
+      "match_start_local": "2026-12-13 07:00 PM",
+      "send_at_utc": "2026-12-13T12:59:00+00:00",
+      "match_start_utc": "2026-12-13T13:00:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Atl. Madrid vs Valencia · LaLiga\n⚽ Eibar vs Sporting Gijon · LaLiga 2\n⚽ Goztepe vs Konyaspor · Super Lig\n⚽ Rizespor vs Başakşehir · Super Lig"
+      },
+      "matches": [
+        {
+          "id": "3853",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Atl. Madrid",
+          "team2": "Valencia",
+          "hot": false,
+          "display": "⚽ Atl. Madrid vs Valencia · LaLiga"
+        },
+        {
+          "id": "3857",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Eibar",
+          "team2": "Sporting Gijon",
+          "hot": false,
+          "display": "⚽ Eibar vs Sporting Gijon · LaLiga 2"
+        },
+        {
+          "id": "3862",
+          "sport": "Football",
+          "league": "Super Lig",
+          "team1": "Goztepe",
+          "team2": "Konyaspor",
+          "hot": false,
+          "display": "⚽ Goztepe vs Konyaspor · Super Lig"
+        },
+        {
+          "id": "3863",
+          "sport": "Football",
+          "league": "Super Lig",
+          "team1": "Rizespor",
+          "team2": "Başakşehir",
+          "hot": false,
+          "display": "⚽ Rizespor vs Başakşehir · Super Lig"
         }
       ]
     }
