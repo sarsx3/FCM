@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T12:29:28+00:00",
+  "generated_at": "2026-12-10T12:30:36+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "10 Dec 2026, 06:29:14 PM BST",
+    "source_last_updated": "10 Dec 2026, 06:25:18 PM BST",
     "source_events_loaded": 343,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 55,
-    "upcoming_matches": 141,
+    "upcoming_notifications": 56,
+    "upcoming_matches": 145,
     "next_notification_at_local": "2026-12-10 07:59 PM"
   },
   "upcoming_notifications": [
@@ -2056,6 +2056,56 @@
           "team2": "AS Roma",
           "hot": false,
           "display": "⚽ Lazio vs AS Roma · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-13 06:29 PM",
+      "match_start_local": "2026-12-13 06:30 PM",
+      "send_at_utc": "2026-12-13T12:29:00+00:00",
+      "match_start_utc": "2026-12-13T12:30:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Bochum vs FC Heidenheim · Bundesliga 2\n⚽ Furth vs Wolfsburg · Bundesliga 2\n⚽ Osnabrück vs St. Pauli · Bundesliga 2\n🏏 South Africa vs Bangladesh · T20 International"
+      },
+      "matches": [
+        {
+          "id": "3836",
+          "sport": "Football",
+          "league": "Bundesliga 2",
+          "team1": "Bochum",
+          "team2": "FC Heidenheim",
+          "hot": false,
+          "display": "⚽ Bochum vs FC Heidenheim · Bundesliga 2"
+        },
+        {
+          "id": "3835",
+          "sport": "Football",
+          "league": "Bundesliga 2",
+          "team1": "Furth",
+          "team2": "Wolfsburg",
+          "hot": false,
+          "display": "⚽ Furth vs Wolfsburg · Bundesliga 2"
+        },
+        {
+          "id": "3834",
+          "sport": "Football",
+          "league": "Bundesliga 2",
+          "team1": "Osnabrück",
+          "team2": "St. Pauli",
+          "hot": false,
+          "display": "⚽ Osnabrück vs St. Pauli · Bundesliga 2"
+        },
+        {
+          "id": "3871",
+          "sport": "Cricket",
+          "league": "T20 International",
+          "team1": "South Africa",
+          "team2": "Bangladesh",
+          "hot": false,
+          "display": "🏏 South Africa vs Bangladesh · T20 International"
         }
       ]
     }
