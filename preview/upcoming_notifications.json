@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:59:20+00:00",
+  "generated_at": "2026-12-10T18:00:39+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 60,
-    "upcoming_matches": 146,
+    "upcoming_notifications": 61,
+    "upcoming_matches": 147,
     "next_notification_at_local": "2026-12-11 01:59 AM"
   },
   "upcoming_notifications": [
@@ -2171,6 +2171,29 @@
           "team2": "Burgos",
           "hot": false,
           "display": "⚽ Mallorca vs Burgos · LaLiga 2"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-13 11:59 PM",
+      "match_start_local": "2026-12-14 12:00 AM",
+      "send_at_utc": "2026-12-13T17:59:00+00:00",
+      "match_start_utc": "2026-12-13T18:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Guimarães vs Alverca",
+        "body": "Liga Portugal · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3880",
+          "sport": "Football",
+          "league": "Liga Portugal",
+          "team1": "Guimarães",
+          "team2": "Alverca",
+          "hot": false,
+          "display": "⚽ Guimarães vs Alverca · Liga Portugal"
         }
       ]
     }
