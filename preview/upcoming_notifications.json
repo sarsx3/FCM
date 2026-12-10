@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T20:04:23+00:00",
+  "generated_at": "2026-12-10T20:05:30+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "11 Dec 2026, 02:01:14 AM BST",
+    "source_last_updated": "11 Dec 2026, 02:05:21 AM BST",
     "source_events_loaded": 393,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,187 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 65,
-    "upcoming_matches": 154,
+    "upcoming_notifications": 64,
+    "upcoming_matches": 136,
     "next_notification_at_local": "2026-12-11 08:19 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-11 01:59 AM",
-      "match_start_local": "2026-12-11 02:00 AM",
-      "send_at_utc": "2026-12-10T19:59:00+00:00",
-      "match_start_utc": "2026-12-10T20:00:00+00:00",
-      "match_count": 18,
-      "notification": {
-        "title": "⏰ 18 matches starting soon",
-        "body": "⚽ Leicester City vs Sheffield Wed · League One\n⚽ Aarhus vs Twente · UEFA Conference League\n⚽ Brighton vs Monaco · UEFA Conference League\n⚽ FC Thun vs Gent · UEFA Conference League\n⚽ Hajduk Split vs FC Nordsjælland · UEFA Conference League\n⚽ Hearts vs FK Borac Banja Luka · UEFA Conference League\n+ 12 more matches in the app"
-      },
-      "matches": [
-        {
-          "id": "3732",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Leicester City",
-          "team2": "Sheffield Wed",
-          "hot": false,
-          "display": "⚽ Leicester City vs Sheffield Wed · League One"
-        },
-        {
-          "id": "3740",
-          "sport": "Football",
-          "league": "UEFA Conference League",
-          "team1": "Aarhus",
-          "team2": "Twente",
-          "hot": false,
-          "display": "⚽ Aarhus vs Twente · UEFA Conference League"
-        },
-        {
-          "id": "3739",
-          "sport": "Football",
-          "league": "UEFA Conference League",
-          "team1": "Brighton",
-          "team2": "Monaco",
-          "hot": false,
-          "display": "⚽ Brighton vs Monaco · UEFA Conference League"
-        },
-        {
-          "id": "3738",
-          "sport": "Football",
-          "league": "UEFA Conference League",
-          "team1": "FC Thun",
-          "team2": "Gent",
-          "hot": false,
-          "display": "⚽ FC Thun vs Gent · UEFA Conference League"
-        },
-        {
-          "id": "3736",
-          "sport": "Football",
-          "league": "UEFA Conference League",
-          "team1": "Hajduk Split",
-          "team2": "FC Nordsjælland",
-          "hot": false,
-          "display": "⚽ Hajduk Split vs FC Nordsjælland · UEFA Conference League"
-        },
-        {
-          "id": "3737",
-          "sport": "Football",
-          "league": "UEFA Conference League",
-          "team1": "Hearts",
-          "team2": "FK Borac Banja Luka",
-          "hot": false,
-          "display": "⚽ Hearts vs FK Borac Banja Luka · UEFA Conference League"
-        },
-        {
-          "id": "3734",
-          "sport": "Football",
-          "league": "UEFA Conference League",
-          "team1": "KF Egnatia",
-          "team2": "FK Kauno Žalgiris",
-          "hot": false,
-          "display": "⚽ KF Egnatia vs FK Kauno Žalgiris · UEFA Conference League"
-        },
-        {
-          "id": "3733",
-          "sport": "Football",
-          "league": "UEFA Conference League",
-          "team1": "Mjällby AIF",
-          "team2": "Pafos FC",
-          "hot": false,
-          "display": "⚽ Mjällby AIF vs Pafos FC · UEFA Conference League"
-        },
-        {
-          "id": "3735",
-          "sport": "Football",
-          "league": "UEFA Conference League",
-          "team1": "STVV",
-          "team2": "Ajax",
-          "hot": false,
-          "display": "⚽ STVV vs Ajax · UEFA Conference League"
-        },
-        {
-          "id": "3731",
-          "sport": "Football",
-          "league": "UEFA Europa League",
-          "team1": "AC Milan",
-          "team2": "Sunderland",
-          "hot": false,
-          "display": "⚽ AC Milan vs Sunderland · UEFA Europa League"
-        },
-        {
-          "id": "3729",
-          "sport": "Football",
-          "league": "UEFA Europa League",
-          "team1": "Benfica",
-          "team2": "OFI Crete",
-          "hot": false,
-          "display": "⚽ Benfica vs OFI Crete · UEFA Europa League"
-        },
-        {
-          "id": "3726",
-          "sport": "Football",
-          "league": "UEFA Europa League",
-          "team1": "Bournemouth",
-          "team2": "Viktoria Plzen",
-          "hot": false,
-          "display": "⚽ Bournemouth vs Viktoria Plzen · UEFA Europa League"
-        },
-        {
-          "id": "3725",
-          "sport": "Football",
-          "league": "UEFA Europa League",
-          "team1": "Lech Poznan",
-          "team2": "Ferencvaros",
-          "hot": false,
-          "display": "⚽ Lech Poznan vs Ferencvaros · UEFA Europa League"
-        },
-        {
-          "id": "3730",
-          "sport": "Football",
-          "league": "UEFA Europa League",
-          "team1": "Leverkusen",
-          "team2": "Besiktas",
-          "hot": false,
-          "display": "⚽ Leverkusen vs Besiktas · UEFA Europa League"
-        },
-        {
-          "id": "3724",
-          "sport": "Football",
-          "league": "UEFA Europa League",
-          "team1": "Levski Sofia",
-          "team2": "Lillestrom",
-          "hot": false,
-          "display": "⚽ Levski Sofia vs Lillestrom · UEFA Europa League"
-        },
-        {
-          "id": "3723",
-          "sport": "Football",
-          "league": "UEFA Europa League",
-          "team1": "Lyon",
-          "team2": "Union Saint-Gilloise",
-          "hot": false,
-          "display": "⚽ Lyon vs Union Saint-Gilloise · UEFA Europa League"
-        },
-        {
-          "id": "3728",
-          "sport": "Football",
-          "league": "UEFA Europa League",
-          "team1": "Real Sociedad",
-          "team2": "Torreense",
-          "hot": false,
-          "display": "⚽ Real Sociedad vs Torreense · UEFA Europa League"
-        },
-        {
-          "id": "3727",
-          "sport": "Football",
-          "league": "UEFA Europa League",
-          "team1": "Salzburg",
-          "team2": "Sparta Praha",
-          "hot": false,
-          "display": "⚽ Salzburg vs Sparta Praha · UEFA Europa League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-11 08:19 AM",
