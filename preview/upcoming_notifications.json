@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:29:19+00:00",
+  "generated_at": "2026-12-10T16:30:38+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 59,
-    "upcoming_matches": 159,
+    "upcoming_notifications": 60,
+    "upcoming_matches": 161,
     "next_notification_at_local": "2026-12-10 11:29 PM"
   },
   "upcoming_notifications": [
@@ -2274,6 +2274,38 @@
           "team2": "Monaco",
           "hot": false,
           "display": "⚽ Rennes vs Monaco · Ligue 1"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-13 10:29 PM",
+      "match_start_local": "2026-12-13 10:30 PM",
+      "send_at_utc": "2026-12-13T16:29:00+00:00",
+      "match_start_utc": "2026-12-13T16:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Hoffenheim vs Bayern · Bundesliga\n⚽ Coventry vs Aston Villa · Premier League"
+      },
+      "matches": [
+        {
+          "id": "3832",
+          "sport": "Football",
+          "league": "Bundesliga",
+          "team1": "Hoffenheim",
+          "team2": "Bayern",
+          "hot": false,
+          "display": "⚽ Hoffenheim vs Bayern · Bundesliga"
+        },
+        {
+          "id": "3823",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Coventry",
+          "team2": "Aston Villa",
+          "hot": false,
+          "display": "⚽ Coventry vs Aston Villa · Premier League"
         }
       ]
     }
