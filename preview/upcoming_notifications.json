@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:14:21+00:00",
+  "generated_at": "2026-12-11T20:15:28+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 64,
-    "upcoming_matches": 134,
+    "upcoming_notifications": 65,
+    "upcoming_matches": 135,
     "next_notification_at_local": "2026-12-12 05:59 AM"
   },
   "upcoming_notifications": [
@@ -2119,6 +2119,29 @@
           "team2": "Tottenham",
           "hot": false,
           "display": "⚽ Hull City vs Tottenham · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-15 02:14 AM",
+      "match_start_local": "2026-12-15 02:15 AM",
+      "send_at_utc": "2026-12-14T20:14:00+00:00",
+      "match_start_utc": "2026-12-14T20:15:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Benfica vs Braga",
+        "body": "Liga Portugal · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3890",
+          "sport": "Football",
+          "league": "Liga Portugal",
+          "team1": "Benfica",
+          "team2": "Braga",
+          "hot": false,
+          "display": "⚽ Benfica vs Braga · Liga Portugal"
         }
       ]
     }
