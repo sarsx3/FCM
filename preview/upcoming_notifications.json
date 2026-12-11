@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:29:20+00:00",
+  "generated_at": "2026-12-11T14:30:35+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 64,
-    "upcoming_matches": 138,
+    "upcoming_notifications": 65,
+    "upcoming_matches": 139,
     "next_notification_at_local": "2026-12-11 08:49 PM"
   },
   "upcoming_notifications": [
@@ -2155,6 +2155,29 @@
           "team2": "Punjab FC",
           "hot": false,
           "display": "⚽ Kerala Blasters vs Punjab FC · Indian Super League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-14 08:29 PM",
+      "match_start_local": "2026-12-14 08:30 PM",
+      "send_at_utc": "2026-12-14T14:29:00+00:00",
+      "match_start_utc": "2026-12-14T14:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Abu Dhabi Knight Riders vs Dubai Capitals",
+        "body": "ILT20 2026 · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3887",
+          "sport": "Cricket",
+          "league": "ILT20 2026",
+          "team1": "Abu Dhabi Knight Riders",
+          "team2": "Dubai Capitals",
+          "hot": false,
+          "display": "🏏 Abu Dhabi Knight Riders vs Dubai Capitals · ILT20 2026"
         }
       ]
     }
