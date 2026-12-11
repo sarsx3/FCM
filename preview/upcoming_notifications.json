@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T19:29:00+00:00",
+  "generated_at": "2026-12-11T19:30:03+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "12 Dec 2026, 01:27:13 AM BST",
+    "source_last_updated": "12 Dec 2026, 01:25:19 AM BST",
     "source_events_loaded": 350,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 64,
-    "upcoming_matches": 136,
+    "upcoming_notifications": 65,
+    "upcoming_matches": 137,
     "next_notification_at_local": "2026-12-12 01:44 AM"
   },
   "upcoming_notifications": [
@@ -2137,6 +2137,29 @@
           "team2": "Genoa",
           "hot": false,
           "display": "⚽ Atalanta vs Genoa · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-15 01:29 AM",
+      "match_start_local": "2026-12-15 01:30 AM",
+      "send_at_utc": "2026-12-14T19:29:00+00:00",
+      "match_start_utc": "2026-12-14T19:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ CD Eldense vs Andorra",
+        "body": "LaLiga 2 · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3894",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "CD Eldense",
+          "team2": "Andorra",
+          "hot": false,
+          "display": "⚽ CD Eldense vs Andorra · LaLiga 2"
         }
       ]
     }
