@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T20:28:21+00:00",
+  "generated_at": "2026-12-11T20:29:19+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "12 Dec 2026, 02:23:12 AM BST",
-    "source_events_loaded": 347,
+    "source_last_updated": "12 Dec 2026, 02:29:13 AM BST",
+    "source_events_loaded": 346,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -16,7 +16,7 @@
   },
   "summary": {
     "upcoming_notifications": 64,
-    "upcoming_matches": 134,
+    "upcoming_matches": 133,
     "next_notification_at_local": "2026-12-12 05:59 AM"
   },
   "upcoming_notifications": [
@@ -49,23 +49,14 @@
       "match_start_local": "2026-12-12 08:20 AM",
       "send_at_utc": "2026-12-12T02:19:00+00:00",
       "match_start_utc": "2026-12-12T02:20:00+00:00",
-      "match_count": 2,
+      "match_count": 1,
       "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "🏏 Australia vs New Zealand · Trans-Tasman Trophy\n🏏 Australia vs New Zealand · Trans-Tasman Trophy"
+        "title": "🏏 Australia vs New Zealand",
+        "body": "Trans-Tasman Trophy · Starting soon"
       },
       "matches": [
         {
           "id": "3671",
-          "sport": "Cricket",
-          "league": "Trans-Tasman Trophy",
-          "team1": "Australia",
-          "team2": "New Zealand",
-          "hot": false,
-          "display": "🏏 Australia vs New Zealand · Trans-Tasman Trophy"
-        },
-        {
-          "id": "3810",
           "sport": "Cricket",
           "league": "Trans-Tasman Trophy",
           "team1": "Australia",
