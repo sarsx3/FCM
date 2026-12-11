@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T17:00:44+00:00",
+  "generated_at": "2026-12-11T17:02:21+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "11 Dec 2026, 10:59:14 PM BST",
-    "source_events_loaded": 353,
+    "source_last_updated": "11 Dec 2026, 11:02:19 PM BST",
+    "source_events_loaded": 352,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 64,
-    "upcoming_matches": 138,
+    "upcoming_notifications": 65,
+    "upcoming_matches": 139,
     "next_notification_at_local": "2026-12-11 11:29 PM"
   },
   "upcoming_notifications": [
@@ -278,6 +278,29 @@
           "team2": "Nepal Women U19",
           "hot": false,
           "display": "🏏 United Arab Emirates Women U19 vs Nepal Women U19 · DP World Women's U19 Asia Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-12 01:59 PM",
+      "match_start_local": "2026-12-12 02:00 PM",
+      "send_at_utc": "2026-12-12T07:59:00+00:00",
+      "match_start_utc": "2026-12-12T08:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 South Africa Women vs India Women",
+        "body": "Test International, Women · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "1",
+          "sport": "Cricket",
+          "league": "Test International, Women",
+          "team1": "South Africa Women",
+          "team2": "India Women",
+          "hot": false,
+          "display": "🏏 South Africa Women vs India Women · Test International, Women"
         }
       ]
     },
