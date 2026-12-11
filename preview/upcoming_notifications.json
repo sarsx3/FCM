@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:29:19+00:00",
+  "generated_at": "2026-12-11T17:30:35+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 64,
-    "upcoming_matches": 138,
+    "upcoming_notifications": 65,
+    "upcoming_matches": 139,
     "next_notification_at_local": "2026-12-12 01:29 AM"
   },
   "upcoming_notifications": [
@@ -2155,6 +2155,29 @@
           "team2": "Besiktas",
           "hot": false,
           "display": "⚽ Gaziantep FK vs Besiktas · Super Lig"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-14 11:29 PM",
+      "match_start_local": "2026-12-14 11:30 PM",
+      "send_at_utc": "2026-12-14T17:29:00+00:00",
+      "match_start_utc": "2026-12-14T17:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Atalanta vs Genoa",
+        "body": "Serie A · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3878",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Atalanta",
+          "team2": "Genoa",
+          "hot": false,
+          "display": "⚽ Atalanta vs Genoa · Serie A"
         }
       ]
     }
