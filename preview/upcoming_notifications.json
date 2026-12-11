@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T17:34:19+00:00",
+  "generated_at": "2026-12-11T17:35:25+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "11 Dec 2026, 11:34:14 PM BST",
+    "source_last_updated": "11 Dec 2026, 11:32:16 PM BST",
     "source_events_loaded": 352,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 65,
-    "upcoming_matches": 139,
+    "upcoming_notifications": 64,
+    "upcoming_matches": 136,
     "next_notification_at_local": "2026-12-12 01:29 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-11 11:29 PM",
-      "match_start_local": "2026-12-11 11:30 PM",
-      "send_at_utc": "2026-12-11T17:29:00+00:00",
-      "match_start_utc": "2026-12-11T17:30:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Arminia vs FC Kaiserslautern · Bundesliga 2\n⚽ Magdeburg vs Nurnberg · Bundesliga 2\n⚽ Al Ittihad vs Al Ahli · Saudi League"
-      },
-      "matches": [
-        {
-          "id": "3742",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Arminia",
-          "team2": "FC Kaiserslautern",
-          "hot": false,
-          "display": "⚽ Arminia vs FC Kaiserslautern · Bundesliga 2"
-        },
-        {
-          "id": "3741",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Magdeburg",
-          "team2": "Nurnberg",
-          "hot": false,
-          "display": "⚽ Magdeburg vs Nurnberg · Bundesliga 2"
-        },
-        {
-          "id": "3745",
-          "sport": "Football",
-          "league": "Saudi League",
-          "team1": "Al Ittihad",
-          "team2": "Al Ahli",
-          "hot": false,
-          "display": "⚽ Al Ittihad vs Al Ahli · Saudi League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-12 01:29 AM",
