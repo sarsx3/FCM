@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T16:51:26+00:00",
+  "generated_at": "2026-12-12T16:52:21+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "12 Dec 2026, 10:48:25 PM BST",
+    "source_last_updated": "12 Dec 2026, 10:52:14 PM BST",
     "source_events_loaded": 314,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -16,7 +16,7 @@
   },
   "summary": {
     "upcoming_notifications": 50,
-    "upcoming_matches": 86,
+    "upcoming_matches": 85,
     "next_notification_at_local": "2026-12-12 10:59 PM"
   },
   "upcoming_notifications": [
@@ -49,10 +49,10 @@
       "match_start_local": "2026-12-12 11:30 PM",
       "send_at_utc": "2026-12-12T17:29:00+00:00",
       "match_start_utc": "2026-12-12T17:30:00+00:00",
-      "match_count": 5,
+      "match_count": 4,
       "notification": {
-        "title": "⏰ 5 matches starting soon",
-        "body": "⚽ Gladbach vs Eintracht · Bundesliga\n⚽ Malaga vs Barcelona · LaLiga\n⚽ Real Oviedo vs Real Sociedad B · LaLiga 2\n⚽ Man City vs Chelsea · Premier League\n⚽ Al-Nassr vs Al Shabab · Saudi League"
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Gladbach vs Eintracht · Bundesliga\n⚽ Malaga vs Barcelona · LaLiga\n⚽ Real Oviedo vs Real Sociedad B · LaLiga 2\n⚽ Man City vs Chelsea · Premier League"
       },
       "matches": [
         {
@@ -90,15 +90,6 @@
           "team2": "Chelsea",
           "hot": false,
           "display": "⚽ Man City vs Chelsea · Premier League"
-        },
-        {
-          "id": "3798",
-          "sport": "Football",
-          "league": "Saudi League",
-          "team1": "Al-Nassr",
-          "team2": "Al Shabab",
-          "hot": false,
-          "display": "⚽ Al-Nassr vs Al Shabab · Saudi League"
         }
       ]
     },
