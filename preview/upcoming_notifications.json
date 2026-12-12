@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:49:14+00:00",
+  "generated_at": "2026-12-12T14:50:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 54,
-    "upcoming_matches": 111,
+    "upcoming_notifications": 55,
+    "upcoming_matches": 112,
     "next_notification_at_local": "2026-12-12 08:59 PM"
   },
   "upcoming_notifications": [
@@ -1772,6 +1772,29 @@
           "team2": "Indonesia Women U19",
           "hot": false,
           "display": "🏏 Pakistan Women U19 vs Indonesia Women U19 · DP World Women's U19 Asia Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-15 08:49 PM",
+      "match_start_local": "2026-12-15 08:50 PM",
+      "send_at_utc": "2026-12-15T14:49:00+00:00",
+      "match_start_utc": "2026-12-15T14:50:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Al Hazm vs Qadisiya",
+        "body": "Saudi League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "3891",
+          "sport": "Football",
+          "league": "Saudi League",
+          "team1": "Al Hazm",
+          "team2": "Qadisiya",
+          "hot": false,
+          "display": "⚽ Al Hazm vs Qadisiya · Saudi League"
         }
       ]
     }
