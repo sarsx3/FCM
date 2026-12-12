@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T19:44:00+00:00",
+  "generated_at": "2026-12-12T19:45:25+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "13 Dec 2026, 01:43:12 AM BST",
-    "source_events_loaded": 282,
+    "source_last_updated": "13 Dec 2026, 01:40:20 AM BST",
+    "source_events_loaded": 287,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 47,
-    "upcoming_matches": 80,
+    "upcoming_notifications": 48,
+    "upcoming_matches": 83,
     "next_notification_at_local": "2026-12-13 01:59 AM"
   },
   "upcoming_notifications": [
@@ -1395,6 +1395,47 @@
           "team2": "Betis",
           "hot": false,
           "display": "⚽ Zamora vs Betis · Copa del Rey"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-16 01:44 AM",
+      "match_start_local": "2026-12-16 01:45 AM",
+      "send_at_utc": "2026-12-15T19:44:00+00:00",
+      "match_start_utc": "2026-12-15T19:45:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Barnsley vs MK Dons · League One\n⚽ Doncaster vs Oxford Utd · League One\n⚽ Peterborough vs Notts County · League One"
+      },
+      "matches": [
+        {
+          "id": "3900",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Barnsley",
+          "team2": "MK Dons",
+          "hot": false,
+          "display": "⚽ Barnsley vs MK Dons · League One"
+        },
+        {
+          "id": "3901",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Doncaster",
+          "team2": "Oxford Utd",
+          "hot": false,
+          "display": "⚽ Doncaster vs Oxford Utd · League One"
+        },
+        {
+          "id": "3899",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Peterborough",
+          "team2": "Notts County",
+          "hot": false,
+          "display": "⚽ Peterborough vs Notts County · League One"
         }
       ]
     }
