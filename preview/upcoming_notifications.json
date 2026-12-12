@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:02:27+00:00",
+  "generated_at": "2026-12-12T14:05:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 57,
-    "upcoming_matches": 119,
+    "upcoming_notifications": 56,
+    "upcoming_matches": 117,
     "next_notification_at_local": "2026-12-12 08:24 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-12 07:59 PM",
-      "match_start_local": "2026-12-12 08:00 PM",
-      "send_at_utc": "2026-12-12T13:59:00+00:00",
-      "match_start_utc": "2026-12-12T14:00:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Inter Kashi vs Northeast United · Indian Super League\n⚽ Cagliari vs Venezia · Serie A"
-      },
-      "matches": [
-        {
-          "id": "3788",
-          "sport": "Football",
-          "league": "Indian Super League",
-          "team1": "Inter Kashi",
-          "team2": "Northeast United",
-          "hot": false,
-          "display": "⚽ Inter Kashi vs Northeast United · Indian Super League"
-        },
-        {
-          "id": "3790",
-          "sport": "Football",
-          "league": "Serie A",
-          "team1": "Cagliari",
-          "team2": "Venezia",
-          "hot": false,
-          "display": "⚽ Cagliari vs Venezia · Serie A"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-12 08:24 PM",
