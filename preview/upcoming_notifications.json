@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:34:20+00:00",
+  "generated_at": "2026-12-12T17:35:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 50,
-    "upcoming_matches": 85,
+    "upcoming_notifications": 49,
+    "upcoming_matches": 81,
     "next_notification_at_local": "2026-12-12 11:44 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-12 11:29 PM",
-      "match_start_local": "2026-12-12 11:30 PM",
-      "send_at_utc": "2026-12-12T17:29:00+00:00",
-      "match_start_utc": "2026-12-12T17:30:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Gladbach vs Eintracht · Bundesliga\n⚽ Malaga vs Barcelona · LaLiga\n⚽ Real Oviedo vs Real Sociedad B · LaLiga 2\n⚽ Man City vs Chelsea · Premier League"
-      },
-      "matches": [
-        {
-          "id": "3784",
-          "sport": "Football",
-          "league": "Bundesliga",
-          "team1": "Gladbach",
-          "team2": "Eintracht",
-          "hot": false,
-          "display": "⚽ Gladbach vs Eintracht · Bundesliga"
-        },
-        {
-          "id": "3802",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Malaga",
-          "team2": "Barcelona",
-          "hot": false,
-          "display": "⚽ Malaga vs Barcelona · LaLiga"
-        },
-        {
-          "id": "3806",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Real Oviedo",
-          "team2": "Real Sociedad B",
-          "hot": false,
-          "display": "⚽ Real Oviedo vs Real Sociedad B · LaLiga 2"
-        },
-        {
-          "id": "3754",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Man City",
-          "team2": "Chelsea",
-          "hot": false,
-          "display": "⚽ Man City vs Chelsea · Premier League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-12 11:44 PM",
