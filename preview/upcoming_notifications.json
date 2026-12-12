@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T17:38:28+00:00",
+  "generated_at": "2026-12-12T17:39:19+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "12 Dec 2026, 11:38:13 PM BST",
-    "source_events_loaded": 291,
+    "source_last_updated": "12 Dec 2026, 11:34:12 PM BST",
+    "source_events_loaded": 293,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
