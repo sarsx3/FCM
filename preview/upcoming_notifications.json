@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T08:04:18+00:00",
+  "generated_at": "2026-12-12T08:05:36+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "12 Dec 2026, 02:03:16 PM BST",
+    "source_last_updated": "12 Dec 2026, 02:00:36 PM BST",
     "source_events_loaded": 338,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 63,
-    "upcoming_matches": 132,
+    "upcoming_notifications": 62,
+    "upcoming_matches": 131,
     "next_notification_at_local": "2026-12-12 02:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-12 01:59 PM",
-      "match_start_local": "2026-12-12 02:00 PM",
-      "send_at_utc": "2026-12-12T07:59:00+00:00",
-      "match_start_utc": "2026-12-12T08:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 South Africa Women vs India Women",
-        "body": "Test International, Women · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "1",
-          "sport": "Cricket",
-          "league": "Test International, Women",
-          "team1": "South Africa Women",
-          "team2": "India Women",
-          "hot": false,
-          "display": "🏏 South Africa Women vs India Women · Test International, Women"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-12 02:59 PM",
