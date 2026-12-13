@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:04:19+00:00",
+  "generated_at": "2026-12-13T13:05:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 42,
-    "upcoming_matches": 71,
+    "upcoming_notifications": 41,
+    "upcoming_matches": 67,
     "next_notification_at_local": "2026-12-13 07:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-13 06:59 PM",
-      "match_start_local": "2026-12-13 07:00 PM",
-      "send_at_utc": "2026-12-13T12:59:00+00:00",
-      "match_start_utc": "2026-12-13T13:00:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Atl. Madrid vs Valencia · LaLiga\n⚽ Eibar vs Sporting Gijon · LaLiga 2\n⚽ Goztepe vs Konyaspor · Super Lig\n⚽ Rizespor vs Başakşehir · Super Lig"
-      },
-      "matches": [
-        {
-          "id": "3853",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Atl. Madrid",
-          "team2": "Valencia",
-          "hot": false,
-          "display": "⚽ Atl. Madrid vs Valencia · LaLiga"
-        },
-        {
-          "id": "3857",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Eibar",
-          "team2": "Sporting Gijon",
-          "hot": false,
-          "display": "⚽ Eibar vs Sporting Gijon · LaLiga 2"
-        },
-        {
-          "id": "3862",
-          "sport": "Football",
-          "league": "Super Lig",
-          "team1": "Goztepe",
-          "team2": "Konyaspor",
-          "hot": false,
-          "display": "⚽ Goztepe vs Konyaspor · Super Lig"
-        },
-        {
-          "id": "3863",
-          "sport": "Football",
-          "league": "Super Lig",
-          "team1": "Rizespor",
-          "team2": "Başakşehir",
-          "hot": false,
-          "display": "⚽ Rizespor vs Başakşehir · Super Lig"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-13 07:29 PM",
