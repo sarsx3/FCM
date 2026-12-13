@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T17:59:18+00:00",
+  "generated_at": "2026-12-13T18:00:41+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "13 Dec 2026, 11:54:13 PM BST",
+    "source_last_updated": "13 Dec 2026, 11:57:12 PM BST",
     "source_events_loaded": 238,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 34,
-    "upcoming_matches": 48,
+    "upcoming_notifications": 35,
+    "upcoming_matches": 51,
     "next_notification_at_local": "2026-12-14 12:29 AM"
   },
   "upcoming_notifications": [
@@ -925,6 +925,47 @@
           "team2": "Al-Nassr",
           "hot": false,
           "display": "⚽ Al Feiha vs Al-Nassr · Saudi League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-16 11:59 PM",
+      "match_start_local": "2026-12-17 12:00 AM",
+      "send_at_utc": "2026-12-16T17:59:00+00:00",
+      "match_start_utc": "2026-12-16T18:00:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Castellon vs Albacete · Copa del Rey\n⚽ Girona vs Alaves · Copa del Rey\n⚽ Reus FC Reddis vs Real Sociedad · Copa del Rey"
+      },
+      "matches": [
+        {
+          "id": "3937",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Castellon",
+          "team2": "Albacete",
+          "hot": false,
+          "display": "⚽ Castellon vs Albacete · Copa del Rey"
+        },
+        {
+          "id": "3936",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Girona",
+          "team2": "Alaves",
+          "hot": false,
+          "display": "⚽ Girona vs Alaves · Copa del Rey"
+        },
+        {
+          "id": "3935",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Reus FC Reddis",
+          "team2": "Real Sociedad",
+          "hot": false,
+          "display": "⚽ Reus FC Reddis vs Real Sociedad · Copa del Rey"
         }
       ]
     }
