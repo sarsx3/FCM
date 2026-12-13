@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:04:19+00:00",
+  "generated_at": "2026-12-13T20:05:24+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 33,
-    "upcoming_matches": 61,
+    "upcoming_notifications": 32,
+    "upcoming_matches": 59,
     "next_notification_at_local": "2026-12-14 02:29 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-14 01:59 AM",
-      "match_start_local": "2026-12-14 02:00 AM",
-      "send_at_utc": "2026-12-13T19:59:00+00:00",
-      "match_start_utc": "2026-12-13T20:00:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Real Madrid vs Osasuna · LaLiga\n⚽ Valladolid vs Tenerife · LaLiga 2"
-      },
-      "matches": [
-        {
-          "id": "3882",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Real Madrid",
-          "team2": "Osasuna",
-          "hot": false,
-          "display": "⚽ Real Madrid vs Osasuna · LaLiga"
-        },
-        {
-          "id": "3883",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Valladolid",
-          "team2": "Tenerife",
-          "hot": false,
-          "display": "⚽ Valladolid vs Tenerife · LaLiga 2"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-14 02:29 AM",
