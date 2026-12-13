@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T13:59:17+00:00",
+  "generated_at": "2026-12-13T14:00:40+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "13 Dec 2026, 07:55:18 PM BST",
+    "source_last_updated": "13 Dec 2026, 08:00:34 PM BST",
     "source_events_loaded": 267,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 40,
-    "upcoming_matches": 65,
+    "upcoming_notifications": 41,
+    "upcoming_matches": 67,
     "next_notification_at_local": "2026-12-13 08:29 PM"
   },
   "upcoming_notifications": [
@@ -1162,6 +1162,38 @@
           "team2": "Inter Kashi",
           "hot": false,
           "display": "⚽ Chennaiyin vs Inter Kashi · Indian Super League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-16 07:59 PM",
+      "match_start_local": "2026-12-16 08:00 PM",
+      "send_at_utc": "2026-12-16T13:59:00+00:00",
+      "match_start_utc": "2026-12-16T14:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Andorra vs Tenerife · Copa del Rey\n⚽ Odisha vs SC Delhi · Indian Super League"
+      },
+      "matches": [
+        {
+          "id": "3913",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Andorra",
+          "team2": "Tenerife",
+          "hot": false,
+          "display": "⚽ Andorra vs Tenerife · Copa del Rey"
+        },
+        {
+          "id": "3903",
+          "sport": "Football",
+          "league": "Indian Super League",
+          "team1": "Odisha",
+          "team2": "SC Delhi",
+          "hot": false,
+          "display": "⚽ Odisha vs SC Delhi · Indian Super League"
         }
       ]
     }
