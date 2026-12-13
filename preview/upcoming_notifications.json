@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:04:20+00:00",
+  "generated_at": "2026-12-13T09:05:21+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 47,
-    "upcoming_matches": 79,
+    "upcoming_notifications": 46,
+    "upcoming_matches": 78,
     "next_notification_at_local": "2026-12-13 03:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-13 02:59 PM",
-      "match_start_local": "2026-12-13 03:00 PM",
-      "send_at_utc": "2026-12-13T08:59:00+00:00",
-      "match_start_utc": "2026-12-13T09:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 India Women U19 vs Pakistan Women U19",
-        "body": "DP World Women's U19 Asia Cup · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3867",
-          "sport": "Cricket",
-          "league": "DP World Women's U19 Asia Cup",
-          "team1": "India Women U19",
-          "team2": "Pakistan Women U19",
-          "hot": false,
-          "display": "🏏 India Women U19 vs Pakistan Women U19 · DP World Women's U19 Asia Cup"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-13 03:59 PM",
