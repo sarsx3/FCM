@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:04:18+00:00",
+  "generated_at": "2026-12-13T14:05:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,88 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 41,
-    "upcoming_matches": 67,
+    "upcoming_notifications": 40,
+    "upcoming_matches": 60,
     "next_notification_at_local": "2026-12-13 08:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-13 07:59 PM",
-      "match_start_local": "2026-12-13 08:00 PM",
-      "send_at_utc": "2026-12-13T13:59:00+00:00",
-      "match_start_utc": "2026-12-13T14:00:00+00:00",
-      "match_count": 7,
-      "notification": {
-        "title": "⏰ 7 matches starting soon",
-        "body": "⚽ Lincoln vs Norwich · Championship\n⚽ Churchill Brothers vs Goa · Indian Super League\n⚽ Lorient vs Lille · Ligue 1\n⚽ Arsenal vs Bournemouth · Premier League\n⚽ Brighton vs Everton · Premier League\n⚽ Sunderland vs Nottingham Forest · Premier League\n+ 1 more match in the app"
-      },
-      "matches": [
-        {
-          "id": "3824",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Lincoln",
-          "team2": "Norwich",
-          "hot": false,
-          "display": "⚽ Lincoln vs Norwich · Championship"
-        },
-        {
-          "id": "3838",
-          "sport": "Football",
-          "league": "Indian Super League",
-          "team1": "Churchill Brothers",
-          "team2": "Goa",
-          "hot": false,
-          "display": "⚽ Churchill Brothers vs Goa · Indian Super League"
-        },
-        {
-          "id": "3829",
-          "sport": "Football",
-          "league": "Ligue 1",
-          "team1": "Lorient",
-          "team2": "Lille",
-          "hot": false,
-          "display": "⚽ Lorient vs Lille · Ligue 1"
-        },
-        {
-          "id": "3822",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Arsenal",
-          "team2": "Bournemouth",
-          "hot": false,
-          "display": "⚽ Arsenal vs Bournemouth · Premier League"
-        },
-        {
-          "id": "3821",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Brighton",
-          "team2": "Everton",
-          "hot": false,
-          "display": "⚽ Brighton vs Everton · Premier League"
-        },
-        {
-          "id": "3820",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Sunderland",
-          "team2": "Nottingham Forest",
-          "hot": false,
-          "display": "⚽ Sunderland vs Nottingham Forest · Premier League"
-        },
-        {
-          "id": "3841",
-          "sport": "Football",
-          "league": "Serie A",
-          "team1": "Inter",
-          "team2": "Torino",
-          "hot": false,
-          "display": "⚽ Inter vs Torino · Serie A"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-13 08:29 PM",
