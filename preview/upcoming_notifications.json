@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:59:18+00:00",
+  "generated_at": "2026-12-13T20:00:43+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 32,
-    "upcoming_matches": 46,
+    "upcoming_notifications": 33,
+    "upcoming_matches": 61,
     "next_notification_at_local": "2026-12-14 02:29 AM"
   },
   "upcoming_notifications": [
@@ -879,6 +879,155 @@
           "team2": "Sunderland",
           "hot": false,
           "display": "⚽ Palace vs Sunderland · EFL Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-17 01:59 AM",
+      "match_start_local": "2026-12-17 02:00 AM",
+      "send_at_utc": "2026-12-16T19:59:00+00:00",
+      "match_start_utc": "2026-12-16T20:00:00+00:00",
+      "match_count": 15,
+      "notification": {
+        "title": "⏰ 15 matches starting soon",
+        "body": "⚽ Arosa SC vs Atl. Madrid · Copa del Rey\n⚽ Mirandes vs Deportivo · Copa del Rey\n⚽ Rayo Majadahonda vs Osasuna · Copa del Rey\n⚽ Sant Andreu vs Valencia · Copa del Rey\n⚽ Napoli vs Fiorentina · Coppa Italia\n⚽ Liverpool vs Bournemouth · EFL Cup\n+ 9 more matches in the app"
+      },
+      "matches": [
+        {
+          "id": "3938",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Arosa SC",
+          "team2": "Atl. Madrid",
+          "hot": false,
+          "display": "⚽ Arosa SC vs Atl. Madrid · Copa del Rey"
+        },
+        {
+          "id": "3941",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Mirandes",
+          "team2": "Deportivo",
+          "hot": false,
+          "display": "⚽ Mirandes vs Deportivo · Copa del Rey"
+        },
+        {
+          "id": "3939",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Rayo Majadahonda",
+          "team2": "Osasuna",
+          "hot": false,
+          "display": "⚽ Rayo Majadahonda vs Osasuna · Copa del Rey"
+        },
+        {
+          "id": "3940",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Sant Andreu",
+          "team2": "Valencia",
+          "hot": false,
+          "display": "⚽ Sant Andreu vs Valencia · Copa del Rey"
+        },
+        {
+          "id": "3932",
+          "sport": "Football",
+          "league": "Coppa Italia",
+          "team1": "Napoli",
+          "team2": "Fiorentina",
+          "hot": false,
+          "display": "⚽ Napoli vs Fiorentina · Coppa Italia"
+        },
+        {
+          "id": "3920",
+          "sport": "Football",
+          "league": "EFL Cup",
+          "team1": "Liverpool",
+          "team2": "Bournemouth",
+          "hot": false,
+          "display": "⚽ Liverpool vs Bournemouth · EFL Cup"
+        },
+        {
+          "id": "3928",
+          "sport": "Football",
+          "league": "UEFA Women's Champions League",
+          "team1": "Bayern München (W)",
+          "team2": "Barcelona (W)",
+          "hot": false,
+          "display": "⚽ Bayern München (W) vs Barcelona (W) · UEFA Women's Champions League"
+        },
+        {
+          "id": "3927",
+          "sport": "Football",
+          "league": "UEFA Women's Champions League",
+          "team1": "Inter (W)",
+          "team2": "Arsenal (W)",
+          "hot": false,
+          "display": "⚽ Inter (W) vs Arsenal (W) · UEFA Women's Champions League"
+        },
+        {
+          "id": "3926",
+          "sport": "Football",
+          "league": "UEFA Women's Champions League",
+          "team1": "Koge (W)",
+          "team2": "Benfica (W)",
+          "hot": false,
+          "display": "⚽ Koge (W) vs Benfica (W) · UEFA Women's Champions League"
+        },
+        {
+          "id": "3923",
+          "sport": "Football",
+          "league": "UEFA Women's Champions League",
+          "team1": "Lyon (W)",
+          "team2": "Hacken (W)",
+          "hot": false,
+          "display": "⚽ Lyon (W) vs Hacken (W) · UEFA Women's Champions League"
+        },
+        {
+          "id": "3925",
+          "sport": "Football",
+          "league": "UEFA Women's Champions League",
+          "team1": "Manchester City (W)",
+          "team2": "Austria Wien (W)",
+          "hot": false,
+          "display": "⚽ Manchester City (W) vs Austria Wien (W) · UEFA Women's Champions League"
+        },
+        {
+          "id": "3924",
+          "sport": "Football",
+          "league": "UEFA Women's Champions League",
+          "team1": "Oud-Heverlee Leuven (W)",
+          "team2": "Chelsea (W)",
+          "hot": false,
+          "display": "⚽ Oud-Heverlee Leuven (W) vs Chelsea (W) · UEFA Women's Champions League"
+        },
+        {
+          "id": "3921",
+          "sport": "Football",
+          "league": "UEFA Women's Champions League",
+          "team1": "PSG (W)",
+          "team2": "Juventus (W)",
+          "hot": false,
+          "display": "⚽ PSG (W) vs Juventus (W) · UEFA Women's Champions League"
+        },
+        {
+          "id": "3929",
+          "sport": "Football",
+          "league": "UEFA Women's Champions League",
+          "team1": "Roma (W)",
+          "team2": "Real Madrid (W)",
+          "hot": false,
+          "display": "⚽ Roma (W) vs Real Madrid (W) · UEFA Women's Champions League"
+        },
+        {
+          "id": "3922",
+          "sport": "Football",
+          "league": "UEFA Women's Champions League",
+          "team1": "Servette (W)",
+          "team2": "Paris FC (W)",
+          "hot": false,
+          "display": "⚽ Servette (W) vs Paris FC (W) · UEFA Women's Champions League"
         }
       ]
     }
