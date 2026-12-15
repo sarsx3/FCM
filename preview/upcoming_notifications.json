@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:29:22+00:00",
+  "generated_at": "2026-12-15T14:30:37+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 32,
-    "upcoming_matches": 78,
+    "upcoming_notifications": 33,
+    "upcoming_matches": 79,
     "next_notification_at_local": "2026-12-15 08:49 PM"
   },
   "upcoming_notifications": [
@@ -1167,6 +1167,29 @@
           "team2": "Diriyah",
           "hot": false,
           "display": "⚽ Al-Khaleej vs Diriyah · Saudi League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-18 08:29 PM",
+      "match_start_local": "2026-12-18 08:30 PM",
+      "send_at_utc": "2026-12-18T14:29:00+00:00",
+      "match_start_utc": "2026-12-18T14:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 ILT20 2026",
+        "body": "Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4000",
+          "sport": "Cricket",
+          "league": "ILT20 2026",
+          "team1": null,
+          "team2": null,
+          "hot": false,
+          "display": "🏏 ILT20 2026"
         }
       ]
     }
