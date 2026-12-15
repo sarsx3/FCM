@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:03:20+00:00",
+  "generated_at": "2026-12-15T05:05:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 32,
-    "upcoming_matches": 78,
+    "upcoming_notifications": 31,
+    "upcoming_matches": 77,
     "next_notification_at_local": "2026-12-15 02:14 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-15 10:59 AM",
-      "match_start_local": "2026-12-15 11:00 AM",
-      "send_at_utc": "2026-12-15T04:59:00+00:00",
-      "match_start_utc": "2026-12-15T05:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 India Women U19 vs Thailand Women U19",
-        "body": "DP World Women's U19 Asia Cup · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3895",
-          "sport": "Cricket",
-          "league": "DP World Women's U19 Asia Cup",
-          "team1": "India Women U19",
-          "team2": "Thailand Women U19",
-          "hot": false,
-          "display": "🏏 India Women U19 vs Thailand Women U19 · DP World Women's U19 Asia Cup"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-15 02:14 PM",
