@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T19:44:22+00:00",
+  "generated_at": "2026-12-15T19:45:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "16 Dec 2026, 01:44:15 AM BST",
+    "source_last_updated": "16 Dec 2026, 01:45:23 AM BST",
     "source_events_loaded": 221,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 34,
-    "upcoming_matches": 83,
+    "upcoming_notifications": 35,
+    "upcoming_matches": 85,
     "next_notification_at_local": "2026-12-16 01:59 AM"
   },
   "upcoming_notifications": [
@@ -1240,6 +1240,38 @@
           "team2": "Werder Bremen",
           "hot": false,
           "display": "⚽ Bayern vs Werder Bremen · Bundesliga"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-19 01:44 AM",
+      "match_start_local": "2026-12-19 01:45 AM",
+      "send_at_utc": "2026-12-18T19:44:00+00:00",
+      "match_start_utc": "2026-12-18T19:45:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Cambridge vs Stevenage · League One\n⚽ Lecce vs Inter · Serie A"
+      },
+      "matches": [
+        {
+          "id": "4018",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Cambridge",
+          "team2": "Stevenage",
+          "hot": false,
+          "display": "⚽ Cambridge vs Stevenage · League One"
+        },
+        {
+          "id": "4039",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Lecce",
+          "team2": "Inter",
+          "hot": false,
+          "display": "⚽ Lecce vs Inter · Serie A"
         }
       ]
     }
