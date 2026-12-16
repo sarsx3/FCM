@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:14:26+00:00",
+  "generated_at": "2026-12-16T15:15:33+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 37,
-    "upcoming_matches": 111,
+    "upcoming_notifications": 38,
+    "upcoming_matches": 113,
     "next_notification_at_local": "2026-12-16 11:29 PM"
   },
   "upcoming_notifications": [
@@ -1534,6 +1534,38 @@
           "team2": "Hull City",
           "hot": false,
           "display": "⚽ Man City vs Hull City · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-19 09:14 PM",
+      "match_start_local": "2026-12-19 09:15 PM",
+      "send_at_utc": "2026-12-19T15:14:00+00:00",
+      "match_start_utc": "2026-12-19T15:15:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Valencia vs Espanyol · LaLiga\n⚽ AD Ceuta vs Eibar · LaLiga 2"
+      },
+      "matches": [
+        {
+          "id": "4046",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Valencia",
+          "team2": "Espanyol",
+          "hot": false,
+          "display": "⚽ Valencia vs Espanyol · LaLiga"
+        },
+        {
+          "id": "4049",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "AD Ceuta",
+          "team2": "Eibar",
+          "hot": false,
+          "display": "⚽ AD Ceuta vs Eibar · LaLiga 2"
         }
       ]
     }
