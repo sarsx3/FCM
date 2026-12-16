@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:29:20+00:00",
+  "generated_at": "2026-12-16T12:30:40+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 35,
-    "upcoming_matches": 81,
+    "upcoming_notifications": 36,
+    "upcoming_matches": 89,
     "next_notification_at_local": "2026-12-16 07:59 PM"
   },
   "upcoming_notifications": [
@@ -1236,6 +1236,92 @@
           "team2": "Arminia",
           "hot": false,
           "display": "⚽ Wolfsburg vs Arminia · Bundesliga 2"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-19 06:29 PM",
+      "match_start_local": "2026-12-19 06:30 PM",
+      "send_at_utc": "2026-12-19T12:29:00+00:00",
+      "match_start_utc": "2026-12-19T12:30:00+00:00",
+      "match_count": 8,
+      "notification": {
+        "title": "⏰ 8 matches starting soon",
+        "body": "⚽ Birmingham vs West Ham · Championship\n⚽ Bristol City vs Cardiff · Championship\n⚽ Millwall vs Charlton · Championship\n⚽ Swansea vs Preston · Championship\n⚽ Watford vs Bolton · Championship\n⚽ Barnsley vs Huddersfield · League One\n+ 2 more matches in the app"
+      },
+      "matches": [
+        {
+          "id": "4011",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Birmingham",
+          "team2": "West Ham",
+          "hot": false,
+          "display": "⚽ Birmingham vs West Ham · Championship"
+        },
+        {
+          "id": "4010",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Bristol City",
+          "team2": "Cardiff",
+          "hot": false,
+          "display": "⚽ Bristol City vs Cardiff · Championship"
+        },
+        {
+          "id": "4009",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Millwall",
+          "team2": "Charlton",
+          "hot": false,
+          "display": "⚽ Millwall vs Charlton · Championship"
+        },
+        {
+          "id": "4008",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Swansea",
+          "team2": "Preston",
+          "hot": false,
+          "display": "⚽ Swansea vs Preston · Championship"
+        },
+        {
+          "id": "4007",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Watford",
+          "team2": "Bolton",
+          "hot": false,
+          "display": "⚽ Watford vs Bolton · Championship"
+        },
+        {
+          "id": "4020",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Barnsley",
+          "team2": "Huddersfield",
+          "hot": false,
+          "display": "⚽ Barnsley vs Huddersfield · League One"
+        },
+        {
+          "id": "4019",
+          "sport": "Football",
+          "league": "League One",
+          "team1": "Sheffield Wed",
+          "team2": "Luton",
+          "hot": false,
+          "display": "⚽ Sheffield Wed vs Luton · League One"
+        },
+        {
+          "id": "4001",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Brentford",
+          "team2": "Newcastle Utd",
+          "hot": false,
+          "display": "⚽ Brentford vs Newcastle Utd · Premier League"
         }
       ]
     }
