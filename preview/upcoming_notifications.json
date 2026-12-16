@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T13:36:31+00:00",
+  "generated_at": "2026-12-16T13:37:20+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "16 Dec 2026, 07:34:15 PM BST",
+    "source_last_updated": "16 Dec 2026, 07:37:14 PM BST",
     "source_events_loaded": 210,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -26,21 +26,12 @@
       "match_start_local": "2026-12-16 08:00 PM",
       "send_at_utc": "2026-12-16T13:59:00+00:00",
       "match_start_utc": "2026-12-16T14:00:00+00:00",
-      "match_count": 2,
+      "match_count": 1,
       "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Andorra vs Tenerife · Copa del Rey\n⚽ Odisha vs SC Delhi · Indian Super League"
+        "title": "⚽ Odisha vs SC Delhi",
+        "body": "Indian Super League · Starting soon"
       },
       "matches": [
-        {
-          "id": "3913",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Andorra",
-          "team2": "Tenerife",
-          "hot": false,
-          "display": "⚽ Andorra vs Tenerife · Copa del Rey"
-        },
         {
           "id": "3903",
           "sport": "Football",
@@ -533,12 +524,21 @@
       "match_start_local": "2026-12-18 12:00 AM",
       "send_at_utc": "2026-12-17T17:59:00+00:00",
       "match_start_utc": "2026-12-17T18:00:00+00:00",
-      "match_count": 2,
+      "match_count": 3,
       "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Andorra vs Tenerife · Copa del Rey\n⚽ Cadiz vs Sporting Gijon · Copa del Rey"
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Andorra vs Tenerife · Copa del Rey\n⚽ Andorra vs Tenerife · Copa del Rey\n⚽ Cadiz vs Sporting Gijon · Copa del Rey"
       },
       "matches": [
+        {
+          "id": "3913",
+          "sport": "Football",
+          "league": "Copa del Rey",
+          "team1": "Andorra",
+          "team2": "Tenerife",
+          "hot": false,
+          "display": "⚽ Andorra vs Tenerife · Copa del Rey"
+        },
         {
           "id": "3990",
           "sport": "Football",
