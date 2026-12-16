@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T16:17:34+00:00",
+  "generated_at": "2026-12-16T16:19:19+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "16 Dec 2026, 10:17:15 PM BST",
+    "source_last_updated": "16 Dec 2026, 10:18:16 PM BST",
     "source_events_loaded": 207,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -16,7 +16,7 @@
   },
   "summary": {
     "upcoming_notifications": 40,
-    "upcoming_matches": 115,
+    "upcoming_matches": 116,
     "next_notification_at_local": "2026-12-16 11:29 PM"
   },
   "upcoming_notifications": [
@@ -1126,10 +1126,10 @@
       "match_start_local": "2026-12-19 06:00 PM",
       "send_at_utc": "2026-12-19T11:59:00+00:00",
       "match_start_utc": "2026-12-19T12:00:00+00:00",
-      "match_count": 3,
+      "match_count": 4,
       "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Karlsruhe vs Dresden · Bundesliga 2\n⚽ St. Pauli vs Hertha BSC · Bundesliga 2\n⚽ Wolfsburg vs Arminia · Bundesliga 2"
+        "title": "⏰ 4 matches starting soon",
+        "body": "⚽ Karlsruhe vs Dresden · Bundesliga 2\n⚽ St. Pauli vs Hertha BSC · Bundesliga 2\n⚽ Wolfsburg vs Arminia · Bundesliga 2\n🏏 South Africa Women vs India Women · One Day International, Women"
       },
       "matches": [
         {
@@ -1158,6 +1158,15 @@
           "team2": "Arminia",
           "hot": false,
           "display": "⚽ Wolfsburg vs Arminia · Bundesliga 2"
+        },
+        {
+          "id": "4059",
+          "sport": "Cricket",
+          "league": "One Day International, Women",
+          "team1": "South Africa Women",
+          "team2": "India Women",
+          "hot": false,
+          "display": "🏏 South Africa Women vs India Women · One Day International, Women"
         }
       ]
     },
