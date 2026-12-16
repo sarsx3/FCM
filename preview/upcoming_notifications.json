@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:04:20+00:00",
+  "generated_at": "2026-12-16T08:05:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 36,
-    "upcoming_matches": 80,
+    "upcoming_notifications": 35,
+    "upcoming_matches": 79,
     "next_notification_at_local": "2026-12-16 02:14 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-16 01:59 PM",
-      "match_start_local": "2026-12-16 02:00 PM",
-      "send_at_utc": "2026-12-16T07:59:00+00:00",
-      "match_start_utc": "2026-12-16T08:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 South Africa Women vs India Women",
-        "body": "One Day International, Women · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4059",
-          "sport": "Cricket",
-          "league": "One Day International, Women",
-          "team1": "South Africa Women",
-          "team2": "India Women",
-          "hot": false,
-          "display": "🏏 South Africa Women vs India Women · One Day International, Women"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-16 02:14 PM",
