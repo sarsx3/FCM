@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:04:32+00:00",
+  "generated_at": "2026-12-17T14:05:25+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 51,
-    "upcoming_matches": 127,
+    "upcoming_notifications": 50,
+    "upcoming_matches": 126,
     "next_notification_at_local": "2026-12-17 08:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-17 07:59 PM",
-      "match_start_local": "2026-12-17 08:00 PM",
-      "send_at_utc": "2026-12-17T13:59:00+00:00",
-      "match_start_utc": "2026-12-17T14:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Bengaluru vs East Bengal",
-        "body": "Indian Super League · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3931",
-          "sport": "Football",
-          "league": "Indian Super League",
-          "team1": "Bengaluru",
-          "team2": "East Bengal",
-          "hot": false,
-          "display": "⚽ Bengaluru vs East Bengal · Indian Super League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-17 08:29 PM",
