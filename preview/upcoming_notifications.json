@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T18:33:18+00:00",
+  "generated_at": "2026-12-17T18:34:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "18 Dec 2026, 12:30:28 AM BST",
+    "source_last_updated": "18 Dec 2026, 12:34:15 AM BST",
     "source_events_loaded": 175,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -254,18 +254,18 @@
       "match_start_utc": "2026-12-18T04:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏏 DP World Women's U19 Asia Cup",
-        "body": "Starting soon"
+        "title": "🏏 Sri Lanka U19-Women vs Pakistan U19-Women",
+        "body": "DP World Women's U19 Asia Cup · Starting soon"
       },
       "matches": [
         {
           "id": "3997",
           "sport": "Cricket",
           "league": "DP World Women's U19 Asia Cup",
-          "team1": null,
-          "team2": null,
+          "team1": "Sri Lanka U19-Women",
+          "team2": "Pakistan U19-Women",
           "hot": false,
-          "display": "🏏 DP World Women's U19 Asia Cup"
+          "display": "🏏 Sri Lanka U19-Women vs Pakistan U19-Women · DP World Women's U19 Asia Cup"
         }
       ]
     },
@@ -323,18 +323,18 @@
       "match_start_utc": "2026-12-18T09:00:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏏 DP World Women's U19 Asia Cup",
-        "body": "Starting soon"
+        "title": "🏏 India U19-Women vs Bangladesh U19-Women",
+        "body": "DP World Women's U19 Asia Cup · Starting soon"
       },
       "matches": [
         {
           "id": "3998",
           "sport": "Cricket",
           "league": "DP World Women's U19 Asia Cup",
-          "team1": null,
-          "team2": null,
+          "team1": "India U19-Women",
+          "team2": "Bangladesh U19-Women",
           "hot": false,
-          "display": "🏏 DP World Women's U19 Asia Cup"
+          "display": "🏏 India U19-Women vs Bangladesh U19-Women · DP World Women's U19 Asia Cup"
         }
       ]
     },
