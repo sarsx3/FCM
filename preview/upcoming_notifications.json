@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:27:32+00:00",
+  "generated_at": "2026-12-17T16:30:49+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 54,
-    "upcoming_matches": 132,
+    "upcoming_notifications": 55,
+    "upcoming_matches": 134,
     "next_notification_at_local": "2026-12-17 11:29 PM"
   },
   "upcoming_notifications": [
@@ -1961,6 +1961,38 @@
           "team2": "Rizespor",
           "hot": false,
           "display": "⚽ Besiktas vs Rizespor · Super Lig"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-20 10:29 PM",
+      "match_start_local": "2026-12-20 10:30 PM",
+      "send_at_utc": "2026-12-20T16:29:00+00:00",
+      "match_start_utc": "2026-12-20T16:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Union Berlin vs Hoffenheim · Bundesliga\n⚽ Arsenal vs Man Utd · Premier League"
+      },
+      "matches": [
+        {
+          "id": "4065",
+          "sport": "Football",
+          "league": "Bundesliga",
+          "team1": "Union Berlin",
+          "team2": "Hoffenheim",
+          "hot": false,
+          "display": "⚽ Union Berlin vs Hoffenheim · Bundesliga"
+        },
+        {
+          "id": "4063",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Arsenal",
+          "team2": "Man Utd",
+          "hot": false,
+          "display": "⚽ Arsenal vs Man Utd · Premier League"
         }
       ]
     }
