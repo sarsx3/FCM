@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:29:18+00:00",
+  "generated_at": "2026-12-17T10:30:35+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 45,
-    "upcoming_matches": 110,
+    "upcoming_notifications": 46,
+    "upcoming_matches": 111,
     "next_notification_at_local": "2026-12-17 05:29 PM"
   },
   "upcoming_notifications": [
@@ -1637,6 +1637,29 @@
           "team2": null,
           "hot": false,
           "display": "🏏 DP World Women's U19 Asia Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-20 04:29 PM",
+      "match_start_local": "2026-12-20 04:30 PM",
+      "send_at_utc": "2026-12-20T10:29:00+00:00",
+      "match_start_utc": "2026-12-20T10:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Genclerbirligi vs Corum FK",
+        "body": "Super Lig · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4095",
+          "sport": "Football",
+          "league": "Super Lig",
+          "team1": "Genclerbirligi",
+          "team2": "Corum FK",
+          "hot": false,
+          "display": "⚽ Genclerbirligi vs Corum FK · Super Lig"
         }
       ]
     }
