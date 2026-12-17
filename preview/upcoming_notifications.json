@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T00:42:20+00:00",
+  "generated_at": "2026-12-17T00:43:17+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "17 Dec 2026, 06:39:14 AM BST",
-    "source_events_loaded": 182,
+    "source_last_updated": "17 Dec 2026, 06:43:15 AM BST",
+    "source_events_loaded": 181,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -16,7 +16,7 @@
   },
   "summary": {
     "upcoming_notifications": 44,
-    "upcoming_matches": 110,
+    "upcoming_matches": 109,
     "next_notification_at_local": "2026-12-17 01:59 PM"
   },
   "upcoming_notifications": [
@@ -187,21 +187,12 @@
       "match_start_local": "2026-12-18 12:00 AM",
       "send_at_utc": "2026-12-17T17:59:00+00:00",
       "match_start_utc": "2026-12-17T18:00:00+00:00",
-      "match_count": 3,
+      "match_count": 2,
       "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Andorra vs Tenerife · Copa del Rey\n⚽ Andorra vs Tenerife · Copa del Rey\n⚽ Cadiz vs Sporting Gijon · Copa del Rey"
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Andorra vs Tenerife · Copa del Rey\n⚽ Cadiz vs Sporting Gijon · Copa del Rey"
       },
       "matches": [
-        {
-          "id": "3913",
-          "sport": "Football",
-          "league": "Copa del Rey",
-          "team1": "Andorra",
-          "team2": "Tenerife",
-          "hot": false,
-          "display": "⚽ Andorra vs Tenerife · Copa del Rey"
-        },
         {
           "id": "3990",
           "sport": "Football",
@@ -548,18 +539,18 @@
       "match_start_utc": "2026-12-18T14:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏏 ILT20 2026",
+        "title": "🏏 International League T20",
         "body": "Starting soon"
       },
       "matches": [
         {
           "id": "4000",
           "sport": "Cricket",
-          "league": "ILT20 2026",
+          "league": "International League T20",
           "team1": null,
           "team2": null,
           "hot": false,
-          "display": "🏏 ILT20 2026"
+          "display": "🏏 International League T20"
         }
       ]
     },
