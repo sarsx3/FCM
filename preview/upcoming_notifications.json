@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:04:21+00:00",
+  "generated_at": "2026-12-17T08:05:24+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 45,
-    "upcoming_matches": 110,
+    "upcoming_notifications": 44,
+    "upcoming_matches": 109,
     "next_notification_at_local": "2026-12-17 02:14 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-17 01:59 PM",
-      "match_start_local": "2026-12-17 02:00 PM",
-      "send_at_utc": "2026-12-17T07:59:00+00:00",
-      "match_start_utc": "2026-12-17T08:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 South Africa vs England",
-        "body": "Basil D'Oliveira Trophy · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "3943",
-          "sport": "Cricket",
-          "league": "Basil D'Oliveira Trophy",
-          "team1": "South Africa",
-          "team2": "England",
-          "hot": false,
-          "display": "🏏 South Africa vs England · Basil D'Oliveira Trophy"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-17 02:14 PM",
