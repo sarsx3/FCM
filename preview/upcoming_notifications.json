@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:59:18+00:00",
+  "generated_at": "2026-12-17T18:00:46+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 56,
-    "upcoming_matches": 138,
+    "upcoming_notifications": 57,
+    "upcoming_matches": 139,
     "next_notification_at_local": "2026-12-18 01:59 AM"
   },
   "upcoming_notifications": [
@@ -2043,6 +2043,29 @@
           "team2": "Leganés",
           "hot": false,
           "display": "⚽ Sporting Gijon vs Leganés · LaLiga 2"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-20 11:59 PM",
+      "match_start_local": "2026-12-21 12:00 AM",
+      "send_at_utc": "2026-12-20T17:59:00+00:00",
+      "match_start_utc": "2026-12-20T18:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Amadora vs Maritimo",
+        "body": "Liga Portugal · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4107",
+          "sport": "Football",
+          "league": "Liga Portugal",
+          "team1": "Amadora",
+          "team2": "Maritimo",
+          "hot": false,
+          "display": "⚽ Amadora vs Maritimo · Liga Portugal"
         }
       ]
     }
