@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T18:36:26+00:00",
+  "generated_at": "2026-12-17T18:37:20+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "18 Dec 2026, 12:36:15 AM BST",
-    "source_events_loaded": 214,
+    "source_last_updated": "18 Dec 2026, 12:37:12 AM BST",
+    "source_events_loaded": 212,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 57,
-    "upcoming_matches": 138,
+    "upcoming_notifications": 56,
+    "upcoming_matches": 136,
     "next_notification_at_local": "2026-12-18 01:59 AM"
   },
   "upcoming_notifications": [
@@ -358,29 +358,6 @@
           "team2": "Diriyah",
           "hot": false,
           "display": "⚽ Al-Khaleej vs Diriyah · Saudi League"
-        }
-      ]
-    },
-    {
-      "status": "scheduled",
-      "send_at_local": "2026-12-18 08:29 PM",
-      "match_start_local": "2026-12-18 08:30 PM",
-      "send_at_utc": "2026-12-18T14:29:00+00:00",
-      "match_start_utc": "2026-12-18T14:30:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 International League T20",
-        "body": "Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4000",
-          "sport": "Cricket",
-          "league": "International League T20",
-          "team1": null,
-          "team2": null,
-          "hot": false,
-          "display": "🏏 International League T20"
         }
       ]
     },
@@ -1782,10 +1759,10 @@
       "match_start_local": "2026-12-20 08:30 PM",
       "send_at_utc": "2026-12-20T14:29:00+00:00",
       "match_start_utc": "2026-12-20T14:30:00+00:00",
-      "match_count": 2,
+      "match_count": 1,
       "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Freiburg vs Stuttgart · Bundesliga\n🏏 ILT20 2026"
+        "title": "⚽ Freiburg vs Stuttgart",
+        "body": "Bundesliga · Starting soon"
       },
       "matches": [
         {
@@ -1796,15 +1773,6 @@
           "team2": "Stuttgart",
           "hot": false,
           "display": "⚽ Freiburg vs Stuttgart · Bundesliga"
-        },
-        {
-          "id": "4102",
-          "sport": "Cricket",
-          "league": "ILT20 2026",
-          "team1": null,
-          "team2": null,
-          "hot": false,
-          "display": "🏏 ILT20 2026"
         }
       ]
     },
