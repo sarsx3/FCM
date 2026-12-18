@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:57:00+00:00",
+  "generated_at": "2026-12-18T19:59:00+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -17,11 +17,11 @@
   "summary": {
     "upcoming_notifications": 58,
     "upcoming_matches": 115,
-    "next_notification_at_local": "2026-12-19 01:59 AM"
+    "next_notification_at_local": "2026-12-19 06:29 AM"
   },
   "upcoming_notifications": [
     {
-      "status": "scheduled",
+      "status": "sent",
       "send_at_local": "2026-12-19 01:59 AM",
       "match_start_local": "2026-12-19 02:00 AM",
       "send_at_utc": "2026-12-18T19:59:00+00:00",
