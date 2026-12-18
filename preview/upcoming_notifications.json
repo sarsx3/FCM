@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:29:29+00:00",
+  "generated_at": "2026-12-18T19:30:46+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 59,
-    "upcoming_matches": 117,
+    "upcoming_notifications": 60,
+    "upcoming_matches": 118,
     "next_notification_at_local": "2026-12-19 01:44 AM"
   },
   "upcoming_notifications": [
@@ -1896,6 +1896,29 @@
           "team2": "Benfica",
           "hot": false,
           "display": "⚽ Rio Ave vs Benfica · Liga Portugal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-22 01:29 AM",
+      "match_start_local": "2026-12-22 01:30 AM",
+      "send_at_utc": "2026-12-21T19:29:00+00:00",
+      "match_start_utc": "2026-12-21T19:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Celta Vigo B vs CD Eldense",
+        "body": "LaLiga 2 · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4126",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Celta Vigo B",
+          "team2": "CD Eldense",
+          "hot": false,
+          "display": "⚽ Celta Vigo B vs CD Eldense · LaLiga 2"
         }
       ]
     }
