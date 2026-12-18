@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T17:21:24+00:00",
+  "generated_at": "2026-12-18T17:26:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "18 Dec 2026, 11:21:19 PM BST",
-    "source_events_loaded": 181,
+    "source_last_updated": "18 Dec 2026, 11:25:21 PM BST",
+    "source_events_loaded": 180,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -16,7 +16,7 @@
   },
   "summary": {
     "upcoming_notifications": 59,
-    "upcoming_matches": 119,
+    "upcoming_matches": 118,
     "next_notification_at_local": "2026-12-18 11:29 PM"
   },
   "upcoming_notifications": [
@@ -26,10 +26,10 @@
       "match_start_local": "2026-12-18 11:30 PM",
       "send_at_utc": "2026-12-18T17:29:00+00:00",
       "match_start_utc": "2026-12-18T17:30:00+00:00",
-      "match_count": 4,
+      "match_count": 3,
       "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Energie Cottbus vs Holstein Kiel · Bundesliga 2\n⚽ Nurnberg vs Osnabrück · Bundesliga 2\n⚽ Al-Taawon vs Al Faysaly · Saudi League\n⚽ Frosinone vs Lazio · Serie A"
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Energie Cottbus vs Holstein Kiel · Bundesliga 2\n⚽ Nurnberg vs Osnabrück · Bundesliga 2\n⚽ Frosinone vs Lazio · Serie A"
       },
       "matches": [
         {
@@ -49,15 +49,6 @@
           "team2": "Osnabrück",
           "hot": false,
           "display": "⚽ Nurnberg vs Osnabrück · Bundesliga 2"
-        },
-        {
-          "id": "3989",
-          "sport": "Football",
-          "league": "Saudi League",
-          "team1": "Al-Taawon",
-          "team2": "Al Faysaly",
-          "hot": false,
-          "display": "⚽ Al-Taawon vs Al Faysaly · Saudi League"
         },
         {
           "id": "3987",
