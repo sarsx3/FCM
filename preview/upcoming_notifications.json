@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T18:41:25+00:00",
+  "generated_at": "2026-12-18T18:42:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "19 Dec 2026, 12:36:23 AM BST",
+    "source_last_updated": "19 Dec 2026, 12:42:18 AM BST",
     "source_events_loaded": 180,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -16,7 +16,7 @@
   },
   "summary": {
     "upcoming_notifications": 59,
-    "upcoming_matches": 116,
+    "upcoming_matches": 117,
     "next_notification_at_local": "2026-12-19 12:59 AM"
   },
   "upcoming_notifications": [
@@ -1336,12 +1336,21 @@
       "match_start_local": "2026-12-20 08:30 PM",
       "send_at_utc": "2026-12-20T14:29:00+00:00",
       "match_start_utc": "2026-12-20T14:30:00+00:00",
-      "match_count": 1,
+      "match_count": 2,
       "notification": {
-        "title": "⚽ Freiburg vs Stuttgart",
-        "body": "Bundesliga · Starting soon"
+        "title": "⏰ 2 matches starting soon",
+        "body": "🔥 ILT20 2026\n⚽ Freiburg vs Stuttgart · Bundesliga"
       },
       "matches": [
+        {
+          "id": "3945",
+          "sport": "Cricket",
+          "league": "ILT20 2026",
+          "team1": null,
+          "team2": null,
+          "hot": true,
+          "display": "🔥 ILT20 2026"
+        },
         {
           "id": "4064",
           "sport": "Football",
