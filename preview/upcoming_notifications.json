@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T16:19:24+00:00",
+  "generated_at": "2026-12-19T16:20:31+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "19 Dec 2026, 10:15:32 PM BST",
-    "source_events_loaded": 153,
+    "source_last_updated": "19 Dec 2026, 10:20:25 PM BST",
+    "source_events_loaded": 152,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -16,7 +16,7 @@
   },
   "summary": {
     "upcoming_notifications": 52,
-    "upcoming_matches": 78,
+    "upcoming_matches": 79,
     "next_notification_at_local": "2026-12-19 10:59 PM"
   },
   "upcoming_notifications": [
@@ -287,12 +287,21 @@
       "match_start_local": "2026-12-20 02:00 PM",
       "send_at_utc": "2026-12-20T07:59:00+00:00",
       "match_start_utc": "2026-12-20T08:00:00+00:00",
-      "match_count": 1,
+      "match_count": 2,
       "notification": {
-        "title": "🏏 South Africa vs England",
-        "body": "ICC Test Championship · Starting soon"
+        "title": "⏰ 2 matches starting soon",
+        "body": "🔥 South Africa vs England · Basil D'Oliveira Trophy\n🏏 South Africa vs England · ICC Test Championship"
       },
       "matches": [
+        {
+          "id": "3943",
+          "sport": "Cricket",
+          "league": "Basil D'Oliveira Trophy",
+          "team1": "South Africa",
+          "team2": "England",
+          "hot": true,
+          "display": "🔥 South Africa vs England · Basil D'Oliveira Trophy"
+        },
         {
           "id": "4099",
           "sport": "Cricket",
