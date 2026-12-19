@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T15:18:40+00:00",
+  "generated_at": "2026-12-19T15:20:35+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "19 Dec 2026, 09:18:18 PM BST",
+    "source_last_updated": "19 Dec 2026, 09:20:27 PM BST",
     "source_events_loaded": 153,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 54,
-    "upcoming_matches": 81,
+    "upcoming_notifications": 53,
+    "upcoming_matches": 79,
     "next_notification_at_local": "2026-12-19 09:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-19 09:14 PM",
-      "match_start_local": "2026-12-19 09:15 PM",
-      "send_at_utc": "2026-12-19T15:14:00+00:00",
-      "match_start_utc": "2026-12-19T15:15:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Valencia vs Espanyol · LaLiga\n⚽ AD Ceuta vs Eibar · LaLiga 2"
-      },
-      "matches": [
-        {
-          "id": "4046",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Valencia",
-          "team2": "Espanyol",
-          "hot": false,
-          "display": "⚽ Valencia vs Espanyol · LaLiga"
-        },
-        {
-          "id": "4049",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "AD Ceuta",
-          "team2": "Eibar",
-          "hot": false,
-          "display": "⚽ AD Ceuta vs Eibar · LaLiga 2"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-19 09:29 PM",
