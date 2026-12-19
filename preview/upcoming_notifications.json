@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T14:34:33+00:00",
+  "generated_at": "2026-12-19T14:35:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "19 Dec 2026, 08:34:18 PM BST",
-    "source_events_loaded": 156,
+    "source_last_updated": "19 Dec 2026, 08:30:35 PM BST",
+    "source_events_loaded": 164,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 56,
-    "upcoming_matches": 103,
+    "upcoming_notifications": 55,
+    "upcoming_matches": 99,
     "next_notification_at_local": "2026-12-19 08:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-19 08:29 PM",
-      "match_start_local": "2026-12-19 08:30 PM",
-      "send_at_utc": "2026-12-19T14:29:00+00:00",
-      "match_start_utc": "2026-12-19T14:30:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Augsburg vs SC Paderborn · Bundesliga\n⚽ Elversberg vs Hamburger SV · Bundesliga\n⚽ Leverkusen vs Eintracht · Bundesliga\n⚽ Mainz vs Köln · Bundesliga"
-      },
-      "matches": [
-        {
-          "id": "4033",
-          "sport": "Football",
-          "league": "Bundesliga",
-          "team1": "Augsburg",
-          "team2": "SC Paderborn",
-          "hot": false,
-          "display": "⚽ Augsburg vs SC Paderborn · Bundesliga"
-        },
-        {
-          "id": "4031",
-          "sport": "Football",
-          "league": "Bundesliga",
-          "team1": "Elversberg",
-          "team2": "Hamburger SV",
-          "hot": false,
-          "display": "⚽ Elversberg vs Hamburger SV · Bundesliga"
-        },
-        {
-          "id": "4034",
-          "sport": "Football",
-          "league": "Bundesliga",
-          "team1": "Leverkusen",
-          "team2": "Eintracht",
-          "hot": false,
-          "display": "⚽ Leverkusen vs Eintracht · Bundesliga"
-        },
-        {
-          "id": "4032",
-          "sport": "Football",
-          "league": "Bundesliga",
-          "team1": "Mainz",
-          "team2": "Köln",
-          "hot": false,
-          "display": "⚽ Mainz vs Köln · Bundesliga"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-19 08:59 PM",
