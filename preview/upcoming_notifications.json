@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T08:14:00+00:00",
+  "generated_at": "2026-12-19T08:14:25+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "19 Dec 2026, 02:08:30 PM BST",
-    "source_events_loaded": 170,
+    "source_last_updated": "19 Dec 2026, 02:14:20 PM BST",
+    "source_events_loaded": 169,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -839,18 +839,18 @@
       "match_start_utc": "2026-12-20T00:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏏 Australia vs New Zealand",
-        "body": "ICC Test Championship · Starting soon"
+        "title": "🔥 Australia vs New Zealand",
+        "body": "Trans-Tasman Trophy · Starting soon"
       },
       "matches": [
         {
-          "id": "4098",
+          "id": "3942",
           "sport": "Cricket",
-          "league": "ICC Test Championship",
+          "league": "Trans-Tasman Trophy",
           "team1": "Australia",
           "team2": "New Zealand",
-          "hot": false,
-          "display": "🏏 Australia vs New Zealand · ICC Test Championship"
+          "hot": true,
+          "display": "🔥 Australia vs New Zealand · Trans-Tasman Trophy"
         }
       ]
     },
