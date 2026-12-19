@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:03:37+00:00",
+  "generated_at": "2026-12-19T12:05:46+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 57,
-    "upcoming_matches": 115,
+    "upcoming_notifications": 56,
+    "upcoming_matches": 111,
     "next_notification_at_local": "2026-12-19 06:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-19 05:59 PM",
-      "match_start_local": "2026-12-19 06:00 PM",
-      "send_at_utc": "2026-12-19T11:59:00+00:00",
-      "match_start_utc": "2026-12-19T12:00:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Karlsruhe vs Dresden · Bundesliga 2\n⚽ St. Pauli vs Hertha BSC · Bundesliga 2\n⚽ Wolfsburg vs Arminia · Bundesliga 2\n🏏 South Africa Women vs India Women · One Day International, Women"
-      },
-      "matches": [
-        {
-          "id": "4036",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Karlsruhe",
-          "team2": "Dresden",
-          "hot": false,
-          "display": "⚽ Karlsruhe vs Dresden · Bundesliga 2"
-        },
-        {
-          "id": "4037",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "St. Pauli",
-          "team2": "Hertha BSC",
-          "hot": false,
-          "display": "⚽ St. Pauli vs Hertha BSC · Bundesliga 2"
-        },
-        {
-          "id": "4038",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Wolfsburg",
-          "team2": "Arminia",
-          "hot": false,
-          "display": "⚽ Wolfsburg vs Arminia · Bundesliga 2"
-        },
-        {
-          "id": "4059",
-          "sport": "Cricket",
-          "league": "One Day International, Women",
-          "team1": "South Africa Women",
-          "team2": "India Women",
-          "hot": false,
-          "display": "🏏 South Africa Women vs India Women · One Day International, Women"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-19 06:29 PM",
