@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:04:43+00:00",
+  "generated_at": "2026-12-20T13:05:38+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 43,
-    "upcoming_matches": 60,
+    "upcoming_notifications": 42,
+    "upcoming_matches": 57,
     "next_notification_at_local": "2026-12-20 07:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-20 06:59 PM",
-      "match_start_local": "2026-12-20 07:00 PM",
-      "send_at_utc": "2026-12-20T12:59:00+00:00",
-      "match_start_utc": "2026-12-20T13:00:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Rayo vs Malaga · LaLiga\n⚽ Albacete vs Mallorca · LaLiga 2\n⚽ Samsunspor vs Gaziantep FK · Super Lig"
-      },
-      "matches": [
-        {
-          "id": "4086",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Rayo",
-          "team2": "Malaga",
-          "hot": false,
-          "display": "⚽ Rayo vs Malaga · LaLiga"
-        },
-        {
-          "id": "4091",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Albacete",
-          "team2": "Mallorca",
-          "hot": false,
-          "display": "⚽ Albacete vs Mallorca · LaLiga 2"
-        },
-        {
-          "id": "4096",
-          "sport": "Football",
-          "league": "Super Lig",
-          "team1": "Samsunspor",
-          "team2": "Gaziantep FK",
-          "hot": false,
-          "display": "⚽ Samsunspor vs Gaziantep FK · Super Lig"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-20 07:29 PM",
