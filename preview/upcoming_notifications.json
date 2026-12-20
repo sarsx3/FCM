@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T08:40:32+00:00",
+  "generated_at": "2026-12-20T08:41:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "20 Dec 2026, 02:35:25 PM BST",
-    "source_events_loaded": 109,
+    "source_last_updated": "20 Dec 2026, 02:40:39 PM BST",
+    "source_events_loaded": 108,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
   },
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 46,
-    "upcoming_matches": 66,
-    "next_notification_at_local": "2026-12-20 02:59 PM"
+    "upcoming_notifications": 45,
+    "upcoming_matches": 65,
+    "next_notification_at_local": "2026-12-20 04:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "scheduled",
-      "send_at_local": "2026-12-20 02:59 PM",
-      "match_start_local": "2026-12-20 03:00 PM",
-      "send_at_utc": "2026-12-20T08:59:00+00:00",
-      "match_start_utc": "2026-12-20T09:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 Sri Lanka U19-Women vs India U19-Women",
-        "body": "DP World Women's U19 Asia Cup · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4101",
-          "sport": "Cricket",
-          "league": "DP World Women's U19 Asia Cup",
-          "team1": "Sri Lanka U19-Women",
-          "team2": "India U19-Women",
-          "hot": false,
-          "display": "🏏 Sri Lanka U19-Women vs India U19-Women · DP World Women's U19 Asia Cup"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-20 04:29 PM",
@@ -719,18 +696,18 @@
       "match_start_utc": "2026-12-21T00:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏏 Australia vs New Zealand",
-        "body": "ICC Test Championship · Starting soon"
+        "title": "🔥 Australia vs New Zealand",
+        "body": "Trans-Tasman Trophy · Starting soon"
       },
       "matches": [
         {
-          "id": "4115",
+          "id": "3942",
           "sport": "Cricket",
-          "league": "ICC Test Championship",
+          "league": "Trans-Tasman Trophy",
           "team1": "Australia",
           "team2": "New Zealand",
-          "hot": false,
-          "display": "🏏 Australia vs New Zealand · ICC Test Championship"
+          "hot": true,
+          "display": "🔥 Australia vs New Zealand · Trans-Tasman Trophy"
         }
       ]
     },
