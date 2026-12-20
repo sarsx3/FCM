@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:34:30+00:00",
+  "generated_at": "2026-12-20T15:35:30+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 40,
-    "upcoming_matches": 47,
+    "upcoming_notifications": 39,
+    "upcoming_matches": 46,
     "next_notification_at_local": "2026-12-20 09:44 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-20 09:29 PM",
-      "match_start_local": "2026-12-20 09:30 PM",
-      "send_at_utc": "2026-12-20T15:29:00+00:00",
-      "match_start_utc": "2026-12-20T15:30:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Nacional vs Moreirense",
-        "body": "Liga Portugal · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4084",
-          "sport": "Football",
-          "league": "Liga Portugal",
-          "team1": "Nacional",
-          "team2": "Moreirense",
-          "hot": false,
-          "display": "⚽ Nacional vs Moreirense · Liga Portugal"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-20 09:44 PM",
