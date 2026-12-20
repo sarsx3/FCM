@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:19:39+00:00",
+  "generated_at": "2026-12-20T12:20:35+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 42,
-    "upcoming_matches": 61,
+    "upcoming_notifications": 43,
+    "upcoming_matches": 62,
     "next_notification_at_local": "2026-12-20 06:29 PM"
   },
   "upcoming_notifications": [
@@ -1154,6 +1154,29 @@
           "team2": "Sydney Thunder",
           "hot": false,
           "display": "🏏 Adelaide Strikers vs Sydney Thunder · Big Bash League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-23 06:19 PM",
+      "match_start_local": "2026-12-23 06:20 PM",
+      "send_at_utc": "2026-12-23T12:19:00+00:00",
+      "match_start_utc": "2026-12-23T12:20:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Al-Najma vs Al-Saqer",
+        "body": "First Division (Saudi Arabia) · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4136",
+          "sport": "Football",
+          "league": "First Division (Saudi Arabia)",
+          "team1": "Al-Najma",
+          "team2": "Al-Saqer",
+          "hot": false,
+          "display": "⚽ Al-Najma vs Al-Saqer · First Division (Saudi Arabia)"
         }
       ]
     }
