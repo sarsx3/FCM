@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:33:24+00:00",
+  "generated_at": "2026-12-20T11:35:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 43,
-    "upcoming_matches": 63,
+    "upcoming_notifications": 42,
+    "upcoming_matches": 61,
     "next_notification_at_local": "2026-12-20 06:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-20 05:29 PM",
-      "match_start_local": "2026-12-20 05:30 PM",
-      "send_at_utc": "2026-12-20T11:29:00+00:00",
-      "match_start_utc": "2026-12-20T11:30:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ SC Delhi vs Churchill Brothers · Indian Super League\n⚽ Fiorentina vs Bologna · Serie A"
-      },
-      "matches": [
-        {
-          "id": "4070",
-          "sport": "Football",
-          "league": "Indian Super League",
-          "team1": "SC Delhi",
-          "team2": "Churchill Brothers",
-          "hot": false,
-          "display": "⚽ SC Delhi vs Churchill Brothers · Indian Super League"
-        },
-        {
-          "id": "4073",
-          "sport": "Football",
-          "league": "Serie A",
-          "team1": "Fiorentina",
-          "team2": "Bologna",
-          "hot": false,
-          "display": "⚽ Fiorentina vs Bologna · Serie A"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-20 06:29 PM",
