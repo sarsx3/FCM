@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:34:38+00:00",
+  "generated_at": "2026-12-20T12:35:34+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,52 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 44,
-    "upcoming_matches": 63,
+    "upcoming_notifications": 43,
+    "upcoming_matches": 60,
     "next_notification_at_local": "2026-12-20 06:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-20 06:29 PM",
-      "match_start_local": "2026-12-20 06:30 PM",
-      "send_at_utc": "2026-12-20T12:29:00+00:00",
-      "match_start_utc": "2026-12-20T12:30:00+00:00",
-      "match_count": 3,
-      "notification": {
-        "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Darmstadt 98 vs Furth · Bundesliga 2\n⚽ FC Heidenheim vs Braunschweig · Bundesliga 2\n⚽ Hannover vs FC Kaiserslautern · Bundesliga 2"
-      },
-      "matches": [
-        {
-          "id": "4067",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Darmstadt 98",
-          "team2": "Furth",
-          "hot": false,
-          "display": "⚽ Darmstadt 98 vs Furth · Bundesliga 2"
-        },
-        {
-          "id": "4069",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "FC Heidenheim",
-          "team2": "Braunschweig",
-          "hot": false,
-          "display": "⚽ FC Heidenheim vs Braunschweig · Bundesliga 2"
-        },
-        {
-          "id": "4068",
-          "sport": "Football",
-          "league": "Bundesliga 2",
-          "team1": "Hannover",
-          "team2": "FC Kaiserslautern",
-          "hot": false,
-          "display": "⚽ Hannover vs FC Kaiserslautern · Bundesliga 2"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-20 06:59 PM",
