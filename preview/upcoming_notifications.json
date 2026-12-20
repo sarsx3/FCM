@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T15:35:30+00:00",
+  "generated_at": "2026-12-20T15:36:43+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "20 Dec 2026, 09:32:17 PM BST",
+    "source_last_updated": "20 Dec 2026, 09:36:19 PM BST",
     "source_events_loaded": 97,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,7 +15,7 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 39,
+    "upcoming_notifications": 38,
     "upcoming_matches": 46,
     "next_notification_at_local": "2026-12-20 09:44 PM"
   },
@@ -324,33 +324,10 @@
       "match_start_local": "2026-12-21 04:00 AM",
       "send_at_utc": "2026-12-20T21:59:00+00:00",
       "match_start_utc": "2026-12-20T22:00:00+00:00",
-      "match_count": 1,
+      "match_count": 2,
       "notification": {
-        "title": "🏏 New Zealand Women vs Bangladesh Women",
-        "body": "Women's ODI · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4114",
-          "sport": "Cricket",
-          "league": "Women's ODI",
-          "team1": "New Zealand Women",
-          "team2": "Bangladesh Women",
-          "hot": false,
-          "display": "🏏 New Zealand Women vs Bangladesh Women · Women's ODI"
-        }
-      ]
-    },
-    {
-      "status": "scheduled",
-      "send_at_local": "2026-12-21 05:59 AM",
-      "match_start_local": "2026-12-21 06:00 AM",
-      "send_at_utc": "2026-12-20T23:59:00+00:00",
-      "match_start_utc": "2026-12-21T00:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Boca Juniors Legends vs Tevez's Friends",
-        "body": "Carlos Tevez Farewell Match · Starting soon"
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Boca Juniors Legends vs Tevez's Friends · Carlos Tevez Farewell Match\n🏏 New Zealand Women vs Bangladesh Women · Women's ODI"
       },
       "matches": [
         {
@@ -361,6 +338,15 @@
           "team2": "Tevez's Friends",
           "hot": false,
           "display": "⚽ Boca Juniors Legends vs Tevez's Friends · Carlos Tevez Farewell Match"
+        },
+        {
+          "id": "4114",
+          "sport": "Cricket",
+          "league": "Women's ODI",
+          "team1": "New Zealand Women",
+          "team2": "Bangladesh Women",
+          "hot": false,
+          "display": "🏏 New Zealand Women vs Bangladesh Women · Women's ODI"
         }
       ]
     },
