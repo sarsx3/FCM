@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:34:15+00:00",
+  "generated_at": "2026-12-20T17:35:27+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,61 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 34,
-    "upcoming_matches": 42,
+    "upcoming_notifications": 33,
+    "upcoming_matches": 38,
     "next_notification_at_local": "2026-12-20 11:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-20 11:29 PM",
-      "match_start_local": "2026-12-20 11:30 PM",
-      "send_at_utc": "2026-12-20T17:29:00+00:00",
-      "match_start_utc": "2026-12-20T17:30:00+00:00",
-      "match_count": 4,
-      "notification": {
-        "title": "⏰ 4 matches starting soon",
-        "body": "⚽ Alaves vs Elche · LaLiga\n⚽ Getafe vs Levante · LaLiga\n⚽ Andorra vs Cadiz · LaLiga 2\n⚽ Sporting Gijon vs Leganés · LaLiga 2"
-      },
-      "matches": [
-        {
-          "id": "4089",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Alaves",
-          "team2": "Elche",
-          "hot": false,
-          "display": "⚽ Alaves vs Elche · LaLiga"
-        },
-        {
-          "id": "4088",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Getafe",
-          "team2": "Levante",
-          "hot": false,
-          "display": "⚽ Getafe vs Levante · LaLiga"
-        },
-        {
-          "id": "4093",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Andorra",
-          "team2": "Cadiz",
-          "hot": false,
-          "display": "⚽ Andorra vs Cadiz · LaLiga 2"
-        },
-        {
-          "id": "4094",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Sporting Gijon",
-          "team2": "Leganés",
-          "hot": false,
-          "display": "⚽ Sporting Gijon vs Leganés · LaLiga 2"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-20 11:59 PM",
