@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T14:33:28+00:00",
+  "generated_at": "2026-12-20T14:35:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "20 Dec 2026, 08:33:17 PM BST",
+    "source_last_updated": "20 Dec 2026, 08:35:22 PM BST",
     "source_events_loaded": 102,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -16,42 +16,10 @@
   },
   "summary": {
     "upcoming_notifications": 40,
-    "upcoming_matches": 49,
+    "upcoming_matches": 48,
     "next_notification_at_local": "2026-12-20 09:14 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-20 08:29 PM",
-      "match_start_local": "2026-12-20 08:30 PM",
-      "send_at_utc": "2026-12-20T14:29:00+00:00",
-      "match_start_utc": "2026-12-20T14:30:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "🔥 ILT20 2026\n⚽ Freiburg vs Stuttgart · Bundesliga"
-      },
-      "matches": [
-        {
-          "id": "3945",
-          "sport": "Cricket",
-          "league": "ILT20 2026",
-          "team1": null,
-          "team2": null,
-          "hot": true,
-          "display": "🔥 ILT20 2026"
-        },
-        {
-          "id": "4064",
-          "sport": "Football",
-          "league": "Bundesliga",
-          "team1": "Freiburg",
-          "team2": "Stuttgart",
-          "hot": false,
-          "display": "⚽ Freiburg vs Stuttgart · Bundesliga"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-20 09:14 PM",
@@ -1018,6 +986,29 @@
           "team2": "Al-Adalah",
           "hot": false,
           "display": "⚽ Al Jabalain vs Al-Adalah · First Division (Saudi Arabia)"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-23 08:34 PM",
+      "match_start_local": "2026-12-23 08:35 PM",
+      "send_at_utc": "2026-12-23T14:34:00+00:00",
+      "match_start_utc": "2026-12-23T14:35:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Hajer vs Damac FC",
+        "body": "First Division (Saudi Arabia) · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4138",
+          "sport": "Football",
+          "league": "First Division (Saudi Arabia)",
+          "team1": "Hajer",
+          "team2": "Damac FC",
+          "hot": false,
+          "display": "⚽ Hajer vs Damac FC · First Division (Saudi Arabia)"
         }
       ]
     }
