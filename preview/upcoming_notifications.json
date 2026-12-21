@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:04:28+00:00",
+  "generated_at": "2026-12-21T17:05:33+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 22,
-    "upcoming_matches": 25,
+    "upcoming_notifications": 21,
+    "upcoming_matches": 23,
     "next_notification_at_local": "2026-12-22 12:44 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-21 10:59 PM",
-      "match_start_local": "2026-12-21 11:00 PM",
-      "send_at_utc": "2026-12-21T16:59:00+00:00",
-      "match_start_utc": "2026-12-21T17:00:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Al Ittihad vs Al Shabab · Saudi League\n⚽ Trabzonspor vs Kocaelispor · Super Lig"
-      },
-      "matches": [
-        {
-          "id": "4110",
-          "sport": "Football",
-          "league": "Saudi League",
-          "team1": "Al Ittihad",
-          "team2": "Al Shabab",
-          "hot": false,
-          "display": "⚽ Al Ittihad vs Al Shabab · Saudi League"
-        },
-        {
-          "id": "4113",
-          "sport": "Football",
-          "league": "Super Lig",
-          "team1": "Trabzonspor",
-          "team2": "Kocaelispor",
-          "hot": false,
-          "display": "⚽ Trabzonspor vs Kocaelispor · Super Lig"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-22 12:44 AM",
