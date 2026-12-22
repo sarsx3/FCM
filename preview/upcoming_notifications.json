@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:19:24+00:00",
+  "generated_at": "2026-12-22T08:20:35+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 17,
-    "upcoming_matches": 18,
+    "upcoming_notifications": 16,
+    "upcoming_matches": 17,
     "next_notification_at_local": "2026-12-22 05:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-22 02:14 PM",
-      "match_start_local": "2026-12-22 02:15 PM",
-      "send_at_utc": "2026-12-22T08:14:00+00:00",
-      "match_start_utc": "2026-12-22T08:15:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 Sydney Sixers vs Melbourne Renegades",
-        "body": "Big Bash League · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4130",
-          "sport": "Cricket",
-          "league": "Big Bash League",
-          "team1": "Sydney Sixers",
-          "team2": "Melbourne Renegades",
-          "hot": false,
-          "display": "🏏 Sydney Sixers vs Melbourne Renegades · Big Bash League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-22 05:29 PM",
