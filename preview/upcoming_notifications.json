@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:04:25+00:00",
+  "generated_at": "2026-12-22T11:05:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 16,
-    "upcoming_matches": 17,
+    "upcoming_notifications": 15,
+    "upcoming_matches": 16,
     "next_notification_at_local": "2026-12-22 05:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-22 04:59 PM",
-      "match_start_local": "2026-12-22 05:00 PM",
-      "send_at_utc": "2026-12-22T10:59:00+00:00",
-      "match_start_utc": "2026-12-22T11:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Bengaluru FC vs Punjab FC",
-        "body": "Indian Super League · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4121",
-          "sport": "Football",
-          "league": "Indian Super League",
-          "team1": "Bengaluru FC",
-          "team2": "Punjab FC",
-          "hot": false,
-          "display": "⚽ Bengaluru FC vs Punjab FC · Indian Super League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-22 05:59 PM",
