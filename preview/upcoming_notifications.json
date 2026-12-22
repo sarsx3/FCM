@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T12:18:26+00:00",
+  "generated_at": "2026-12-22T12:20:33+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "22 Dec 2026, 06:18:21 PM BST",
+    "source_last_updated": "22 Dec 2026, 06:16:19 PM BST",
     "source_events_loaded": 134,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 14,
-    "upcoming_matches": 15,
+    "upcoming_notifications": 13,
+    "upcoming_matches": 13,
     "next_notification_at_local": "2026-12-22 07:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-22 06:14 PM",
-      "match_start_local": "2026-12-22 06:15 PM",
-      "send_at_utc": "2026-12-22T12:14:00+00:00",
-      "match_start_utc": "2026-12-22T12:15:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Al Raed vs Al-Jndal · First Division (Saudi Arabia)\n⚽ Zulfi Club vs Al-Okhdood · First Division (Saudi Arabia)"
-      },
-      "matches": [
-        {
-          "id": "4127",
-          "sport": "Football",
-          "league": "First Division (Saudi Arabia)",
-          "team1": "Al Raed",
-          "team2": "Al-Jndal",
-          "hot": false,
-          "display": "⚽ Al Raed vs Al-Jndal · First Division (Saudi Arabia)"
-        },
-        {
-          "id": "4128",
-          "sport": "Football",
-          "league": "First Division (Saudi Arabia)",
-          "team1": "Zulfi Club",
-          "team2": "Al-Okhdood",
-          "hot": false,
-          "display": "⚽ Zulfi Club vs Al-Okhdood · First Division (Saudi Arabia)"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-22 07:29 PM",
