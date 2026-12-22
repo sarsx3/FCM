@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:28:30+00:00",
+  "generated_at": "2026-12-22T15:30:41+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 11,
-    "upcoming_matches": 11,
+    "upcoming_notifications": 10,
+    "upcoming_matches": 10,
     "next_notification_at_local": "2026-12-23 12:44 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-22 09:24 PM",
-      "match_start_local": "2026-12-22 09:25 PM",
-      "send_at_utc": "2026-12-22T15:24:00+00:00",
-      "match_start_utc": "2026-12-22T15:25:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Jeddah Club vs Al Anwar",
-        "body": "First Division (Saudi Arabia) · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4129",
-          "sport": "Football",
-          "league": "First Division (Saudi Arabia)",
-          "team1": "Jeddah Club",
-          "team2": "Al Anwar",
-          "hot": false,
-          "display": "⚽ Jeddah Club vs Al Anwar · First Division (Saudi Arabia)"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-23 12:44 AM",
