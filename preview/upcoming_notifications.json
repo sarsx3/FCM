@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T08:57:21+00:00",
+  "generated_at": "2026-12-22T08:59:23+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "22 Dec 2026, 02:57:18 PM BST",
+    "source_last_updated": "22 Dec 2026, 02:58:29 PM BST",
     "source_events_loaded": 134,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,11 +15,34 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 16,
+    "upcoming_notifications": 17,
     "upcoming_matches": 17,
-    "next_notification_at_local": "2026-12-22 04:59 PM"
+    "next_notification_at_local": "2026-12-22 03:09 PM"
   },
   "upcoming_notifications": [
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-22 03:09 PM",
+      "match_start_local": "2026-12-22 03:10 PM",
+      "send_at_utc": "2026-12-22T09:09:00+00:00",
+      "match_start_utc": "2026-12-22T09:10:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Zulfi Club vs Al-Okhdood",
+        "body": "First Division (Saudi Arabia) · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4128",
+          "sport": "Football",
+          "league": "First Division (Saudi Arabia)",
+          "team1": "Zulfi Club",
+          "team2": "Al-Okhdood",
+          "hot": false,
+          "display": "⚽ Zulfi Club vs Al-Okhdood · First Division (Saudi Arabia)"
+        }
+      ]
+    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-22 04:59 PM",
@@ -72,10 +95,10 @@
       "match_start_local": "2026-12-22 06:15 PM",
       "send_at_utc": "2026-12-22T12:14:00+00:00",
       "match_start_utc": "2026-12-22T12:15:00+00:00",
-      "match_count": 2,
+      "match_count": 1,
       "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Al Raed vs Al-Jndal · First Division (Saudi Arabia)\n⚽ Zulfi Club vs Al-Okhdood · First Division (Saudi Arabia)"
+        "title": "⚽ Al Raed vs Al-Jndal",
+        "body": "First Division (Saudi Arabia) · Starting soon"
       },
       "matches": [
         {
@@ -86,15 +109,6 @@
           "team2": "Al-Jndal",
           "hot": false,
           "display": "⚽ Al Raed vs Al-Jndal · First Division (Saudi Arabia)"
-        },
-        {
-          "id": "4128",
-          "sport": "Football",
-          "league": "First Division (Saudi Arabia)",
-          "team1": "Zulfi Club",
-          "team2": "Al-Okhdood",
-          "hot": false,
-          "display": "⚽ Zulfi Club vs Al-Okhdood · First Division (Saudi Arabia)"
         }
       ]
     },
