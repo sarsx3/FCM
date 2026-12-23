@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:34:39+00:00",
+  "generated_at": "2026-12-23T17:35:25+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 17,
-    "upcoming_matches": 44,
+    "upcoming_notifications": 16,
+    "upcoming_matches": 43,
     "next_notification_at_local": "2026-12-24 12:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-23 11:29 PM",
-      "match_start_local": "2026-12-23 11:30 PM",
-      "send_at_utc": "2026-12-23T17:29:00+00:00",
-      "match_start_utc": "2026-12-23T17:30:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Galatasaray vs Muş Spor",
-        "body": "Turkish Cup · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4265",
-          "sport": "Football",
-          "league": "Turkish Cup",
-          "team1": "Galatasaray",
-          "team2": "Muş Spor",
-          "hot": false,
-          "display": "⚽ Galatasaray vs Muş Spor · Turkish Cup"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-24 12:29 PM",
