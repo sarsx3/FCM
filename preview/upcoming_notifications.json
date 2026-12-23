@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T11:59:22+00:00",
+  "generated_at": "2026-12-23T12:00:47+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "23 Dec 2026, 05:54:19 PM BST",
+    "source_last_updated": "23 Dec 2026, 06:00:41 PM BST",
     "source_events_loaded": 135,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,11 +15,34 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 9,
-    "upcoming_matches": 9,
+    "upcoming_notifications": 20,
+    "upcoming_matches": 21,
     "next_notification_at_local": "2026-12-23 06:19 PM"
   },
   "upcoming_notifications": [
+    {
+      "status": "sent",
+      "send_at_local": "2026-12-23 05:59 PM",
+      "match_start_local": "2026-12-23 06:00 PM",
+      "send_at_utc": "2026-12-23T11:59:00+00:00",
+      "match_start_utc": "2026-12-23T12:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Sivasspor vs Samsunspor",
+        "body": "Turkish Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4261",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Sivasspor",
+          "team2": "Samsunspor",
+          "hot": false,
+          "display": "⚽ Sivasspor vs Samsunspor · Turkish Cup"
+        }
+      ]
+    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-23 06:19 PM",
@@ -68,6 +91,75 @@
     },
     {
       "status": "scheduled",
+      "send_at_local": "2026-12-23 06:29 PM",
+      "match_start_local": "2026-12-23 06:30 PM",
+      "send_at_utc": "2026-12-23T12:29:00+00:00",
+      "match_start_utc": "2026-12-23T12:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 D3 T20 Trophy",
+        "body": "Starting soon"
+      },
+      "matches": [
+        {
+          "id": "1",
+          "sport": "Cricket",
+          "league": "D3 T20 Trophy",
+          "team1": null,
+          "team2": null,
+          "hot": false,
+          "display": "🏏 D3 T20 Trophy"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-23 06:59 PM",
+      "match_start_local": "2026-12-23 07:00 PM",
+      "send_at_utc": "2026-12-23T12:59:00+00:00",
+      "match_start_utc": "2026-12-23T13:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Erzurumspor FK vs Antalyaspor",
+        "body": "Turkish Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4262",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Erzurumspor FK",
+          "team2": "Antalyaspor",
+          "hot": false,
+          "display": "⚽ Erzurumspor FK vs Antalyaspor · Turkish Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-23 07:59 PM",
+      "match_start_local": "2026-12-23 08:00 PM",
+      "send_at_utc": "2026-12-23T13:59:00+00:00",
+      "match_start_utc": "2026-12-23T14:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Fatih Karagümrük vs Caykur Rizespor",
+        "body": "Turkish Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4263",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Fatih Karagümrük",
+          "team2": "Caykur Rizespor",
+          "hot": false,
+          "display": "⚽ Fatih Karagümrük vs Caykur Rizespor · Turkish Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
       "send_at_local": "2026-12-23 08:34 PM",
       "match_start_local": "2026-12-23 08:35 PM",
       "send_at_utc": "2026-12-23T14:34:00+00:00",
@@ -86,6 +178,61 @@
           "team2": "Damac FC",
           "hot": false,
           "display": "⚽ Hajer vs Damac FC · First Division (Saudi Arabia)"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-23 09:59 PM",
+      "match_start_local": "2026-12-23 10:00 PM",
+      "send_at_utc": "2026-12-23T15:59:00+00:00",
+      "match_start_utc": "2026-12-23T16:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Al-Ahli vs Al-Nassr · Saudi Super Cup\n⚽ Alanyaspor vs 1461 Trabzon · Turkish Cup"
+      },
+      "matches": [
+        {
+          "id": "2",
+          "sport": "Football",
+          "league": "Saudi Super Cup",
+          "team1": "Al-Ahli",
+          "team2": "Al-Nassr",
+          "hot": false,
+          "display": "⚽ Al-Ahli vs Al-Nassr · Saudi Super Cup"
+        },
+        {
+          "id": "4264",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Alanyaspor",
+          "team2": "1461 Trabzon",
+          "hot": false,
+          "display": "⚽ Alanyaspor vs 1461 Trabzon · Turkish Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-23 11:29 PM",
+      "match_start_local": "2026-12-23 11:30 PM",
+      "send_at_utc": "2026-12-23T17:29:00+00:00",
+      "match_start_utc": "2026-12-23T17:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Galatasaray vs Muş Spor",
+        "body": "Turkish Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4265",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Galatasaray",
+          "team2": "Muş Spor",
+          "hot": false,
+          "display": "⚽ Galatasaray vs Muş Spor · Turkish Cup"
         }
       ]
     },
@@ -114,6 +261,52 @@
     },
     {
       "status": "scheduled",
+      "send_at_local": "2026-12-24 03:59 PM",
+      "match_start_local": "2026-12-24 04:00 PM",
+      "send_at_utc": "2026-12-24T09:59:00+00:00",
+      "match_start_utc": "2026-12-24T10:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Gaziantep FK vs Balikesirspor",
+        "body": "Turkish Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4266",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Gaziantep FK",
+          "team2": "Balikesirspor",
+          "hot": false,
+          "display": "⚽ Gaziantep FK vs Balikesirspor · Turkish Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-24 05:59 PM",
+      "match_start_local": "2026-12-24 06:00 PM",
+      "send_at_utc": "2026-12-24T11:59:00+00:00",
+      "match_start_utc": "2026-12-24T12:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Keciorengucu vs Kocaelispor",
+        "body": "Turkish Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4267",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Keciorengucu",
+          "team2": "Kocaelispor",
+          "hot": false,
+          "display": "⚽ Keciorengucu vs Kocaelispor · Turkish Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
       "send_at_local": "2026-12-24 07:29 PM",
       "match_start_local": "2026-12-24 07:30 PM",
       "send_at_utc": "2026-12-24T13:29:00+00:00",
@@ -132,6 +325,75 @@
           "team2": "Sri Lanka",
           "hot": false,
           "display": "🏏 India vs Sri Lanka · T20 International"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-24 07:59 PM",
+      "match_start_local": "2026-12-24 08:00 PM",
+      "send_at_utc": "2026-12-24T13:59:00+00:00",
+      "match_start_utc": "2026-12-24T14:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Goztepe vs Corum Belediyespor",
+        "body": "Turkish Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4268",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Goztepe",
+          "team2": "Corum Belediyespor",
+          "hot": false,
+          "display": "⚽ Goztepe vs Corum Belediyespor · Turkish Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-24 09:59 PM",
+      "match_start_local": "2026-12-24 10:00 PM",
+      "send_at_utc": "2026-12-24T15:59:00+00:00",
+      "match_start_utc": "2026-12-24T16:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Trabzonspor vs Sebat Genclikspor",
+        "body": "Turkish Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4269",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Trabzonspor",
+          "team2": "Sebat Genclikspor",
+          "hot": false,
+          "display": "⚽ Trabzonspor vs Sebat Genclikspor · Turkish Cup"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-24 11:29 PM",
+      "match_start_local": "2026-12-24 11:30 PM",
+      "send_at_utc": "2026-12-24T17:29:00+00:00",
+      "match_start_utc": "2026-12-24T17:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Besiktas vs Eskisehirspor",
+        "body": "Turkish Cup · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4270",
+          "sport": "Football",
+          "league": "Turkish Cup",
+          "team1": "Besiktas",
+          "team2": "Eskisehirspor",
+          "hot": false,
+          "display": "⚽ Besiktas vs Eskisehirspor · Turkish Cup"
         }
       ]
     },
