@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:29:25+00:00",
+  "generated_at": "2026-12-23T23:30:37+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 17,
-    "upcoming_matches": 44,
+    "upcoming_notifications": 18,
+    "upcoming_matches": 45,
     "next_notification_at_local": "2026-12-24 12:29 PM"
   },
   "upcoming_notifications": [
@@ -651,6 +651,29 @@
           "team2": "Man City",
           "hot": false,
           "display": "⚽ Newcastle Utd vs Man City · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-27 05:29 AM",
+      "match_start_local": "2026-12-27 05:30 AM",
+      "send_at_utc": "2026-12-26T23:29:00+00:00",
+      "match_start_utc": "2026-12-26T23:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Australia vs New Zealand",
+        "body": "ICC Test Championship · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4185",
+          "sport": "Cricket",
+          "league": "ICC Test Championship",
+          "team1": "Australia",
+          "team2": "New Zealand",
+          "hot": false,
+          "display": "🏏 Australia vs New Zealand · ICC Test Championship"
         }
       ]
     }
