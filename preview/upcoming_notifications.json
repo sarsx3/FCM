@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:59:00+00:00",
+  "generated_at": "2026-12-23T16:00:45+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 15,
-    "upcoming_matches": 43,
+    "upcoming_notifications": 16,
+    "upcoming_matches": 44,
     "next_notification_at_local": "2026-12-23 11:29 PM"
   },
   "upcoming_notifications": [
@@ -614,6 +614,29 @@
           "team2": "Bournemouth",
           "hot": false,
           "display": "⚽ Tottenham vs Bournemouth · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-26 09:59 PM",
+      "match_start_local": "2026-12-26 10:00 PM",
+      "send_at_utc": "2026-12-26T15:59:00+00:00",
+      "match_start_utc": "2026-12-26T16:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 South Africa Women vs India Women",
+        "body": "Women's T20 International · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4177",
+          "sport": "Cricket",
+          "league": "Women's T20 International",
+          "team1": "South Africa Women",
+          "team2": "India Women",
+          "hot": false,
+          "display": "🏏 South Africa Women vs India Women · Women's T20 International"
         }
       ]
     }
