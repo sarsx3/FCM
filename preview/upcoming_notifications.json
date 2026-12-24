@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:19:49+00:00",
+  "generated_at": "2026-12-24T08:20:42+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 19,
-    "upcoming_matches": 46,
+    "upcoming_notifications": 18,
+    "upcoming_matches": 45,
     "next_notification_at_local": "2026-12-24 03:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-24 02:14 PM",
-      "match_start_local": "2026-12-24 02:15 PM",
-      "send_at_utc": "2026-12-24T08:14:00+00:00",
-      "match_start_utc": "2026-12-24T08:15:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 Melbourne Renegades vs Hobart Hurricanes",
-        "body": "Big Bash League · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4141",
-          "sport": "Cricket",
-          "league": "Big Bash League",
-          "team1": "Melbourne Renegades",
-          "team2": "Hobart Hurricanes",
-          "hot": false,
-          "display": "🏏 Melbourne Renegades vs Hobart Hurricanes · Big Bash League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-24 03:59 PM",
