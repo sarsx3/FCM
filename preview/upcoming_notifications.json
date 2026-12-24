@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T15:59:00+00:00",
+  "generated_at": "2026-12-24T16:00:14+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "24 Dec 2026, 09:54:20 PM BST",
+    "source_last_updated": "24 Dec 2026, 09:59:17 PM BST",
     "source_events_loaded": 121,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 17,
-    "upcoming_matches": 44,
+    "upcoming_notifications": 18,
+    "upcoming_matches": 45,
     "next_notification_at_local": "2026-12-24 11:29 PM"
   },
   "upcoming_notifications": [
@@ -651,6 +651,29 @@
           "team2": "Estrela da Amadora",
           "hot": false,
           "display": "⚽ Santa Clara vs Estrela da Amadora · Liga Portugal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-27 09:59 PM",
+      "match_start_local": "2026-12-27 10:00 PM",
+      "send_at_utc": "2026-12-27T15:59:00+00:00",
+      "match_start_utc": "2026-12-27T16:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Al-Nassr vs Al Wasl",
+        "body": "AFC Champions League Elite · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4180",
+          "sport": "Football",
+          "league": "AFC Champions League Elite",
+          "team1": "Al-Nassr",
+          "team2": "Al Wasl",
+          "hot": false,
+          "display": "⚽ Al-Nassr vs Al Wasl · AFC Champions League Elite"
         }
       ]
     }
