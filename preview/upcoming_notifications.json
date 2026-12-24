@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:02:24+00:00",
+  "generated_at": "2026-12-24T12:05:31+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 17,
-    "upcoming_matches": 45,
+    "upcoming_notifications": 16,
+    "upcoming_matches": 43,
     "next_notification_at_local": "2026-12-24 07:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-24 05:59 PM",
-      "match_start_local": "2026-12-24 06:00 PM",
-      "send_at_utc": "2026-12-24T11:59:00+00:00",
-      "match_start_utc": "2026-12-24T12:00:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "🏏 D3 T20 Trophy\n⚽ Keciorengucu vs Kocaelispor · Turkish Cup"
-      },
-      "matches": [
-        {
-          "id": "1",
-          "sport": "Cricket",
-          "league": "D3 T20 Trophy",
-          "team1": null,
-          "team2": null,
-          "hot": false,
-          "display": "🏏 D3 T20 Trophy"
-        },
-        {
-          "id": "4267",
-          "sport": "Football",
-          "league": "Turkish Cup",
-          "team1": "Keciorengucu",
-          "team2": "Kocaelispor",
-          "hot": false,
-          "display": "⚽ Keciorengucu vs Kocaelispor · Turkish Cup"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-24 07:29 PM",
