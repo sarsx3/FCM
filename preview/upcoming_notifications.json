@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:14:26+00:00",
+  "generated_at": "2026-12-25T08:15:30+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 21,
-    "upcoming_matches": 48,
+    "upcoming_notifications": 22,
+    "upcoming_matches": 49,
     "next_notification_at_local": "2026-12-25 05:59 PM"
   },
   "upcoming_notifications": [
@@ -743,6 +743,29 @@
           "team2": "England",
           "hot": false,
           "display": "🏏 South Africa vs England · ICC Test Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-28 02:14 PM",
+      "match_start_local": "2026-12-28 02:15 PM",
+      "send_at_utc": "2026-12-28T08:14:00+00:00",
+      "match_start_utc": "2026-12-28T08:15:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Brisbane Heat vs Adelaide Strikers",
+        "body": "Big Bash League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4195",
+          "sport": "Cricket",
+          "league": "Big Bash League",
+          "team1": "Brisbane Heat",
+          "team2": "Adelaide Strikers",
+          "hot": false,
+          "display": "🏏 Brisbane Heat vs Adelaide Strikers · Big Bash League"
         }
       ]
     }
