@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:29:00+00:00",
+  "generated_at": "2026-12-25T23:30:36+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 27,
-    "upcoming_matches": 55,
+    "upcoming_notifications": 28,
+    "upcoming_matches": 56,
     "next_notification_at_local": "2026-12-26 12:29 PM"
   },
   "upcoming_notifications": [
@@ -890,6 +890,29 @@
           "team2": "Nacional",
           "hot": false,
           "display": "⚽ Porto vs Nacional · Liga Portugal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-29 05:29 AM",
+      "match_start_local": "2026-12-29 05:30 AM",
+      "send_at_utc": "2026-12-28T23:29:00+00:00",
+      "match_start_utc": "2026-12-28T23:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Australia vs New Zealand",
+        "body": "ICC Test Championship · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4205",
+          "sport": "Cricket",
+          "league": "ICC Test Championship",
+          "team1": "Australia",
+          "team2": "New Zealand",
+          "hot": false,
+          "display": "🏏 Australia vs New Zealand · ICC Test Championship"
         }
       ]
     }
