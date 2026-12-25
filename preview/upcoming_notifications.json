@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T14:49:29+00:00",
+  "generated_at": "2026-12-25T14:50:33+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "25 Dec 2026, 08:49:18 PM BST",
+    "source_last_updated": "25 Dec 2026, 08:48:19 PM BST",
     "source_events_loaded": 117,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 22,
-    "upcoming_matches": 50,
+    "upcoming_notifications": 23,
+    "upcoming_matches": 51,
     "next_notification_at_local": "2026-12-26 05:29 AM"
   },
   "upcoming_notifications": [
@@ -775,6 +775,29 @@
           "team2": "Al Ula FC",
           "hot": false,
           "display": "⚽ Al-Jndal vs Al Ula FC · First Division (Saudi Arabia)"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-28 08:49 PM",
+      "match_start_local": "2026-12-28 08:50 PM",
+      "send_at_utc": "2026-12-28T14:49:00+00:00",
+      "match_start_utc": "2026-12-28T14:50:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Al Anwar vs Al Raed",
+        "body": "First Division (Saudi Arabia) · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4192",
+          "sport": "Football",
+          "league": "First Division (Saudi Arabia)",
+          "team1": "Al Anwar",
+          "team2": "Al Raed",
+          "hot": false,
+          "display": "⚽ Al Anwar vs Al Raed · First Division (Saudi Arabia)"
         }
       ]
     }
