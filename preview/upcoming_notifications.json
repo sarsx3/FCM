@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:44:25+00:00",
+  "generated_at": "2026-12-25T18:45:36+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 25,
-    "upcoming_matches": 53,
+    "upcoming_notifications": 26,
+    "upcoming_matches": 54,
     "next_notification_at_local": "2026-12-26 05:29 AM"
   },
   "upcoming_notifications": [
@@ -844,6 +844,29 @@
           "team2": "Braga",
           "hot": false,
           "display": "⚽ Maritimo vs Braga · Liga Portugal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-29 12:44 AM",
+      "match_start_local": "2026-12-29 12:45 AM",
+      "send_at_utc": "2026-12-28T18:44:00+00:00",
+      "match_start_utc": "2026-12-28T18:45:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Gil Vicente vs Arouca",
+        "body": "Liga Portugal · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4197",
+          "sport": "Football",
+          "league": "Liga Portugal",
+          "team1": "Gil Vicente",
+          "team2": "Arouca",
+          "hot": false,
+          "display": "⚽ Gil Vicente vs Arouca · Liga Portugal"
         }
       ]
     }
