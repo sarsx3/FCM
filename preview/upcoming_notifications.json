@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T12:54:27+00:00",
+  "generated_at": "2026-12-26T12:55:27+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "26 Dec 2026, 06:49:17 PM BST",
+    "source_last_updated": "26 Dec 2026, 06:50:27 PM BST",
     "source_events_loaded": 115,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 26,
-    "upcoming_matches": 52,
+    "upcoming_notifications": 27,
+    "upcoming_matches": 54,
     "next_notification_at_local": "2026-12-26 08:59 PM"
   },
   "upcoming_notifications": [
@@ -849,6 +849,38 @@
           "team2": "Al Oruba",
           "hot": false,
           "display": "⚽ Al-Akhdoud vs Al Oruba · First Division (Saudi Arabia)"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-29 06:54 PM",
+      "match_start_local": "2026-12-29 06:55 PM",
+      "send_at_utc": "2026-12-29T12:54:00+00:00",
+      "match_start_utc": "2026-12-29T12:55:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Dubai United vs Khor Fakkan · UAE Pro League\n⚽ Sharjah SC vs Al Nasr Dubai · UAE Pro League"
+      },
+      "matches": [
+        {
+          "id": "4203",
+          "sport": "Football",
+          "league": "UAE Pro League",
+          "team1": "Dubai United",
+          "team2": "Khor Fakkan",
+          "hot": false,
+          "display": "⚽ Dubai United vs Khor Fakkan · UAE Pro League"
+        },
+        {
+          "id": "4202",
+          "sport": "Football",
+          "league": "UAE Pro League",
+          "team1": "Sharjah SC",
+          "team2": "Al Nasr Dubai",
+          "hot": false,
+          "display": "⚽ Sharjah SC vs Al Nasr Dubai · UAE Pro League"
         }
       ]
     }
