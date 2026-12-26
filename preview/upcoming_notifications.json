@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:12:23+00:00",
+  "generated_at": "2026-12-26T08:15:35+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 25,
-    "upcoming_matches": 53,
+    "upcoming_notifications": 26,
+    "upcoming_matches": 54,
     "next_notification_at_local": "2026-12-26 04:14 PM"
   },
   "upcoming_notifications": [
@@ -844,6 +844,29 @@
           "team2": "England",
           "hot": false,
           "display": "🏏 South Africa vs England · ICC Test Championship"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-29 02:14 PM",
+      "match_start_local": "2026-12-29 02:15 PM",
+      "send_at_utc": "2026-12-29T08:14:00+00:00",
+      "match_start_utc": "2026-12-29T08:15:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Hobart Hurricanes vs Melbourne Stars",
+        "body": "Big Bash League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4207",
+          "sport": "Cricket",
+          "league": "Big Bash League",
+          "team1": "Hobart Hurricanes",
+          "team2": "Melbourne Stars",
+          "hot": false,
+          "display": "🏏 Hobart Hurricanes vs Melbourne Stars · Big Bash League"
         }
       ]
     }
