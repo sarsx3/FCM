@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T12:22:24+00:00",
+  "generated_at": "2026-12-26T12:25:39+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "26 Dec 2026, 06:22:19 PM BST",
+    "source_last_updated": "26 Dec 2026, 06:20:26 PM BST",
     "source_events_loaded": 115,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 25,
-    "upcoming_matches": 53,
+    "upcoming_notifications": 26,
+    "upcoming_matches": 54,
     "next_notification_at_local": "2026-12-26 06:29 PM"
   },
   "upcoming_notifications": [
@@ -844,6 +844,29 @@
           "team2": "Melbourne Stars",
           "hot": false,
           "display": "🏏 Hobart Hurricanes vs Melbourne Stars · Big Bash League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-29 06:24 PM",
+      "match_start_local": "2026-12-29 06:25 PM",
+      "send_at_utc": "2026-12-29T12:24:00+00:00",
+      "match_start_utc": "2026-12-29T12:25:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Albukiryah vs Al-Najma",
+        "body": "First Division (Saudi Arabia) · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "4199",
+          "sport": "Football",
+          "league": "First Division (Saudi Arabia)",
+          "team1": "Albukiryah",
+          "team2": "Al-Najma",
+          "hot": false,
+          "display": "⚽ Albukiryah vs Al-Najma · First Division (Saudi Arabia)"
         }
       ]
     }
