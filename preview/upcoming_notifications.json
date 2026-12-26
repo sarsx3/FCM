@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T20:14:26+00:00",
+  "generated_at": "2026-12-26T20:15:33+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "27 Dec 2026, 02:10:44 AM BST",
+    "source_last_updated": "27 Dec 2026, 02:12:20 AM BST",
     "source_events_loaded": 82,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 32,
-    "upcoming_matches": 55,
+    "upcoming_notifications": 33,
+    "upcoming_matches": 57,
     "next_notification_at_local": "2026-12-27 05:29 AM"
   },
   "upcoming_notifications": [
@@ -960,6 +960,38 @@
           "team2": "Peterborough",
           "hot": false,
           "display": "⚽ Reading vs Peterborough · League One"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-30 02:14 AM",
+      "match_start_local": "2026-12-30 02:15 AM",
+      "send_at_utc": "2026-12-29T20:14:00+00:00",
+      "match_start_utc": "2026-12-29T20:15:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Southampton vs West Ham · Championship\n⚽ Everton vs Man City · Premier League"
+      },
+      "matches": [
+        {
+          "id": "4223",
+          "sport": "Football",
+          "league": "Championship",
+          "team1": "Southampton",
+          "team2": "West Ham",
+          "hot": false,
+          "display": "⚽ Southampton vs West Ham · Championship"
+        },
+        {
+          "id": "4211",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Everton",
+          "team2": "Man City",
+          "hot": false,
+          "display": "⚽ Everton vs Man City · Premier League"
         }
       ]
     }
