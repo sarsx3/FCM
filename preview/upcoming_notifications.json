@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:04:22+00:00",
+  "generated_at": "2026-12-27T19:05:27+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 35,
-    "upcoming_matches": 60,
+    "upcoming_notifications": 34,
+    "upcoming_matches": 59,
     "next_notification_at_local": "2026-12-28 05:29 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-28 12:59 AM",
-      "match_start_local": "2026-12-28 01:00 AM",
-      "send_at_utc": "2026-12-27T18:59:00+00:00",
-      "match_start_utc": "2026-12-27T19:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Palace vs Arsenal",
-        "body": "Premier League · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4189",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Palace",
-          "team2": "Arsenal",
-          "hot": false,
-          "display": "⚽ Palace vs Arsenal · Premier League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-28 05:29 AM",
