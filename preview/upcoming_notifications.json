@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:54:31+00:00",
+  "generated_at": "2026-12-27T12:55:30+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 36,
-    "upcoming_matches": 60,
+    "upcoming_notifications": 37,
+    "upcoming_matches": 62,
     "next_notification_at_local": "2026-12-27 07:29 PM"
   },
   "upcoming_notifications": [
@@ -1061,6 +1061,38 @@
           "team2": "Al Jabalain",
           "hot": false,
           "display": "⚽ Damac vs Al Jabalain · First Division (Saudi Arabia)"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-30 06:54 PM",
+      "match_start_local": "2026-12-30 06:55 PM",
+      "send_at_utc": "2026-12-30T12:54:00+00:00",
+      "match_start_utc": "2026-12-30T12:55:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Al-Wahda vs Hatta Club · UAE Pro League\n⚽ Shabab Al Ahly vs Al Ittihad Kalba · UAE Pro League"
+      },
+      "matches": [
+        {
+          "id": "4241",
+          "sport": "Football",
+          "league": "UAE Pro League",
+          "team1": "Al-Wahda",
+          "team2": "Hatta Club",
+          "hot": false,
+          "display": "⚽ Al-Wahda vs Hatta Club · UAE Pro League"
+        },
+        {
+          "id": "4242",
+          "sport": "Football",
+          "league": "UAE Pro League",
+          "team1": "Shabab Al Ahly",
+          "team2": "Al Ittihad Kalba",
+          "hot": false,
+          "display": "⚽ Shabab Al Ahly vs Al Ittihad Kalba · UAE Pro League"
         }
       ]
     }
