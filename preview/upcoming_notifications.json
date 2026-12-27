@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:13:25+00:00",
+  "generated_at": "2026-12-27T20:15:41+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 35,
-    "upcoming_matches": 64,
+    "upcoming_notifications": 36,
+    "upcoming_matches": 67,
     "next_notification_at_local": "2026-12-28 05:29 AM"
   },
   "upcoming_notifications": [
@@ -1083,6 +1083,47 @@
           "team2": "Bournemouth",
           "hot": false,
           "display": "⚽ Palace vs Bournemouth · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2026-12-31 02:14 AM",
+      "match_start_local": "2026-12-31 02:15 AM",
+      "send_at_utc": "2026-12-30T20:14:00+00:00",
+      "match_start_utc": "2026-12-30T20:15:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Estoril vs Alverca · Liga Portugal\n⚽ Aston Villa vs Liverpool · Premier League\n⚽ Ipswich vs Chelsea · Premier League"
+      },
+      "matches": [
+        {
+          "id": "4255",
+          "sport": "Football",
+          "league": "Liga Portugal",
+          "team1": "Estoril",
+          "team2": "Alverca",
+          "hot": false,
+          "display": "⚽ Estoril vs Alverca · Liga Portugal"
+        },
+        {
+          "id": "4254",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Aston Villa",
+          "team2": "Liverpool",
+          "hot": false,
+          "display": "⚽ Aston Villa vs Liverpool · Premier League"
+        },
+        {
+          "id": "4253",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Ipswich",
+          "team2": "Chelsea",
+          "hot": false,
+          "display": "⚽ Ipswich vs Chelsea · Premier League"
         }
       ]
     }
