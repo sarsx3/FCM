@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:34:23+00:00",
+  "generated_at": "2026-12-28T12:35:40+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 33,
-    "upcoming_matches": 64,
+    "upcoming_notifications": 32,
+    "upcoming_matches": 62,
     "next_notification_at_local": "2026-12-28 08:49 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-28 06:29 PM",
-      "match_start_local": "2026-12-28 06:30 PM",
-      "send_at_utc": "2026-12-28T12:29:00+00:00",
-      "match_start_utc": "2026-12-28T12:30:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Al Ta'i vs Al Jeel · First Division (Saudi Arabia)\n⚽ Al-Jndal vs Al Ula FC · First Division (Saudi Arabia)"
-      },
-      "matches": [
-        {
-          "id": "4190",
-          "sport": "Football",
-          "league": "First Division (Saudi Arabia)",
-          "team1": "Al Ta'i",
-          "team2": "Al Jeel",
-          "hot": false,
-          "display": "⚽ Al Ta'i vs Al Jeel · First Division (Saudi Arabia)"
-        },
-        {
-          "id": "4191",
-          "sport": "Football",
-          "league": "First Division (Saudi Arabia)",
-          "team1": "Al-Jndal",
-          "team2": "Al Ula FC",
-          "hot": false,
-          "display": "⚽ Al-Jndal vs Al Ula FC · First Division (Saudi Arabia)"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-28 08:49 PM",
