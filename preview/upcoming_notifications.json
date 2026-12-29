@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:04:24+00:00",
+  "generated_at": "2026-12-29T12:05:29+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 29,
-    "upcoming_matches": 59,
+    "upcoming_notifications": 28,
+    "upcoming_matches": 58,
     "next_notification_at_local": "2026-12-29 06:24 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-29 05:59 PM",
-      "match_start_local": "2026-12-29 06:00 PM",
-      "send_at_utc": "2026-12-29T11:59:00+00:00",
-      "match_start_utc": "2026-12-29T12:00:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 D3 T20 Trophy",
-        "body": "Starting soon"
-      },
-      "matches": [
-        {
-          "id": "1",
-          "sport": "Cricket",
-          "league": "D3 T20 Trophy",
-          "team1": null,
-          "team2": null,
-          "hot": false,
-          "display": "🏏 D3 T20 Trophy"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-29 06:24 PM",
