@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:49:25+00:00",
+  "generated_at": "2026-12-30T15:50:48+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,34 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 8,
-    "upcoming_matches": 14,
+    "upcoming_notifications": 7,
+    "upcoming_matches": 13,
     "next_notification_at_local": "2026-12-30 09:59 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-30 09:44 PM",
-      "match_start_local": "2026-12-30 09:45 PM",
-      "send_at_utc": "2026-12-30T15:44:00+00:00",
-      "match_start_utc": "2026-12-30T15:45:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "⚽ Al-Jazira vs Baniyas",
-        "body": "UAE Pro League · Starting soon"
-      },
-      "matches": [
-        {
-          "id": "4243",
-          "sport": "Football",
-          "league": "UAE Pro League",
-          "team1": "Al-Jazira",
-          "team2": "Baniyas",
-          "hot": false,
-          "display": "⚽ Al-Jazira vs Baniyas · UAE Pro League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-30 09:59 PM",
