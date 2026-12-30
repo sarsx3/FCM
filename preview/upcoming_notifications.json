@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:33:22+00:00",
+  "generated_at": "2026-12-30T19:35:28+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -15,70 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 7,
-    "upcoming_matches": 13,
+    "upcoming_notifications": 6,
+    "upcoming_matches": 8,
     "next_notification_at_local": "2026-12-31 02:14 AM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2026-12-31 01:29 AM",
-      "match_start_local": "2026-12-31 01:30 AM",
-      "send_at_utc": "2026-12-30T19:29:00+00:00",
-      "match_start_utc": "2026-12-30T19:30:00+00:00",
-      "match_count": 5,
-      "notification": {
-        "title": "⏰ 5 matches starting soon",
-        "body": "⚽ Coventry vs Brentford · Premier League\n⚽ Fulham vs Arsenal · Premier League\n⚽ Man Utd vs Sunderland · Premier League\n⚽ Newcastle Utd vs Nottingham Forest · Premier League\n⚽ Palace vs Bournemouth · Premier League"
-      },
-      "matches": [
-        {
-          "id": "4252",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Coventry",
-          "team2": "Brentford",
-          "hot": false,
-          "display": "⚽ Coventry vs Brentford · Premier League"
-        },
-        {
-          "id": "4250",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Fulham",
-          "team2": "Arsenal",
-          "hot": false,
-          "display": "⚽ Fulham vs Arsenal · Premier League"
-        },
-        {
-          "id": "4249",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Man Utd",
-          "team2": "Sunderland",
-          "hot": false,
-          "display": "⚽ Man Utd vs Sunderland · Premier League"
-        },
-        {
-          "id": "4248",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Newcastle Utd",
-          "team2": "Nottingham Forest",
-          "hot": false,
-          "display": "⚽ Newcastle Utd vs Nottingham Forest · Premier League"
-        },
-        {
-          "id": "4251",
-          "sport": "Football",
-          "league": "Premier League",
-          "team1": "Palace",
-          "team2": "Bournemouth",
-          "hot": false,
-          "display": "⚽ Palace vs Bournemouth · Premier League"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2026-12-31 02:14 AM",
