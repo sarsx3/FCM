@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T17:05:25+00:00",
+  "generated_at": "2027-01-01T17:06:18+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "01 Jan 2027, 11:01:15 PM BST",
+    "source_last_updated": "01 Jan 2027, 11:04:20 PM BST",
     "source_events_loaded": 128,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 32,
-    "upcoming_matches": 65,
+    "upcoming_notifications": 33,
+    "upcoming_matches": 66,
     "next_notification_at_local": "2027-01-01 11:29 PM"
   },
   "upcoming_notifications": [
@@ -625,6 +625,29 @@
           "team2": "Santa Clara",
           "hot": false,
           "display": "⚽ Sporting vs Santa Clara · Liga Portugal"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 12:29 PM",
+      "match_start_local": "2027-01-03 12:30 PM",
+      "send_at_utc": "2027-01-03T06:29:00+00:00",
+      "match_start_utc": "2027-01-03T06:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 D3 T20 Trophy",
+        "body": "Starting soon"
+      },
+      "matches": [
+        {
+          "id": "1",
+          "sport": "Cricket",
+          "league": "D3 T20 Trophy",
+          "team1": null,
+          "team2": null,
+          "hot": false,
+          "display": "🏏 D3 T20 Trophy"
         }
       ]
     },
