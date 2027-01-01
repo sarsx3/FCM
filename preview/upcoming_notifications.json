@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T15:01:22+00:00",
+  "generated_at": "2027-01-01T15:05:26+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "01 Jan 2027, 09:01:13 PM BST",
+    "source_last_updated": "01 Jan 2027, 09:05:18 PM BST",
     "source_events_loaded": 104,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,205 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 34,
-    "upcoming_matches": 86,
+    "upcoming_notifications": 33,
+    "upcoming_matches": 66,
     "next_notification_at_local": "2027-01-01 10:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2027-01-01 08:59 PM",
-      "match_start_local": "2027-01-01 09:00 PM",
-      "send_at_utc": "2027-01-01T14:59:00+00:00",
-      "match_start_utc": "2027-01-01T15:00:00+00:00",
-      "match_count": 20,
-      "notification": {
-        "title": "⏰ 20 matches starting soon",
-        "body": "⚽ Birmingham vs Portsmouth · Championship\n⚽ Bristol City vs West Ham · Championship\n⚽ Derby vs Blackburn · Championship\n⚽ Middlesbrough vs Preston · Championship\n⚽ Norwich vs Lincoln · Championship\n⚽ Southampton vs Cardiff · Championship\n+ 14 more matches in the app"
-      },
-      "matches": [
-        {
-          "id": "4282",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Birmingham",
-          "team2": "Portsmouth",
-          "hot": false,
-          "display": "⚽ Birmingham vs Portsmouth · Championship"
-        },
-        {
-          "id": "4281",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Bristol City",
-          "team2": "West Ham",
-          "hot": false,
-          "display": "⚽ Bristol City vs West Ham · Championship"
-        },
-        {
-          "id": "4280",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Derby",
-          "team2": "Blackburn",
-          "hot": false,
-          "display": "⚽ Derby vs Blackburn · Championship"
-        },
-        {
-          "id": "4279",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Middlesbrough",
-          "team2": "Preston",
-          "hot": false,
-          "display": "⚽ Middlesbrough vs Preston · Championship"
-        },
-        {
-          "id": "4278",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Norwich",
-          "team2": "Lincoln",
-          "hot": false,
-          "display": "⚽ Norwich vs Lincoln · Championship"
-        },
-        {
-          "id": "4277",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Southampton",
-          "team2": "Cardiff",
-          "hot": false,
-          "display": "⚽ Southampton vs Cardiff · Championship"
-        },
-        {
-          "id": "4276",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Swansea",
-          "team2": "Charlton",
-          "hot": false,
-          "display": "⚽ Swansea vs Charlton · Championship"
-        },
-        {
-          "id": "4275",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Watford",
-          "team2": "QPR",
-          "hot": false,
-          "display": "⚽ Watford vs QPR · Championship"
-        },
-        {
-          "id": "4274",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "West Brom",
-          "team2": "Stoke City",
-          "hot": false,
-          "display": "⚽ West Brom vs Stoke City · Championship"
-        },
-        {
-          "id": "4273",
-          "sport": "Football",
-          "league": "Championship",
-          "team1": "Wrexham",
-          "team2": "Bolton",
-          "hot": false,
-          "display": "⚽ Wrexham vs Bolton · Championship"
-        },
-        {
-          "id": "4271",
-          "sport": "Football",
-          "league": "Egypt Cup",
-          "team1": "Al Ahly SC",
-          "team2": "Petrojet SC",
-          "hot": false,
-          "display": "⚽ Al Ahly SC vs Petrojet SC · Egypt Cup"
-        },
-        {
-          "id": "4292",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "AFC Wimbledon",
-          "team2": "Peterborough",
-          "hot": false,
-          "display": "⚽ AFC Wimbledon vs Peterborough · League One"
-        },
-        {
-          "id": "4291",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Barnsley",
-          "team2": "Notts County",
-          "hot": false,
-          "display": "⚽ Barnsley vs Notts County · League One"
-        },
-        {
-          "id": "4290",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Blackpool",
-          "team2": "Doncaster",
-          "hot": false,
-          "display": "⚽ Blackpool vs Doncaster · League One"
-        },
-        {
-          "id": "4289",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Bromley",
-          "team2": "Stevenage",
-          "hot": false,
-          "display": "⚽ Bromley vs Stevenage · League One"
-        },
-        {
-          "id": "4288",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Leyton Orient",
-          "team2": "Oxford Utd",
-          "hot": false,
-          "display": "⚽ Leyton Orient vs Oxford Utd · League One"
-        },
-        {
-          "id": "4287",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Reading",
-          "team2": "MK Dons",
-          "hot": false,
-          "display": "⚽ Reading vs MK Dons · League One"
-        },
-        {
-          "id": "4286",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Sheffield Wed",
-          "team2": "Huddersfield",
-          "hot": false,
-          "display": "⚽ Sheffield Wed vs Huddersfield · League One"
-        },
-        {
-          "id": "4285",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Wigan",
-          "team2": "Bradford",
-          "hot": false,
-          "display": "⚽ Wigan vs Bradford · League One"
-        },
-        {
-          "id": "4284",
-          "sport": "Football",
-          "league": "League One",
-          "team1": "Wycombe",
-          "team2": "Leicester City",
-          "hot": false,
-          "display": "⚽ Wycombe vs Leicester City · League One"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2027-01-01 10:29 PM",
