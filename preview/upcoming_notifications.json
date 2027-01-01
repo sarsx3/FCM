@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T11:39:34+00:00",
+  "generated_at": "2027-01-01T11:41:17+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
     "source": "https://raw.githubusercontent.com/sarsx3/aladin450/refs/heads/main/events.json",
-    "source_last_updated": "01 Jan 2027, 05:39:11 PM BST",
+    "source_last_updated": "01 Jan 2027, 05:36:16 PM BST",
     "source_events_loaded": 107,
     "timezone": "UTC+6 (Bangladesh time)",
     "note": "GitHub may delay scheduled runs by a few minutes at busy times."
@@ -15,8 +15,8 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 38,
-    "upcoming_matches": 90,
+    "upcoming_notifications": 37,
+    "upcoming_matches": 89,
     "next_notification_at_local": "2027-01-01 06:29 PM"
   },
   "upcoming_notifications": [
@@ -40,29 +40,6 @@
           "team2": "Wolves",
           "hot": false,
           "display": "⚽ Millwall vs Wolves · Championship"
-        }
-      ]
-    },
-    {
-      "status": "scheduled",
-      "send_at_local": "2027-01-01 06:44 PM",
-      "match_start_local": "2027-01-01 06:45 PM",
-      "send_at_utc": "2027-01-01T12:44:00+00:00",
-      "match_start_utc": "2027-01-01T12:45:00+00:00",
-      "match_count": 1,
-      "notification": {
-        "title": "🏏 D3 T20 Trophy",
-        "body": "Starting soon"
-      },
-      "matches": [
-        {
-          "id": "1",
-          "sport": "Cricket",
-          "league": "D3 T20 Trophy",
-          "team1": null,
-          "team2": null,
-          "hot": false,
-          "display": "🏏 D3 T20 Trophy"
         }
       ]
     },
