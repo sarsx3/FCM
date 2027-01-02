@@ -258,5 +258,14 @@
       "4326"
     ],
     "title": "\ud83c\udfcf Sydney Thunder vs Perth Scorchers"
+  },
+  "202701021130": {
+    "at": "2027-01-02T11:29:00+00:00",
+    "batches": 1,
+    "count": 1,
+    "ids": [
+      "4310"
+    ],
+    "title": "\u26bd Cagliari vs Genoa"
   }
 }
